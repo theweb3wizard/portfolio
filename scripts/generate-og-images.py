@@ -248,6 +248,98 @@ PAGES: dict[str, dict[str, object]] = {
         "headline": ["Terms of", "Service"],
         "subline": "Clear boundaries for every engagement",
     },
+
+    # ── 18 Editorial Articles (AEO/GEO library) ─────────────────────────────
+    "/insights/web3-telegram-community-automation": {
+        "eyebrow": "OPERATIONS · TELEGRAM",
+        "headline": ["Automate Web3 Telegram,", "protect real members."],
+        "subline": "Deterministic rules · Least privilege · Escalation ladders",
+    },
+    "/insights/dao-operations-automation": {
+        "eyebrow": "DAO OPERATIONS",
+        "headline": ["Connect contributor tasks", "to treasury payouts."],
+        "subline": "State machines · Safe multisig · Verifiable audit logs",
+    },
+    "/insights/dao-treasury-monitoring-dashboard": {
+        "eyebrow": "TREASURY DASHBOARDS",
+        "headline": ["Multi-chain treasury", "monitoring that scales."],
+        "subline": "Liquid runway · Safe multisig · Real-time alerting",
+    },
+    "/insights/ai-agents-for-web3-protocols": {
+        "eyebrow": "AI AGENT ARCHITECTURE",
+        "headline": ["AI agents for Web3:", "what to automate safely."],
+        "subline": "Two-tier boundaries · Prompt defenses · Key isolation",
+    },
+    "/insights/web3-community-support-agent": {
+        "eyebrow": "COMMUNITY SUPPORT",
+        "headline": ["Grounded Web3 support", "from approved docs."],
+        "subline": "Strict RAG · No hallucinations · Safe ticket escalation",
+    },
+    "/insights/solana-program-monitoring-telegram-alerts": {
+        "eyebrow": "SOLANA ENGINEERING",
+        "headline": ["Solana program logs to", "instant Telegram alerts."],
+        "subline": "WebSocket streams · Anchor IDL · Deduped push notifications",
+    },
+    "/insights/custom-web3-protocol-dashboard-metrics": {
+        "eyebrow": "PROTOCOL METRICS",
+        "headline": ["Track protocol health", "beyond TVL and hype."],
+        "subline": "Organic volume · Cohort retention · Collateral buffers",
+    },
+    "/insights/hire-web3-ai-agent-developer": {
+        "eyebrow": "HIRING & VETTING",
+        "headline": ["10 questions to ask a", "Web3 AI agent builder."],
+        "subline": "Key isolation · Prompt defenses · Ownership handover",
+    },
+    "/insights/custom-solana-app-development": {
+        "eyebrow": "SOLANA APP DEV",
+        "headline": ["Solana dApps require", "more than smart contracts."],
+        "subline": "Wallet adapters · Priority fees · Fast off-chain indexing",
+    },
+    "/insights/dao-build-vs-buy-operations-software": {
+        "eyebrow": "BUILD VS BUY",
+        "headline": ["Should your DAO build", "or buy custom bots?"],
+        "subline": "Data sovereignty · Blast radius · Total cost of ownership",
+    },
+    "/insights/monitor-evm-wallet-activity-risk-reports": {
+        "eyebrow": "EVM WALLET RISK",
+        "headline": ["Monitor EVM wallets,", "generate risk reports."],
+        "subline": "Permit2 decoding · Infinite allowances · Anomaly alerts",
+    },
+    "/insights/web3-ai-agent-api-telegram-integration": {
+        "eyebrow": "API INTEGRATION",
+        "headline": ["Connect Web3 APIs,", "Telegram, and AI agents."],
+        "subline": "Webhook auth · Redis queues · Bounded tool registries",
+    },
+    "/insights/custom-web3-product-development-requirements": {
+        "eyebrow": "PRODUCT DISCOVERY",
+        "headline": ["From raw Web3 ideas", "to working software."],
+        "subline": "State machines · Actor matrices · Failure path testing",
+    },
+    "/insights/dao-treasury-reporting-ai-automation": {
+        "eyebrow": "TREASURY REPORTING",
+        "headline": ["Automate DAO reports", "without risking funds."],
+        "subline": "Read-only pipelines · TWAP oracles · Executive summaries",
+    },
+    "/insights/solana-wallet-intelligence-dashboard": {
+        "eyebrow": "SOLANA INTELLIGENCE",
+        "headline": ["Solana wallet signals", "without the noise."],
+        "subline": "Spam filtering · Freeze authority detection · DEX pricing",
+    },
+    "/insights/web3-community-support-agent-onchain-context": {
+        "eyebrow": "ON-CHAIN SUPPORT",
+        "headline": ["Give your support bot", "eyes on the blockchain."],
+        "subline": "Live RPC queries · Confirmation checks · Privacy guardrails",
+    },
+    "/insights/connect-solana-program-dashboard-telegram-alerts": {
+        "eyebrow": "EVENT PIPELINES",
+        "headline": ["Connect Solana programs", "to web dashboards & bots."],
+        "subline": "Anchor IDL parsing · Redis queues · Live WebSockets",
+    },
+    "/insights/custom-web3-development-costs-scope": {
+        "eyebrow": "COSTS & SCOPING",
+        "headline": ["What custom Web3", "software actually costs."],
+        "subline": "Contract complexity · Fixed sprints · Briefing frameworks",
+    },
 }
 
 

@@ -931,6 +931,386 @@ export const ROUTE_META: Record<string, RouteMeta> = {
       "Clear boundaries for The Web3 Wizard Labs engagements. Service scope, limitations, and what is explicitly outside scope.",
     schemas: [PERSON_SCHEMA],
   },
+
+  // ── 18 Editorial Articles (AEO/GEO library) ─────────────────────────────
+  "/insights/web3-telegram-community-automation": {
+    title: "Web3 Telegram Automation Guide | The Web3 Wizard",
+    description: "Automate Web3 Telegram moderation with deterministic rules, bounded bot rights, audit trails, and human escalation to protect real members.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Automate a Web3 Telegram Community Without Letting an AI Agent Ban Real Members",
+        "Automate Web3 Telegram moderation with deterministic rules, bounded bot rights, audit trails, and human escalation to protect real members.",
+        "web3-telegram-community-automation",
+        "2026-11-20",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Automate a Web3 Telegram Community Without Letting an AI Agent Ban Real Members",
+          url: `${SITE_URL}/insights/web3-telegram-community-automation`,
+        },
+      ]),
+    ],
+  },
+  "/insights/dao-operations-automation": {
+    title: "DAO Operations Automation Guide | The Web3 Wizard",
+    description: "Connect contributor tasks, review gates, and treasury payouts across Discord, GitHub, and Safe multisig without losing human accountability.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "DAO Operations Automation: How to Connect Contributor Tasks, Approvals and Treasury Payouts",
+        "Connect contributor tasks, review gates, and treasury payouts across Discord, GitHub, and Safe multisig without losing human accountability.",
+        "dao-operations-automation",
+        "2026-11-20",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "DAO Operations Automation: How to Connect Contributor Tasks, Approvals and Treasury Payouts",
+          url: `${SITE_URL}/insights/dao-operations-automation`,
+        },
+      ]),
+    ],
+  },
+  "/insights/dao-treasury-monitoring-dashboard": {
+    title: "Multi-Chain DAO Treasury Dashboard | The Web3 Wizard",
+    description: "Build a multi-wallet, multi-chain DAO treasury dashboard that tracks real liquidity, token vesting, and signer thresholds without RPC lag.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Build a DAO Treasury Monitoring Dashboard Across Multiple Wallets and Chains",
+        "Build a multi-wallet, multi-chain DAO treasury dashboard that tracks real liquidity, token vesting, and signer thresholds without RPC lag.",
+        "dao-treasury-monitoring-dashboard",
+        "2026-11-21",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Build a DAO Treasury Monitoring Dashboard Across Multiple Wallets and Chains",
+          url: `${SITE_URL}/insights/dao-treasury-monitoring-dashboard`,
+        },
+      ]),
+    ],
+  },
+  "/insights/ai-agents-for-web3-protocols": {
+    title: "AI Agents for Web3 Protocols | The Web3 Wizard",
+    description: "Learn what to automate with Web3 AI agents and what to keep behind multisig approval. Safe architectures for protocols, liquidity, and ops.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "AI Agents for Web3 Protocols: What to Automate and What to Keep Behind Human Approval",
+        "Learn what to automate with Web3 AI agents and what to keep behind multisig approval. Safe architectures for protocols, liquidity, and ops.",
+        "ai-agents-for-web3-protocols",
+        "2026-11-21",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "AI Agents for Web3 Protocols: What to Automate and What to Keep Behind Human Approval",
+          url: `${SITE_URL}/insights/ai-agents-for-web3-protocols`,
+        },
+      ]),
+    ],
+  },
+  "/insights/web3-community-support-agent": {
+    title: "Web3 Community Support Agent Build | The Web3 Wizard",
+    description: "Build a Web3 support agent that answers strictly from verified docs, cites official sources, admits uncertainty, and never touches private keys.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Build a Web3 Community Support Agent That Answers From Approved Documentation",
+        "Build a Web3 support agent that answers strictly from verified docs, cites official sources, admits uncertainty, and never touches private keys.",
+        "web3-community-support-agent",
+        "2026-11-22",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Build a Web3 Community Support Agent That Answers From Approved Documentation",
+          url: `${SITE_URL}/insights/web3-community-support-agent`,
+        },
+      ]),
+    ],
+  },
+  "/insights/solana-program-monitoring-telegram-alerts": {
+    title: "Solana Program Monitoring & Alerts | The Web3 Wizard",
+    description: "Monitor Solana program logs, upgrade authority changes, and treasury wallets. Convert on-chain events into instant, filtered Telegram alerts.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Solana Program Monitoring: How to Turn On-Chain Events, Admin Changes and Wallet Activity Into Telegram Alerts",
+        "Monitor Solana program logs, upgrade authority changes, and treasury wallets. Convert on-chain events into instant, filtered Telegram alerts.",
+        "solana-program-monitoring-telegram-alerts",
+        "2026-11-22",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Solana Program Monitoring: How to Turn On-Chain Events, Admin Changes and Wallet Activity Into Telegram Alerts",
+          url: `${SITE_URL}/insights/solana-program-monitoring-telegram-alerts`,
+        },
+      ]),
+    ],
+  },
+  "/insights/custom-web3-protocol-dashboard-metrics": {
+    title: "Protocol Dashboard Metrics Guide | The Web3 Wizard",
+    description: "Build custom protocol dashboards that track real user retention, organic volume, liquidation risk, and contract health beyond vanity TVL metrics.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Custom Web3 Protocol Dashboards: What to Track Beyond TVL and Token Price",
+        "Build custom protocol dashboards that track real user retention, organic volume, liquidation risk, and contract health beyond vanity TVL metrics.",
+        "custom-web3-protocol-dashboard-metrics",
+        "2026-11-23",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Custom Web3 Protocol Dashboards: What to Track Beyond TVL and Token Price",
+          url: `${SITE_URL}/insights/custom-web3-protocol-dashboard-metrics`,
+        },
+      ]),
+    ],
+  },
+  "/insights/hire-web3-ai-agent-developer": {
+    title: "Hire a Web3 AI Agent Developer | The Web3 Wizard",
+    description: "10 critical technical questions to ask before hiring a Web3 AI agent developer. Audit prompt security, key boundaries, testing, and handover.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Hire a Web3 AI Agent Developer: 10 Questions to Ask Before Commissioning a Build",
+        "10 critical technical questions to ask before hiring a Web3 AI agent developer. Audit prompt security, key boundaries, testing, and handover.",
+        "hire-web3-ai-agent-developer",
+        "2026-11-23",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Hire a Web3 AI Agent Developer: 10 Questions to Ask Before Commissioning a Build",
+          url: `${SITE_URL}/insights/hire-web3-ai-agent-developer`,
+        },
+      ]),
+    ],
+  },
+  "/insights/custom-solana-app-development": {
+    title: "Custom Solana App Development | The Web3 Wizard",
+    description: "Understand the full stack required for custom Solana apps: wallet adapters, priority fees, transaction simulation, indexers, and frontend state.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Custom Solana App Development: What a Founder Needs Beyond a Smart Contract",
+        "Understand the full stack required for custom Solana apps: wallet adapters, priority fees, transaction simulation, indexers, and frontend state.",
+        "custom-solana-app-development",
+        "2026-11-24",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Custom Solana App Development: What a Founder Needs Beyond a Smart Contract",
+          url: `${SITE_URL}/insights/custom-solana-app-development`,
+        },
+      ]),
+    ],
+  },
+  "/insights/dao-build-vs-buy-operations-software": {
+    title: "DAO Software: Build vs Buy Guide | The Web3 Wizard",
+    description: "Decide whether to use off-the-shelf Discord bots or commission custom DAO operations software based on security, workflow fit, and maintenance.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Build vs Buy: Should Your DAO Use an Existing Bot or Custom Operations Software?",
+        "Decide whether to use off-the-shelf Discord bots or commission custom DAO operations software based on security, workflow fit, and maintenance.",
+        "dao-build-vs-buy-operations-software",
+        "2026-11-24",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Build vs Buy: Should Your DAO Use an Existing Bot or Custom Operations Software?",
+          url: `${SITE_URL}/insights/dao-build-vs-buy-operations-software`,
+        },
+      ]),
+    ],
+  },
+  "/insights/monitor-evm-wallet-activity-risk-reports": {
+    title: "EVM Wallet Monitoring & Risk Reports | The Web3 Wizard",
+    description: "Monitor EVM wallet transactions, decode token approvals, detect suspicious contract interactions, and turn on-chain events into clear risk reports.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Monitor EVM Wallet Activity and Generate Actionable Risk Reports",
+        "Monitor EVM wallet transactions, decode token approvals, detect suspicious contract interactions, and turn on-chain events into clear risk reports.",
+        "monitor-evm-wallet-activity-risk-reports",
+        "2026-11-25",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Monitor EVM Wallet Activity and Generate Actionable Risk Reports",
+          url: `${SITE_URL}/insights/monitor-evm-wallet-activity-risk-reports`,
+        },
+      ]),
+    ],
+  },
+  "/insights/web3-ai-agent-api-telegram-integration": {
+    title: "Web3 AI Agent Telegram Integration | The Web3 Wizard",
+    description: "Architect a secure AI agent bridging Web3 RPCs, REST APIs, and Telegram chats with authenticated webhooks, retries, and strict rate limits.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Build an AI Agent That Connects Web3 APIs, Telegram and Internal Operations",
+        "Architect a secure AI agent bridging Web3 RPCs, REST APIs, and Telegram chats with authenticated webhooks, retries, and strict rate limits.",
+        "web3-ai-agent-api-telegram-integration",
+        "2026-11-25",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Build an AI Agent That Connects Web3 APIs, Telegram and Internal Operations",
+          url: `${SITE_URL}/insights/web3-ai-agent-api-telegram-integration`,
+        },
+      ]),
+    ],
+  },
+  "/insights/custom-web3-product-development-requirements": {
+    title: "Web3 Product Requirements Guide | The Web3 Wizard",
+    description: "How to translate high-level Web3 founder ideas into build-ready technical specifications, edge-case definitions, and working production software.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Custom Web3 Product Development: From a Founder's Requirements to a Working Application",
+        "How to translate high-level Web3 founder ideas into build-ready technical specifications, edge-case definitions, and working production software.",
+        "custom-web3-product-development-requirements",
+        "2026-11-26",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Custom Web3 Product Development: From a Founder's Requirements to a Working Application",
+          url: `${SITE_URL}/insights/custom-web3-product-development-requirements`,
+        },
+      ]),
+    ],
+  },
+  "/insights/dao-treasury-reporting-ai-automation": {
+    title: "DAO Treasury Reporting Automation | The Web3 Wizard",
+    description: "Automate DAO treasury reporting with multi-chain reconciliation and AI summaries while keeping treasury private keys strictly separated from AI logic.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Automate DAO Treasury Reporting Without Giving an AI Agent Unrestricted Transaction Authority",
+        "Automate DAO treasury reporting with multi-chain reconciliation and AI summaries while keeping treasury private keys strictly separated from AI logic.",
+        "dao-treasury-reporting-ai-automation",
+        "2026-11-26",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Automate DAO Treasury Reporting Without Giving an AI Agent Unrestricted Transaction Authority",
+          url: `${SITE_URL}/insights/dao-treasury-reporting-ai-automation`,
+        },
+      ]),
+    ],
+  },
+  "/insights/solana-wallet-intelligence-dashboard": {
+    title: "Solana Wallet Intelligence Dashboard | The Web3 Wizard",
+    description: "Build a custom Solana wallet dashboard combining real-time transaction streaming, token risk heuristics, spam token filtering, and portfolio context.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Custom Solana Wallet Intelligence: Alerts, Risk Signals and Portfolio Context in One Dashboard",
+        "Build a custom Solana wallet dashboard combining real-time transaction streaming, token risk heuristics, spam token filtering, and portfolio context.",
+        "solana-wallet-intelligence-dashboard",
+        "2026-11-26",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Custom Solana Wallet Intelligence: Alerts, Risk Signals and Portfolio Context in One Dashboard",
+          url: `${SITE_URL}/insights/solana-wallet-intelligence-dashboard`,
+        },
+      ]),
+    ],
+  },
+  "/insights/web3-community-support-agent-onchain-context": {
+    title: "Web3 Support Agent & On-Chain Data | The Web3 Wizard",
+    description: "Connect your Web3 support agent to live RPC data so it can look up real transaction statuses and wallet balances instead of giving generic answers.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Web3 Community Support Agents: Connecting FAQs, On-Chain Data and Moderator Escalation",
+        "Connect your Web3 support agent to live RPC data so it can look up real transaction statuses and wallet balances instead of giving generic answers.",
+        "web3-community-support-agent-onchain-context",
+        "2026-11-27",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Web3 Community Support Agents: Connecting FAQs, On-Chain Data and Moderator Escalation",
+          url: `${SITE_URL}/insights/web3-community-support-agent-onchain-context`,
+        },
+      ]),
+    ],
+  },
+  "/insights/connect-solana-program-dashboard-telegram-alerts": {
+    title: "Connect Solana Program to Alerts | The Web3 Wizard",
+    description: "Connect your Solana program to a custom web dashboard and real-time Telegram alerts using WebSockets, Anchor IDL parsing, and event pipelines.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "How to Connect a Solana Program to a Custom Protocol Dashboard and Telegram Alerts",
+        "Connect your Solana program to a custom web dashboard and real-time Telegram alerts using WebSockets, Anchor IDL parsing, and event pipelines.",
+        "connect-solana-program-dashboard-telegram-alerts",
+        "2026-11-27",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "How to Connect a Solana Program to a Custom Protocol Dashboard and Telegram Alerts",
+          url: `${SITE_URL}/insights/connect-solana-program-dashboard-telegram-alerts`,
+        },
+      ]),
+    ],
+  },
+  "/insights/custom-web3-development-costs-scope": {
+    title: "Custom Web3 Development Costs Guide | The Web3 Wizard",
+    description: "Clear breakdown of custom Web3 development costs, what expands project scope, and how to write an engineering brief that avoids costly rework.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema(
+        "Custom Web3 Development Costs: What Changes the Scope and How to Brief a Product Builder",
+        "Clear breakdown of custom Web3 development costs, what expands project scope, and how to write an engineering brief that avoids costly rework.",
+        "custom-web3-development-costs-scope",
+        "2026-11-27",
+      ),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        {
+          name: "Custom Web3 Development Costs: What Changes the Scope and How to Brief a Product Builder",
+          url: `${SITE_URL}/insights/custom-web3-development-costs-scope`,
+        },
+      ]),
+    ],
+  },
 };
 
 const DEFAULT_META: RouteMeta = {

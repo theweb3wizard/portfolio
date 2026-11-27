@@ -29,6 +29,39 @@ import {
 import { HowMuchDoesAWeb3MvpCost, Web3AgencyVsFreelancer } from "./commercial-a";
 import { DoINeedASmartContractAudit, HowToEvaluateAWeb3Developer } from "./commercial-b";
 
+import {
+  Web3TelegramCommunityAutomation,
+  Web3CommunitySupportAgent,
+  Web3AiAgentApiTelegramIntegration,
+  Web3CommunitySupportAgentOnchainContext,
+} from "./telegram-automation";
+
+import {
+  DaoOperationsAutomation,
+  DaoTreasuryMonitoringDashboard,
+  DaoBuildVsBuyOperationsSoftware,
+  DaoTreasuryReportingAiAutomation,
+} from "./dao-operations";
+
+import {
+  SolanaProgramMonitoringTelegramAlerts,
+  CustomSolanaAppDevelopment,
+  SolanaWalletIntelligenceDashboard,
+  ConnectSolanaProgramDashboardTelegramAlerts,
+} from "./solana-engineering";
+
+import {
+  AiAgentsForWeb3Protocols,
+  HireWeb3AiAgentDeveloper,
+} from "./ai-agent-architecture";
+
+import {
+  CustomWeb3ProtocolDashboardMetrics,
+  MonitorEvmWalletActivityRiskReports,
+  CustomWeb3ProductDevelopmentRequirements,
+  CustomWeb3DevelopmentCostsScope,
+} from "./web3-product-strategy";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
   // ── Hub articles ────────────────────────────────────────────────────────────
   "scope-a-web3-product-before-spending-money": ScopeAWeb3ProductBeforeSpendingMoney,
@@ -47,6 +80,26 @@ export const INSIGHT_BODIES: Record<string, ComponentType> = {
   "web3-agency-vs-freelancer": Web3AgencyVsFreelancer,
   "do-i-need-a-smart-contract-audit": DoINeedASmartContractAudit,
   "how-to-evaluate-a-web3-developer": HowToEvaluateAWeb3Developer,
+
+  // ── 18 Editorial Articles (AEO/GEO library) ─────────────────────────────
+  "web3-telegram-community-automation": Web3TelegramCommunityAutomation,
+  "dao-operations-automation": DaoOperationsAutomation,
+  "dao-treasury-monitoring-dashboard": DaoTreasuryMonitoringDashboard,
+  "ai-agents-for-web3-protocols": AiAgentsForWeb3Protocols,
+  "web3-community-support-agent": Web3CommunitySupportAgent,
+  "solana-program-monitoring-telegram-alerts": SolanaProgramMonitoringTelegramAlerts,
+  "custom-web3-protocol-dashboard-metrics": CustomWeb3ProtocolDashboardMetrics,
+  "hire-web3-ai-agent-developer": HireWeb3AiAgentDeveloper,
+  "custom-solana-app-development": CustomSolanaAppDevelopment,
+  "dao-build-vs-buy-operations-software": DaoBuildVsBuyOperationsSoftware,
+  "monitor-evm-wallet-activity-risk-reports": MonitorEvmWalletActivityRiskReports,
+  "web3-ai-agent-api-telegram-integration": Web3AiAgentApiTelegramIntegration,
+  "custom-web3-product-development-requirements": CustomWeb3ProductDevelopmentRequirements,
+  "dao-treasury-reporting-ai-automation": DaoTreasuryReportingAiAutomation,
+  "solana-wallet-intelligence-dashboard": SolanaWalletIntelligenceDashboard,
+  "web3-community-support-agent-onchain-context": Web3CommunitySupportAgentOnchainContext,
+  "connect-solana-program-dashboard-telegram-alerts": ConnectSolanaProgramDashboardTelegramAlerts,
+  "custom-web3-development-costs-scope": CustomWeb3DevelopmentCostsScope,
 };
 
 /** Slugs in publication order, newest first. Used by the insights index and nav. */

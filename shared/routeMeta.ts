@@ -179,4 +179,77 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     title: "Terms of Service | The Web3 Wizard",
     description: "Clear boundaries for The Web3 Wizard Labs engagements. Service scope, limitations, and what is explicitly outside scope.",
   },
+  "/insights/web3-telegram-community-automation": {
+    title: "Web3 Telegram Automation Guide | The Web3 Wizard",
+    description: "Automate Web3 Telegram moderation with deterministic rules, bounded bot rights, audit trails, and human escalation to protect real members.",
+  },
+  "/insights/dao-operations-automation": {
+    title: "DAO Operations Automation Guide | The Web3 Wizard",
+    description: "Connect contributor tasks, review gates, and treasury payouts across Discord, GitHub, and Safe multisig without losing human accountability.",
+  },
+  "/insights/dao-treasury-monitoring-dashboard": {
+    title: "Multi-Chain DAO Treasury Dashboard | The Web3 Wizard",
+    description: "Build a multi-wallet, multi-chain DAO treasury dashboard that tracks real liquidity, token vesting, and signer thresholds without RPC lag.",
+  },
+  "/insights/ai-agents-for-web3-protocols": {
+    title: "AI Agents for Web3 Protocols | The Web3 Wizard",
+    description: "Learn what to automate with Web3 AI agents and what to keep behind multisig approval. Safe architectures for protocols, liquidity, and ops.",
+  },
+  "/insights/web3-community-support-agent": {
+    title: "Web3 Community Support Agent Build | The Web3 Wizard",
+    description: "Build a Web3 support agent that answers strictly from verified docs, cites official sources, admits uncertainty, and never touches private keys.",
+  },
+  "/insights/solana-program-monitoring-telegram-alerts": {
+    title: "Solana Program Monitoring & Alerts | The Web3 Wizard",
+    description: "Monitor Solana program logs, upgrade authority changes, and treasury wallets. Convert on-chain events into instant, filtered Telegram alerts.",
+  },
+  "/insights/custom-web3-protocol-dashboard-metrics": {
+    title: "Protocol Dashboard Metrics Guide | The Web3 Wizard",
+    description: "Build custom protocol dashboards that track real user retention, organic volume, liquidation risk, and contract health beyond vanity TVL metrics.",
+  },
+  "/insights/hire-web3-ai-agent-developer": {
+    title: "Hire a Web3 AI Agent Developer | The Web3 Wizard",
+    description: "10 critical technical questions to ask before hiring a Web3 AI agent developer. Audit prompt security, key boundaries, testing, and handover.",
+  },
+  "/insights/custom-solana-app-development": {
+    title: "Custom Solana App Development | The Web3 Wizard",
+    description: "Understand the full stack required for custom Solana apps: wallet adapters, priority fees, transaction simulation, indexers, and frontend state.",
+  },
+  "/insights/dao-build-vs-buy-operations-software": {
+    title: "DAO Software: Build vs Buy Guide | The Web3 Wizard",
+    description: "Decide whether to use off-the-shelf Discord bots or commission custom DAO operations software based on security, workflow fit, and maintenance.",
+  },
+  "/insights/monitor-evm-wallet-activity-risk-reports": {
+    title: "EVM Wallet Monitoring & Risk Reports | The Web3 Wizard",
+    description: "Monitor EVM wallet transactions, decode token approvals, detect suspicious contract interactions, and turn on-chain events into clear risk reports.",
+  },
+  "/insights/web3-ai-agent-api-telegram-integration": {
+    title: "Web3 AI Agent Telegram Integration | The Web3 Wizard",
+    description: "Architect a secure AI agent bridging Web3 RPCs, REST APIs, and Telegram chats with authenticated webhooks, retries, and strict rate limits.",
+  },
+  "/insights/custom-web3-product-development-requirements": {
+    title: "Web3 Product Requirements Guide | The Web3 Wizard",
+    description: "How to translate high-level Web3 founder ideas into build-ready technical specifications, edge-case definitions, and working production software.",
+  },
+  "/insights/dao-treasury-reporting-ai-automation": {
+    title: "DAO Treasury Reporting Automation | The Web3 Wizard",
+    description: "Automate DAO treasury reporting with multi-chain reconciliation and AI summaries while keeping treasury private keys strictly separated from AI logic.",
+  },
+  "/insights/solana-wallet-intelligence-dashboard": {
+    title: "Solana Wallet Intelligence Dashboard | The Web3 Wizard",
+    description: "Build a custom Solana wallet dashboard combining real-time transaction streaming, token risk heuristics, spam token filtering, and portfolio context.",
+  },
+  "/insights/web3-community-support-agent-onchain-context": {
+    title: "Web3 Support Agent & On-Chain Data | The Web3 Wizard",
+    description: "Connect your Web3 support agent to live RPC data so it can look up real transaction statuses and wallet balances instead of giving generic answers.",
+  },
+  "/insights/connect-solana-program-dashboard-telegram-alerts": {
+    title: "Connect Solana Program to Alerts | The Web3 Wizard",
+    description: "Connect your Solana program to a custom web dashboard and real-time Telegram alerts using WebSockets, Anchor IDL parsing, and event pipelines.",
+  },
+  "/insights/custom-web3-development-costs-scope": {
+    title: "Custom Web3 Development Costs Guide | The Web3 Wizard",
+    description: "Clear breakdown of custom Web3 development costs, what expands project scope, and how to write an engineering brief that avoids costly rework.",
+  },
+
 };

@@ -148,6 +148,16 @@ PAGES: dict[str, dict[str, object]] = {
         "headline": ["From community attention", "to product action."],
         "subline": "Building stage \u00b7 Telegram & Discord workflows",
     },
+    "/trust": {
+        "eyebrow": "TRUST & SECURITY",
+        "headline": ["How we handle security,", "permissions & failure."],
+        "subline": "Zero private keys · Scoped bot permissions · Founder-led",
+    },
+    "/founding-deployments": {
+        "eyebrow": "FOUNDING COHORT",
+        "headline": ["5 Founding deployment", "slots open."],
+        "subline": "Fixed scope · 48-72h staging · 30-day guarantee",
+    },
     "/about": {
         "eyebrow": "ABOUT",
         "headline": ["One founder.", "Every engagement."],

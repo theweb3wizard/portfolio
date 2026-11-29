@@ -640,6 +640,8 @@ export const navLinks: NavLinkItem[] = [
   { label: "AI Agents", href: "/ai-agents" },
   { label: "Spellbook ↗", href: "https://spellbook.theweb3wizard.xyz", external: true },
   { label: "Insights", href: "/insights" },
+  { label: "Trust", href: "/trust" },
+  { label: "Founding Deployments", href: "/founding-deployments" },
   { label: "About", href: "/about" },
   { label: "Hire Khalid", href: "/hire-khalid" },
 ];

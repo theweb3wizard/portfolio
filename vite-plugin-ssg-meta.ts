@@ -79,6 +79,8 @@ export const SSG_ROUTES = [
   "/insights/custom-web3-development-costs-scope",
   "/privacy",
   "/terms",
+  "/trust",
+  "/founding-deployments",
   // noindex — included so the noindex directive actually ships. See note above.
   "/start",
 ];
@@ -246,6 +248,28 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
       { href: "/work", label: "All Work" },
       { href: "/services/ai-agent-solana-engineering", label: "AI Agent & Solana Engineering" },
       { href: "/insights", label: "Read Insights" },
+    ],
+  },
+  "/trust": {
+    h1: "Security, Permissions, and Trust Architecture",
+    intro: "How The Web3 Wizard handles permissions, private keys, data privacy, and failure modes across client engagements and AI agent deployments.",
+    extra: "Zero private-key custody, human-in-the-loop approvals for sensitive state changes, minimal scoped bot permissions, and founder-led code review on every deployment.",
+    links: [
+      { href: "/founding-deployments", label: "Founding Deployments" },
+      { href: "/services", label: "Services" },
+      { href: "/work", label: "View Work" },
+      { href: "/start", label: "Start a Conversation" },
+    ],
+  },
+  "/founding-deployments": {
+    h1: "Founding Deployment Programme (Cohort of 5 Slots)",
+    intro: "A deliberate, high-touch deployment programme for serious Web3 protocols, DAOs, and crypto teams needing automated operational safety, raid protection, or on-chain monitoring.",
+    extra: "Fixed scope, transparent pricing, 48 to 72 hour staging preview, full code and repo ownership handover, and a 30-day bug-fix guarantee.",
+    links: [
+      { href: "/trust", label: "Trust Architecture" },
+      { href: "/ai-agents", label: "AI Agents" },
+      { href: "/work", label: "Inspect Demos" },
+      { href: "/start", label: "Claim a Slot" },
     ],
   },
   "/about": {

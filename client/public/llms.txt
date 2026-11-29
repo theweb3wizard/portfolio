@@ -45,6 +45,8 @@ The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid M
 
 ## Other Pages
 - [About](https://www.theweb3wizard.xyz/about): About Khalid Murtala and the studio
+- [Trust & Security Architecture](https://www.theweb3wizard.xyz/trust): Permissions, security model, zero-custody rules, and failure modes for Web3 deployments.
+- [Founding Deployments](https://www.theweb3wizard.xyz/founding-deployments): 5 fixed-scope slots for Web3 teams needing raid protection, multisig operations, and on-chain intelligence.
 - [Hire Khalid Murtala](https://www.theweb3wizard.xyz/hire-khalid): Professional profile, skills, availability, and contact links. Project-based client work from $750. Print-friendly. (Also reachable at /profile, which canonicalises here.)
 - [Start a Conversation](https://www.theweb3wizard.xyz/start): Contact form. Inquiries delivered via Telegram, no database
 - [Pricing](https://www.theweb3wizard.xyz/pricing.md): Structured pricing for discovery, agent and integration sprints, product builds, and embedded engineering

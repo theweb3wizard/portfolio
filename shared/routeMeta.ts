@@ -97,6 +97,33 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     title: "Community Signal | The Web3 Wizard",
     description: "Community Signal: building-stage experiment turning Telegram and Discord activity into a clearer next action.",
   },
+    "/trust": {
+    title: "Trust & Security Architecture · The Web3 Wizard",
+    description:
+      "How The Web3 Wizard handles permissions, private keys, and failure modes. Zero key custody, scoped bot permissions, and founder-led engineering.",
+    canonical: `${SITE_URL}/trust`,
+    ogType: "website",
+    keywords: [
+      "Web3 AI security",
+      "zero private key custody",
+      "Web3 permissions",
+      "Safe multisig automation security",
+      "Khalid Murtala trust model",
+    ],
+  },
+  "/founding-deployments": {
+    title: "Founding Deployment Programme (5 Slots) · The Web3 Wizard",
+    description:
+      "Apply for one of five founding deployment slots for Web3 operational automation, community phishing shields, and Safe multisig batching.",
+    canonical: `${SITE_URL}/founding-deployments`,
+    ogType: "website",
+    keywords: [
+      "Web3 founding deployments",
+      "Web3 AI pilot program",
+      "fixed price Web3 automation",
+      "The Web3 Wizard founding cohort",
+    ],
+  },
   "/about": {
     title: "About | Khalid Murtala | The Web3 Wizard",
     description: "Khalid Murtala, founder of The Web3 Wizard Labs, a founder-led AI-native Web3 studio building AI agents, Solana apps, and focused MVPs.",

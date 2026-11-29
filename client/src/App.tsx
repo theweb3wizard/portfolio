@@ -6,6 +6,8 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import {
   AboutPage,
+  TrustPage,
+  FoundingDeploymentsPage,
   AiAgentsPage,
   Home,
   InsightsPage,
@@ -110,6 +112,8 @@ function Router() {
       <Route path="/work" component={WorkPage} />
       <Route path="/work/:slug" component={ProjectDetailPage} />
       <Route path="/about" component={AboutPage} />
+        <Route path="/trust" component={TrustPage} />
+        <Route path="/founding-deployments" component={FoundingDeploymentsPage} />
       <Route path="/profile" component={ProfilePage} />
       <Route path="/hire-khalid" component={ProfilePage} />
       <Route path="/ai-agents" component={AiAgentsPage} />

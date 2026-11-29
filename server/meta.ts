@@ -549,6 +549,16 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
 
   // ── About ─────────────────────────────────────────────────────────────────
+    "/trust": {
+    title: "Trust & Security Architecture · The Web3 Wizard",
+    description:
+      "How The Web3 Wizard handles permissions, private keys, and failure modes. Zero key custody, scoped bot permissions, and founder-led engineering.",
+  },
+  "/founding-deployments": {
+    title: "Founding Deployment Programme (5 Slots) · The Web3 Wizard",
+    description:
+      "Apply for one of five founding deployment slots for Web3 operational automation, community phishing shields, and Safe multisig batching.",
+  },
   "/about": {
     title: "About | Khalid Murtala | The Web3 Wizard",
     description:

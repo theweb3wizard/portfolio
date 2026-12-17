@@ -29,7 +29,7 @@ import { getInquiryFormState, getInquirySubmitA11y, shouldBlockInquirySubmit } f
 const faqItems = [
   {
     question: "What does The Web3 Wizard do?",
-    answer: "The Web3 Wizard (The Web3 Wizard Labs) is a founder-led AI-native Web3 product studio. We help early-stage founders and small teams turn problems and product ideas into focused working products: AI agents, Solana applications, dApps, automation tools, and Web3 MVPs."
+    answer: "The Web3 Wizard Labs is a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams. The studio is operated by Khalid Murtala."
   },
   {
     question: "Who is it for?",
@@ -41,7 +41,7 @@ const faqItems = [
   },
   {
     question: "Do you build AI agents?",
-    answer: "Yes. AI agent development is a core capability. We have built AI agents for Telegram, Web3 workflows, and autonomous data pipelines. Every agent is built to a clear scope with defined behaviour and documented limitations."
+    answer: "Yes. AI agent development is a core capability. We have built AI agents for Telegram, Web3 workflows, and autonomous data pipelines. Every agent is built to a clear scope with defined behaviour, zero private-key custody, and documented limitations."
   },
   {
     question: "Do you build Solana and EVM applications?",
@@ -49,11 +49,11 @@ const faqItems = [
   },
   {
     question: "Are the portfolio projects client work?",
-    answer: "No. The portfolio shows founder-built personal projects and experiments. Every project is clearly labelled so you can distinguish personal work from future client engagements."
+    answer: "No. The portfolio shows founder-built reference implementations and experiments built directly by Khalid Murtala. Every project is clearly labelled so you can distinguish personal work from future client engagements."
   },
   {
     question: "Do you have client testimonials?",
-    answer: "Not yet. The Web3 Wizard Labs is currently opening its first client engagements. The work shown on this site is founder-built personal work, clearly labelled as such. The first engagement is designed to be narrow and transparent so both sides can evaluate the fit responsibly."
+    answer: "Not yet. The public portfolio consists of products and experiments built directly by Khalid Murtala, clearly labelled as founder-built reference implementations. The Web3 Wizard Labs is now accepting a limited number of tightly scoped deployments for Web3 teams with a specific AI, automation, or on-chain operations problem. Each engagement is scoped clearly, measured against defined acceptance criteria, and documented transparently."
   },
   {
     question: "Do you perform smart-contract audits?",
@@ -65,7 +65,7 @@ const faqItems = [
   },
   {
     question: "How does pricing work?",
-    answer: "There are four starting points: Product and Technical Discovery from $750, AI Agent or Web3 Integration Sprint from $2,500, Focused dApp or Web3 Product Build from $6,000, and Embedded Product Engineering from $2,000/month. Starting prices are indicative. Final scope, timeline, integrations, and price are confirmed after a fit conversation."
+    answer: "There are four starting points: Product and Technical Discovery from $750, AI Agent or Web3 Integration Sprint from $2,500, Focused dApp or Web3 Product Build from $6,000, and Embedded Product Engineering from $2,000/month. Indicative starting price. Final scope, timeline, integrations, and price are confirmed after a fit conversation."
   },
   {
     question: "What happens after I submit an enquiry?",
@@ -79,7 +79,7 @@ export function BookFitCallButton({ variant = "secondary" }: { variant?: "primar
   const booking = getBookingHref();
   if (booking.external) {
     return (
-      <a href={booking.href} target="_blank" rel="noreferrer" className={`button button-${variant}`}>
+      <a href={booking.href} target="_blank" rel="noreferrer" className={`button button-${variant}`} data-track="book-fit-call">
         Book a fit call <ArrowUpRight size={15} />
       </a>
     );
@@ -102,19 +102,29 @@ export function EngagementsSection() {
               <span className="engagement-index">{engagement.index}</span>
               <h3>{engagement.name}</h3>
               <p className="engagement-tagline">{engagement.tagline}</p>
-              <p className="engagement-for">{engagement.forWho}</p>
+              <p className="engagement-for"><strong>Who it is for:</strong> {engagement.forWho}</p>
               <div className="engagement-price-row">
                 <strong className="engagement-price">{engagement.priceLabel}</strong>
                 <span className="engagement-duration">{engagement.duration}</span>
               </div>
               <details className="engagement-details" name="engagement-disclosure">
-                <summary>What's included ({engagement.deliverables.length})</summary>
+                <summary>What is delivered ({engagement.deliverables.length})</summary>
                 <ul className="engagement-list">
                   {engagement.deliverables.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
               </details>
+              {engagement.exclusions && engagement.exclusions.length > 0 && (
+                <details className="engagement-details" name="engagement-exclusions" style={{ marginTop: 8 }}>
+                  <summary style={{ color: "var(--muted)" }}>What is explicitly not included ({engagement.exclusions.length})</summary>
+                  <ul className="engagement-list">
+                    {engagement.exclusions.map((item) => (
+                      <li key={item} style={{ color: "var(--muted)" }}>{item}</li>
+                    ))}
+                  </ul>
+                </details>
+              )}
               <div className="engagement-cta">
                 <ButtonLink href={`/start?type=${engagement.inquiryType}`}>{engagement.cta}</ButtonLink>
               </div>
@@ -127,56 +137,69 @@ export function EngagementsSection() {
   );
 }
 
-export function WhatIBuildSection() {
-  const primary = [
+export function ProblemLedSection() {
+  const problems = [
     {
-      title: "Protect Community Operations",
-      copy: "Stop phishing raids, fake claim portals, and compromised moderator accounts from draining member wallets. Deterministic 4-tier moderation ladders and sandboxed AI intent scoring.",
+      title: "Protect Web3 communities",
+      description:
+        "Detect phishing raids, suspicious links, compromised moderator activity, and dangerous community behaviour across Discord and Telegram.",
+      cta: "Explore community agents",
       href: "/ai-agents",
-      label: "Explore community security",
-      solution: "Flagship solution: Raid & Drain Shield",
+      eyebrow: "COMMUNITY INTEGRITY",
     },
     {
-      title: "Automate Web3 Operations & Payouts",
-      copy: "Eliminate spreadsheet chaos and double-payouts. Automated state-machine pipelines that verify contributor deliverables and compile Safe multisig transaction batches for one-click signing.",
+      title: "Automate repetitive Web3 operations",
+      description:
+        "Reduce manual work around contributor payments, DAO operations, support workflows, reporting, and approval processes.",
+      cta: "Explore operations agents",
       href: "/services/ai-agent-solana-engineering",
-      label: "Explore operations automation",
-      solution: "Flagship solution: Safe Operations Agent",
+      eyebrow: "OPERATIONS & AUTOMATION",
     },
     {
-      title: "Understand On-Chain Activity & Risk",
-      copy: "Separate real liquid runway from illiquid governance tokens. Decode EVM calldata, detect active freeze authorities on Solana, and stream real-time Telegram alerts without explorer noise.",
+      title: "Understand on-chain activity",
+      description:
+        "Turn wallet, treasury, transaction, and protocol data into useful alerts, investigation workflows, and plain-English decisions.",
+      cta: "Explore intelligence tools",
       href: "/work",
-      label: "Explore on-chain intelligence",
-      solution: "Flagship reference: WalletLens & SolPulse",
+      eyebrow: "ON-CHAIN INTELLIGENCE",
+    },
+    {
+      title: "Ship focused product capabilities",
+      description:
+        "Build one important AI, wallet, API, Solana, or EVM capability without committing to an unnecessarily large product.",
+      cta: "Explore product engineering",
+      href: "/services/web3-mvp-development",
+      eyebrow: "PRODUCT ENGINEERING",
     },
   ];
+
   return (
-    <section className="section">
+    <section className="section" id="problems-solved">
       <div className="container">
         <SectionHeading
-          eyebrow="WHAT TEAMS HIRE ME TO SOLVE"
-          title="Three operational bottlenecks. One focused builder."
-          children="Founder-led delivery: you work directly with the engineer who architectures, codes, and verifies the system."
+          eyebrow="WHAT TEAMS HIRE THE WEB3 WIZARD TO SOLVE"
+          title="What teams hire The Web3 Wizard to solve"
+          children="Founder-led execution across four essential Web3 bottlenecks. Direct engineering without agency layers."
         />
-        <div className="routing-grid three-col">
-          {primary.map((item) => (
-            <div className="problem-card" key={item.title}>
-              <span className="eyebrow">OPERATIONAL FOCUS</span>
-              <h3>{item.title}</h3>
-              <p>{item.copy}</p>
-              <div className="solution-tag">{item.solution}</div>
-              <div style={{ marginTop: 16 }}>
-                <Link href={item.href} className="inline-link">{item.label} <ArrowUpRight size={14} /></Link>
+        <div className="routing-grid">
+          {problems.map((p) => (
+            <div className="problem-card" key={p.title}>
+              <span className="eyebrow">{p.eyebrow}</span>
+              <h3>{p.title}</h3>
+              <p>{p.description}</p>
+              <div style={{ marginTop: 20 }}>
+                <Link href={p.href} className="inline-link">
+                  {p.cta} <ArrowUpRight size={14} />
+                </Link>
               </div>
             </div>
           ))}
         </div>
-        <div className="supporting-capabilities">
+        <div className="supporting-capabilities" style={{ marginTop: 40 }}>
           <span className="eyebrow">SUPPORTING CAPABILITIES</span>
           <p>{supportingCapabilities.join(" · ")}</p>
           <div style={{ marginTop: 14 }}>
-            <a href="https://spellbook.theweb3wizard.xyz" target="_blank" rel="noreferrer" className="inline-link" style={{ color: "var( - gold)" }}>
+            <a href="https://spellbook.theweb3wizard.xyz" target="_blank" rel="noreferrer" className="inline-link" style={{ color: "var(--gold)" }}>
               Browse pre-configured operational agents on Spellbook ↗
             </a>
           </div>
@@ -186,59 +209,120 @@ export function WhatIBuildSection() {
   );
 }
 
+export function SpellbookSection() {
+  return (
+    <section className="section" id="spellbook">
+      <div className="container">
+        <div className="split-callout">
+          <div>
+            <SectionHeading
+              eyebrow="PRODUCTIZED AI-AGENT MARKETPLACE"
+              title="Spellbook: productized AI-agent deployments for Web3 teams"
+              children="The Web3 Wizard Labs handles custom AI/Web3 product engineering. Spellbook is its productized marketplace for defined Web3 AI-agent deployments, with scoped delivery, zero private-key custody, documented workflows, and source-code handover for eligible one-off deployments."
+            />
+            <div style={{ display: "flex", gap: 14, flexWrap: "wrap", marginTop: 28 }}>
+              <a
+                href="https://spellbook.theweb3wizard.xyz"
+                target="_blank"
+                rel="noreferrer"
+                className="button button-primary"
+                data-track="spellbook-explore"
+              >
+                Explore Spellbook <ArrowUpRight size={15} />
+              </a>
+              <ButtonLink href="/start?type=integration-sprint" variant="secondary">
+                Custom agent request
+              </ButtonLink>
+            </div>
+          </div>
+          <div className="callout-panel">
+            <div className="boundary-list">
+              <div className="boundary-item">
+                <strong>The Web3 Wizard Labs:</strong> Custom AI/Web3 product engineering studio for bespoke workflows, integrations, and focused MVPs.
+              </div>
+              <div className="boundary-item">
+                <strong>Spellbook:</strong> Productized marketplace for defined Web3 AI-agent deployments with crypto checkout and live milestone delivery.
+              </div>
+              <div className="boundary-item">
+                <strong>Zero Private-Key Custody:</strong> Safe multisig proposals, disposable burner gas allowances, and explicit boundary guardrails.
+              </div>
+              <div className="boundary-item">
+                <strong>Full Source Handover:</strong> Documentation, known limitations, and codebase handover for eligible one-off deployments.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function FoundingDeploymentsSection() {
+  return (
+    <section className="section" id="founding-deployments">
+      <div className="container">
+        <div className="founding-slots-banner">
+          <div className="cohort-badge">Founder-built today · Opening selected deployments</div>
+          <h3 style={{ margin: "0 0 12px", fontSize: 24, color: "var(--foreground)" }}>
+            Founder-built today. Opening selected deployments.
+          </h3>
+          <p style={{ margin: "0 0 14px", color: "var(--muted)", maxWidth: "70ch", lineHeight: 1.65 }}>
+            The public portfolio consists of products and experiments built directly by Khalid Murtala. They are clearly labelled and are not presented as client work.
+          </p>
+          <p style={{ margin: "0 0 24px", color: "var(--muted)", maxWidth: "70ch", lineHeight: 1.65 }}>
+            The Web3 Wizard Labs is now accepting a limited number of tightly scoped deployments for Web3 teams with a specific AI, automation, or on-chain operations problem. Each engagement is scoped clearly, measured against defined acceptance criteria, and documented transparently.
+          </p>
+          <div style={{ display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
+            <ButtonLink href="/start?type=integration-sprint" variant="primary">
+              Apply for a founding deployment
+            </ButtonLink>
+            <ButtonLink href="/trust" variant="secondary">
+              Read our security and trust model
+            </ButtonLink>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 const proofItems = [
-  { title: "Founder-built AI products shipped", detail: "Valor, WalletLens, Write3, AgentHub, and OrderFlow, all with live public demos." },
-  { title: "Public GitHub repositories", detail: "Every featured project links to its real repository. Nothing is a mockup." },
-  { title: "Multi-chain application work", detail: "Solana monitoring and EVM wallet intelligence across Ethereum, Polygon, BNB, Arbitrum, and Base." },
-  { title: "AI-agent implementations", detail: "Autonomous Telegram agents, policy-controlled agent access layers, and AI-triggered data workflows." },
-  { title: "On-chain data tools", detail: "Wallet intelligence, transaction investigation, and trading-history analysis in plain English." },
-  { title: "Solana and Web3 application experiments", detail: "Monitoring workflows and community automation, each with documented limitations." },
-  { title: "Technical documentation and architecture work", detail: "Every project and engagement ships with handover notes and known limitations." },
+  { title: "Founder-built reference implementations", detail: "Valor, WalletLens, Write3, AgentHub, SolPulse, and OrderFlow. Real shipped code with live public demos and clear boundaries." },
+  { title: "Live public demos", detail: "Every featured project has an accessible public interface you can inspect directly in your browser." },
+  { title: "Public repositories", detail: "Open-source repositories on GitHub for technical scrutiny. Clean architecture, TypeScript typing, and real tests." },
+  { title: "Solana and EVM integrations", detail: "Multi-chain capability across Solana (Helius, Raydium, Pump.fun) and EVM (Ethereum, Polygon, BNB, Arbitrum, Base)." },
+  { title: "AI-agent workflows", detail: "Autonomous Telegram and Discord agents, sandboxed intent scoring, rate-limited RPC bridges, and policy-controlled access layers." },
+  { title: "Technical documentation and handover patterns", detail: "Every engagement and reference implementation ships with written architecture specs, setup notes, and known limitations." },
 ];
 
 export function ProofSection() {
   const liveCount = projects.filter((p) => p.liveUrl).length;
   const repoCount = projects.filter((p) => p.repoUrl).length;
   return (
-    <section className="section">
+    <section className="section" id="proof">
       <div className="container">
         <SectionHeading
-          eyebrow="FOUNDER-BUILT PROOF BY DESIGN"
-          title="Verifiable work. Now accepting founding client deployments."
-          children="Every project below is built directly by Khalid Murtala to solve real Web3 bottlenecks. They are not disguised agency mockups. We are now opening 5 founding deployment slots with fixed scopes, documented case studies, and 30-day bug-fix guarantees."
+          eyebrow="VERIFIABLE CAPABILITY"
+          title="Founder-built work. Verifiable capability."
+          children="The public portfolio consists of products and experiments built directly by Khalid Murtala. These projects are clearly labelled and are not presented as client work. They demonstrate practical work across AI agents, Web3 automation, Solana, EVM applications, wallet intelligence, and on-chain workflows."
         />
         <div className="proof-stats" role="list" aria-label="Verifiable portfolio counts">
-          <div role="listitem">
+          <Link href="/work" role="listitem" style={{ display: "block", textDecoration: "none" }} data-track="proof-projects">
             <CountUp value={projects.length} />
-            <span>Founder-built reference implementations</span>
-          </div>
-          <div role="listitem">
+            <span>Founder-built reference implementations →</span>
+          </Link>
+          <Link href="/work" role="listitem" style={{ display: "block", textDecoration: "none" }} data-track="proof-demos">
             <CountUp value={liveCount} />
-            <span>Live public demos</span>
-          </div>
-          <div role="listitem">
+            <span>Live public demos →</span>
+          </Link>
+          <a href="https://github.com/theweb3wizard" target="_blank" rel="noreferrer" role="listitem" style={{ display: "block", textDecoration: "none" }} data-track="proof-github">
             <CountUp value={repoCount} />
-            <span>Public repositories</span>
-          </div>
-          <div role="listitem">
-            <strong>Solana + EVM</strong>
-            <span>Solana plus Ethereum, Polygon, BNB, Arbitrum and Base</span>
-          </div>
-        </div>
-
-        {/* Founding Cohort Banner */}
-        <div className="founding-slots-banner">
-          <div className="cohort-badge">5 Founding Deployment Slots Open</div>
-          <h3 style={{ margin: "0 0 10px", fontSize: 20, color: "var( - foreground)" }}>
-            Need a focused AI agent or Web3 operational workflow shipped properly?
-          </h3>
-          <p style={{ margin: "0 0 20px", color: "var( - muted)", maxWidth: "60ch", lineHeight: 1.6 }}>
-            Founding deployments are tightly scoped, delivered to staging within 48 to 72 hours, discounted in exchange for documented results, and backed by full source-code ownership.
-          </p>
-          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", alignItems: "center" }}>
-            <ButtonLink href="/founding-deployments" variant="primary">Apply for a founding deployment</ButtonLink>
-            <ButtonLink href="/trust" variant="secondary">Read our security and trust model</ButtonLink>
-          </div>
+            <span>Public repositories (GitHub) ↗</span>
+          </a>
+          <Link href="/work" role="listitem" style={{ display: "block", textDecoration: "none" }} data-track="proof-chains">
+            <strong style={{ fontSize: 24, display: "block", color: "var(--foreground)" }}>Solana + EVM</strong>
+            <span>Solana, Base, Ethereum, Polygon, BNB, Arbitrum →</span>
+          </Link>
         </div>
 
         <div className="proof-grid" style={{ marginTop: 32 }}>
@@ -248,6 +332,11 @@ export function ProofSection() {
               <p>{item.detail}</p>
             </div>
           ))}
+        </div>
+
+        <div style={{ marginTop: 32, display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
+          <ButtonLink href="/work" variant="primary">Explore the full work</ButtonLink>
+          <ButtonLink href="/trust" variant="secondary">Read our security and trust model</ButtonLink>
         </div>
       </div>
     </section>
@@ -262,7 +351,7 @@ export function CurrentFocusSection() {
           <SectionHeading
             eyebrow="CURRENT FOCUS"
             title="Building practical AI-native Web3 products."
-            children="Khalid is currently focused on AI agents, wallet intelligence, Web3 operations tools, developer support tools, controlled on-chain workflows, and Solana and EVM integrations, and is open to project-based client work and AI/Web3 engineering roles."
+            children="Khalid is currently focused on AI agents, wallet intelligence, Web3 operations tools, developer support tools, controlled on-chain workflows, and Solana and EVM integrations, taking on fixed-scope sprints and full product builds for Web3 teams."
           />
         </div>
         <div className="callout-panel">
@@ -308,29 +397,37 @@ export function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
-            <span className="eyebrow">FOUNDER-LED WEB3 OPERATIONS & AI ARCHITECTURE</span>
-            <h1>Secure AI Agents and On-Chain Workflows for Web3 Teams.</h1>
-            <p className="hero-identity">Khalid Murtala, AI × Web3 Product Engineer and founder of The Web3 Wizard.</p>
+            <span className="eyebrow">AI-NATIVE WEB3 PRODUCT STUDIO</span>
+            <h1>Turn Your Web3 Problem Into a Working Product.</h1>
+            <p className="hero-identity">
+              Khalid Murtala, founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs.
+            </p>
             <p className="hero-copy">
-              The Web3 Wizard helps protocols, DAOs, and crypto communities automate repetitive operations,
-              eliminate payout errors, and monitor on-chain risk without handing over private keys or losing control of the system.
+              The Web3 Wizard Labs is a founder-led AI-native Web3 product studio helping founders and teams build secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs.
             </p>
             <div className="hero-actions">
-              <ButtonLink href="/start">Book a fit call</ButtonLink>
-              <a href="https://spellbook.theweb3wizard.xyz" target="_blank" rel="noreferrer" className="button button-secondary">
+              <ButtonLink href="/start">Start a conversation</ButtonLink>
+              <a
+                href="https://spellbook.theweb3wizard.xyz"
+                target="_blank"
+                rel="noreferrer"
+                className="button button-secondary"
+                data-track="hero-spellbook"
+              >
                 Explore Spellbook agents <ArrowUpRight size={15} />
               </a>
             </div>
             <div className="hero-actions hero-tertiary">
-              <ButtonLink href="/founding-deployments" variant="text">5 Founding deployment slots open →</ButtonLink>
+              <ButtonLink href="/work" variant="text">
+                View founder-built work →
+              </ButtonLink>
             </div>
             <p className="availability-badge">
               <span className="availability-dot" aria-hidden="true" />
-              Founder-led engineering · Zero private-key custody · Full source-code handover
+              Currently accepting project inquiries · Based in Kano, Nigeria (UTC+1)
             </p>
             <p className="hero-note">
-              AI accelerates research and coding. Khalid Murtala directs architecture, tests the failure paths,
-              and remains personally accountable for what gets delivered.
+              Founder-led delivery. Clearly scoped work. Human-verified implementation. Full documentation and handover.
             </p>
 
             {/* Qualification Strip */}
@@ -360,30 +457,39 @@ export function Home() {
         </div>
       </section>
 
+      {/* Problem-Led Section immediately below hero */}
+      <ProblemLedSection />
+
+      {/* Relationship with Spellbook */}
+      <SpellbookSection />
+
       {/* Selected work */}
-      <section className="section">
+      <section className="section" id="featured-work">
         <div className="container">
           <SectionHeading
             eyebrow="FOUNDER-BUILT WORK"
             title="Real projects. Real code. Clearly labelled."
-            children="These are founder-built personal projects, not client case studies. Each one demonstrates a real capability."
+            children="These are founder-built reference implementations, not client case studies. Each project demonstrates practical capability across AI agents, Solana, EVM applications, and on-chain intelligence."
           />
           <div className="projects-grid">
             {projects.filter((p) => p.featured).map((project) => (
               <ProjectCard key={project.slug} project={project} />
             ))}
           </div>
-          <div style={{ marginTop: 28 }}>
-            <ButtonLink href="/work" variant="secondary">View all projects</ButtonLink>
+          <div style={{ marginTop: 28, display: "flex", gap: 14, flexWrap: "wrap", alignItems: "center" }}>
+            <ButtonLink href="/work" variant="secondary">View all founder-built work</ButtonLink>
           </div>
         </div>
       </section>
 
-      <EngagementsSection />
-
-      <WhatIBuildSection />
-
+      {/* Proof Section */}
       <ProofSection />
+
+      {/* Zero-Client Transparency / Founding Deployments */}
+      <FoundingDeploymentsSection />
+
+      {/* Service Offer Structure */}
+      <EngagementsSection />
 
       {/* Process */}
       <section className="section">
@@ -391,11 +497,11 @@ export function Home() {
           <SectionHeading eyebrow="HOW IT WORKS" title="Understand → Define → Build → Verify → Ship" />
           <div className="process-grid">
             {[
-              { n: "01", t: "Understand", p: "Get clear on the problem, the user, and what actually needs to be built." },
-              { n: "02", t: "Define", p: "Scope the smallest useful product. Agree the first meaningful outcome." },
-              { n: "03", t: "Build", p: "AI-native execution. Fast without cutting corners on what matters." },
-              { n: "04", t: "Verify", p: "Test the important behaviour. Document limitations honestly." },
-              { n: "05", t: "Ship", p: "Deployed, handed over, and ready to learn from real usage." },
+              { n: "01", t: "Understand", p: "Get clear on the problem, user journey, and operational constraints." },
+              { n: "02", t: "Define", p: "Scope the smallest useful product. Agree on measurable acceptance criteria." },
+              { n: "03", t: "Build", p: "AI-native execution. Fast implementation without compromising security boundaries." },
+              { n: "04", t: "Verify", p: "Test edge cases, failure paths, and rate limits. Document known limitations honestly." },
+              { n: "05", t: "Ship", p: "Production deployment, comprehensive documentation, and clean source handover." },
             ].map((step) => (
               <div className="process-step" key={step.n}>
                 <span className="process-number">{step.n}</span>
@@ -852,73 +958,114 @@ export function AboutPage() {
   return (
     <PageFrame>
       <PageHero
-        eyebrow="ABOUT THE STUDIO"
-        title="Khalid Murtala. Founder of The Web3 Wizard."
-        description="The Web3 Wizard Labs is a founder-led AI-native Web3 product studio operated by Khalid Murtala. We help early-stage founders and small teams turn real Web3 problems and roadmap milestones into focused, working products."
+        eyebrow="ABOUT THE FOUNDER & STUDIO"
+        title="About Khalid Murtala | The Web3 Wizard Labs"
+        description="Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams."
       />
       <div className="page-content">
         <div className="container about-grid">
           <aside className="about-aside">
             <img
               src="/images/khalid-murtala.webp"
-              alt="Portrait of Khalid Murtala, founder of The Web3 Wizard"
+              alt="Portrait of Khalid Murtala, founder of The Web3 Wizard Labs"
               className="founder-portrait"
               loading="lazy"
             />
-            <span className="eyebrow">THE WEB3 WIZARD</span>
-            <h3>Khalid Murtala. Founder, builder, product engineer.</h3>
+            <span className="eyebrow">FOUNDER PROFILE</span>
+            <h3>Khalid Murtala · The Web3 Wizard</h3>
             <p className="about-copy">
-              I build Web3 and AI products, with a particular interest in the point where an
-              ambitious idea has to become something another person can actually understand and use.
+              Founder &amp; AI/Web3 Product Engineer behind The Web3 Wizard Labs. Based in Kano, Nigeria (UTC+1).
             </p>
-            <div style={{ display: "flex", flexDirection: "column", gap: 12, margin: "20px 0" }}>
-              <a href="https://github.com/theweb3wizard" target="_blank" rel="noreferrer" className="inline-link">
+            <div style={{ display: "flex", flexDirection: "column", gap: 10, margin: "20px 0" }}>
+              <a href="https://github.com/theweb3wizard" target="_blank" rel="noreferrer" className="inline-link" data-track="about-github">
                 GitHub: theweb3wizard <ExternalLink size={13} />
               </a>
-              <a href="https://x.com/theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link">
-                X: @theweb3wizard00 <ExternalLink size={13} />
+              <a href="https://x.com/theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link" data-track="about-x">
+                X (Twitter): @theweb3wizard00 <ExternalLink size={13} />
               </a>
-              <a href="https://www.linkedin.com/in/theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link">
-                LinkedIn <ExternalLink size={13} />
+              <a href="https://www.linkedin.com/in/theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link" data-track="about-linkedin">
+                LinkedIn: Khalid Murtala <ExternalLink size={13} />
+              </a>
+              <a href="https://t.me/theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link" data-track="about-telegram">
+                Telegram: @theweb3wizard00 <ExternalLink size={13} />
+              </a>
+              <a href="https://medium.com/@theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link" data-track="about-medium">
+                Medium: @theweb3wizard00 <ExternalLink size={13} />
+              </a>
+              <a href="https://substack.com/@theweb3wizard00" target="_blank" rel="noreferrer" className="inline-link" data-track="about-substack">
+                Substack: @theweb3wizard00 <ExternalLink size={13} />
+              </a>
+              <a href="https://spellbook.theweb3wizard.xyz" target="_blank" rel="noreferrer" className="inline-link" data-track="about-spellbook" style={{ color: "var(--gold)" }}>
+                Spellbook Marketplace ↗
               </a>
             </div>
             <ButtonLink href="/start">Start a conversation</ButtonLink>
             <div style={{ display: "flex", gap: 12, marginTop: 12, flexWrap: "wrap" }}>
-              <ButtonLink href="/profile" variant="secondary">View Khalid's profile</ButtonLink>
+              <ButtonLink href="/khalid-murtala" variant="secondary">Authoritative entity page</ButtonLink>
             </div>
           </aside>
           <div>
-            <h2>Direct ownership from architecture to handover.</h2>
+            <h2>Founder biography &amp; technical focus</h2>
             <p className="about-copy">
-              Khalid Murtala personally directs architecture, implementation, testing, communication,
-              and handover for every engagement. The Web3 Wizard (The Web3 Wizard Labs) is a founder-led
-              operation, not an agency with layers between the client and the work.
+              Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams.
             </p>
-            <h3>AI-native execution with human accountability</h3>
             <p className="about-copy">
-              AI is used throughout the work: research, planning, design, coding, testing, and review.
-              AI output is not treated as automatically correct. Every important decision is understood,
-              challenged, tested, and documented. Khalid remains accountable for what gets delivered.
+              His engineering work focuses on turning complex on-chain mechanisms and AI capabilities into coherent, bounded, human-usable products. This includes autonomous Telegram and Discord operational agents, Solana event monitors and token-flow filters, EVM wallet intelligence heuristics, and Safe multisig batching pipelines.
             </p>
-            <h3>What the studio specialises in</h3>
+
+            <h3>The studio &amp; Spellbook relationship</h3>
             <p className="about-copy">
-              The Web3 Wizard specialises in AI agents, Solana applications, dApps, Web3 automation
-              tools, and focused MVP development. The real GitHub portfolio (Valor, WalletLens,
-              Write3, AgentHub, OrderFlow, SolPulse) reflects the actual technical capabilities of the studio.
+              <strong>The Web3 Wizard Labs</strong> is the custom product engineering studio handling bespoke AI agent development, Solana and EVM integrations, and focused Web3 MVPs. <strong>Spellbook</strong> is its productized marketplace for defined Web3 AI-agent deployments, with scoped delivery, zero private-key custody, documented workflows, and source-code handover for eligible one-off deployments.
             </p>
-            <h3>An honest starting point</h3>
+
+            <h3>Working method</h3>
+            <div className="process-grid" style={{ gridTemplateColumns: "1fr", margin: "24px 0" }}>
+              <div className="process-step">
+                <span className="process-number">01</span>
+                <h3>Understand</h3>
+                <p>Get clear on the real problem, the target user, and operational constraints before writing code.</p>
+              </div>
+              <div className="process-step">
+                <span className="process-number">02</span>
+                <h3>Define</h3>
+                <p>Scope the smallest useful product. Agree on unambiguous acceptance criteria and security boundaries.</p>
+              </div>
+              <div className="process-step">
+                <span className="process-number">03</span>
+                <h3>Build</h3>
+                <p>AI-native execution. Fast technical delivery with strict enforcement of least privilege and idempotency.</p>
+              </div>
+              <div className="process-step">
+                <span className="process-number">04</span>
+                <h3>Verify</h3>
+                <p>Test failure paths, RPC rate limits, and edge cases. Document known limitations and operating boundaries.</p>
+              </div>
+              <div className="process-step">
+                <span className="process-number">05</span>
+                <h3>Ship</h3>
+                <p>Deploy to production with staging signoff, full handover documentation, and source code ownership.</p>
+              </div>
+            </div>
+
+            <h3>Human accountability for AI-assisted development</h3>
             <p className="about-copy">
-              The Web3 Wizard Labs is currently opening its first client engagements. There are no client
-              testimonials or client case studies to present yet. The founder-built work in the
-              portfolio is a genuine record of what has been built and shipped, clearly labelled as
-              personal projects.
+              AI accelerates research, architectural scaffolding, test generation, and boilerplate coding. However, AI output is never treated as automatically correct. Khalid directly architects every workflow, understands key system trade-offs, tests edge cases, and remains personally accountable for what gets delivered.
             </p>
-            <h3>What we do not claim</h3>
+
+            <h3>Founder-built today. Opening selected deployments.</h3>
             <p className="about-copy">
-              We do not present personal projects as client work. We do not guarantee product-market
-              fit, user adoption, financial outcomes, or security certifications. We do not build
-              entire companies. We build focused products and capabilities that help founders make
-              their most important next decision.
+              The public portfolio consists of products and experiments built directly by Khalid Murtala. They are clearly labelled and are not presented as client work.
+            </p>
+            <p className="about-copy">
+              The Web3 Wizard Labs is now accepting a limited number of tightly scoped deployments for Web3 teams with a specific AI, automation, or on-chain operations problem. Each engagement is scoped clearly, measured against defined acceptance criteria, and documented transparently.
+            </p>
+            <div style={{ margin: "20px 0" }}>
+              <ButtonLink href="/start?type=integration-sprint">Apply for a founding deployment</ButtonLink>
+            </div>
+
+            <h3>Explicit limitations</h3>
+            <p className="about-copy">
+              We do not present personal projects as client work. We do not provide formal smart-contract audits, mathematical penetration tests, or security certifications. We do not offer financial advice, token marketing, or guaranteed user adoption. We build focused, reliable products and capabilities with defined boundaries.
             </p>
           </div>
         </div>
@@ -930,6 +1077,143 @@ export function AboutPage() {
           <ButtonLink href="/start">Start a conversation</ButtonLink>
         </div>
       </section>
+    </PageFrame>
+  );
+}
+
+// ─── Khalid Murtala Authoritative Entity Page (/khalid-murtala) ───────────────
+
+export function KhalidMurtalaPage() {
+  return (
+    <PageFrame>
+      <PageHero
+        eyebrow="FOUNDER & AI/WEB3 PRODUCT ENGINEER"
+        title="Khalid Murtala · The Web3 Wizard"
+        description="Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams."
+      >
+        <div className="hero-actions">
+          <ButtonLink href="/start">Start a conversation</ButtonLink>
+          <BookFitCallButton />
+        </div>
+        <div className="hero-actions hero-tertiary no-print">
+          <button type="button" className="button button-text" onClick={() => window.print()}>
+            <Printer size={15} /> Print or save entity brief as PDF
+          </button>
+        </div>
+      </PageHero>
+
+      <div className="page-content">
+        <div className="container detail-grid">
+          <div>
+            <h2>Entity overview &amp; public role</h2>
+            <p>
+              Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs. Known publicly by the brand alias <strong>The Web3 Wizard</strong>, he builds practical AI agents, Solana applications, EVM wallet intelligence tools, Web3 automation, and focused MVPs for Web3 founders and teams.
+            </p>
+            <p>
+              Currently accepting project inquiries · Based in Kano, Nigeria (UTC+1).
+            </p>
+
+            <h3>Core technical focus</h3>
+            <ul>
+              <li><strong>Secure AI Agent Architectures:</strong> Autonomous Telegram and Discord bots, policy-controlled execution layers, and least-privilege tool design.</li>
+              <li><strong>Solana Integrations:</strong> Real-time webhook monitors, Anchor IDL parsing, priority fee tuning, and whale tracking on Pump.fun and Raydium.</li>
+              <li><strong>EVM Wallet Intelligence:</strong> Cross-chain wallet scanning across Ethereum, Base, Polygon, BNB Chain, and Arbitrum with behavioral risk scoring.</li>
+              <li><strong>Web3 Operations Automation:</strong> Contributor payout batching via Safe multisig APIs, avoiding spreadsheet human errors and duplicate transactions.</li>
+              <li><strong>Focused MVPs &amp; dApps:</strong> Turning vague founder ideas into scoped, working software within 3 to 8 weeks.</li>
+            </ul>
+
+            <h3>Relationship with Spellbook</h3>
+            <p>
+              Khalid operates <strong>The Web3 Wizard Labs</strong> for custom, high-touch AI and Web3 product engineering. He also built and maintains <strong>Spellbook</strong> (spellbook.theweb3wizard.xyz), a productized marketplace offering defined Web3 AI-agent deployments with crypto checkout, live milestone tracking, and source-code handover.
+            </p>
+
+            <h3>Working method</h3>
+            <p>
+              Every build follows a strict five-step discipline: <strong>Understand → Define → Build → Verify → Ship</strong>. Engagements begin with a fit conversation and explicit scoping. Khalid directly architectures, writes, tests, and documents every deployment.
+            </p>
+
+            <h3>Human accountability in AI-native engineering</h3>
+            <p>
+              AI accelerates velocity, but artificial intelligence is never given unsupervised authority over key decisions, code quality, or on-chain execution. Khalid inspects every integration boundary, tests failure paths, and remains directly accountable for what is delivered.
+            </p>
+
+            <h3>Founder-built reference implementations</h3>
+            <p>
+              The public portfolio consists of products and experiments built directly by Khalid Murtala. They are clearly labelled as founder-built reference implementations and are not presented as client work:
+            </p>
+            <ul>
+              {projects.map((project) => (
+                <li key={project.slug}>
+                  <Link href={`/work/${project.slug}`} className="inline-link" style={{ marginTop: 0 }}>
+                    {project.name}
+                  </Link>
+                  {": "}{project.summary}
+                  {project.liveUrl && (
+                    <>
+                      {" "}<a href={project.liveUrl} target="_blank" rel="noreferrer" className="inline-link" style={{ marginTop: 0 }}>Live</a>
+                    </>
+                  )}
+                  {project.repoUrl && (
+                    <>
+                      {" "}<a href={project.repoUrl} target="_blank" rel="noreferrer" className="inline-link" style={{ marginTop: 0 }}>GitHub</a>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ul>
+
+            <h3>Writing and insights</h3>
+            <p>
+              Khalid publishes technical essays on Web3 MVP scoping, AI agent security boundaries, prototype failure modes, and developer evaluation:
+            </p>
+            <ul>
+              {insights.slice(0, 6).map((item) => (
+                <li key={item.slug}>
+                  <Link href={`/insights/${item.slug}`} className="inline-link" style={{ marginTop: 0 }}>
+                    {item.title}
+                  </Link>
+                  {": "}{item.description}
+                </li>
+              ))}
+            </ul>
+
+            <h3>Clear limitations</h3>
+            <p>
+              The Web3 Wizard Labs does not provide formal smart-contract audits, formal penetration testing, product-market fit guarantees, or token investment advice. All systems operate under zero private-key custody.
+            </p>
+          </div>
+
+          <aside className="side-panel">
+            <img
+              src="/images/khalid-murtala.webp"
+              alt="Portrait of Khalid Murtala, founder of The Web3 Wizard Labs"
+              className="founder-portrait square"
+              loading="lazy"
+            />
+            <span className="eyebrow">VERIFIED ENTITY LINKS</span>
+            <h3>Khalid Murtala</h3>
+            <p className="capability-copy">
+              Founder &amp; AI/Web3 Product Engineer · The Web3 Wizard Labs
+            </p>
+            <div className="social-links" style={{ margin: "20px 0" }}>
+              {socialLinks.map((link) => (
+                <a key={link.label} href={link.href} target="_blank" rel="noreferrer" className="inline-link" style={{ display: "flex", justifyContent: "space-between", margin: "6px 0" }}>
+                  <span>{link.label}</span>
+                  <ExternalLink size={12} />
+                </a>
+              ))}
+              <a href="https://spellbook.theweb3wizard.xyz" target="_blank" rel="noreferrer" className="inline-link" style={{ display: "flex", justifyContent: "space-between", margin: "6px 0", color: "var(--gold)" }}>
+                <span>Spellbook Marketplace</span>
+                <ExternalLink size={12} />
+              </a>
+            </div>
+            <ButtonLink href="/start">Start a conversation</ButtonLink>
+            <div style={{ marginTop: 12 }}>
+              <BookFitCallButton />
+            </div>
+          </aside>
+        </div>
+      </div>
     </PageFrame>
   );
 }
@@ -1029,8 +1313,9 @@ export function StartPage() {
   const mutation = trpc.inquiries.create.useMutation();
   const [sent, setSent] = useState(false);
   const [form, setForm] = useState({
-    name: "", email: "", company: "", projectUrl: "", description: "",
-    situation: initialType, stage: "idea", timeline: "", budget: "",
+    name: "", email: "", company: "", projectUrl: "", teamContext: "",
+    description: "", workflow: "",
+    situation: isFitCall ? "fit-call" : initialType, stage: "idea", timeline: "", budget: "",
     success: "", consent: false, website: "",
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
@@ -1043,8 +1328,8 @@ export function StartPage() {
     if (shouldBlockInquirySubmit(formState)) return;
     const next: Record<string, string> = {};
     if (form.name.trim().length < 2) next.name = "Please add your name.";
-    if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Please add a valid email.";
-    if (form.description.trim().length < 30) next.description = "Please share at least 30 characters about the situation.";
+    if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Please add a valid email or contact handle.";
+    if (form.description.trim().length < 30) next.description = "Please share at least 30 characters about the problem you are solving.";
     if (!form.consent) next.consent = "Consent is required so we can reply.";
     setErrors(next);
     if (Object.keys(next).length) return;
@@ -1059,19 +1344,18 @@ export function StartPage() {
     <PageFrame>
       <PageHero
         eyebrow="START A CONVERSATION"
-        title={isFitCall ? "Book a fit call. Start with a message." : "Start a conversation. Let's turn the problem into a product."}
-        description="You do not need a perfect brief. Tell us what you are trying to build, the problem you are solving, and what a useful first version needs to do."
+        title={isFitCall ? "Book a fit call. Start with a message." : "Turn your Web3 problem into a working product."}
+        description="You do not need an exhaustive brief. Tell us what you are trying to build, what problem your team is solving, and what a useful first version needs to accomplish."
       >
         {isFitCall && !booking.external && (
           <p className="fit-call-note">
-            Online scheduling is not configured yet, so send the form below and Khalid will reply
-            personally to arrange a fit call. Prefer email?{" "}
-            <a className="inline-link" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            Send the form below and Khalid will reply personally within two business days to arrange a fit call. Prefer direct email?{" "}
+            <a className="inline-link" href={`mailto:${CONTACT_EMAIL}`} data-track="fit-call-email">{CONTACT_EMAIL}</a>
           </p>
         )}
         {isFitCall && booking.external && (
           <p className="fit-call-note">
-            <a href={booking.href} target="_blank" rel="noreferrer" className="inline-link">
+            <a href={booking.href} target="_blank" rel="noreferrer" className="inline-link" data-track="external-scheduler">
               Prefer to pick a time directly? Open the scheduler <ArrowUpRight size={14} />
             </a>
           </p>
@@ -1079,8 +1363,7 @@ export function StartPage() {
         {projectContext && (
           <p className="fit-call-note">
             You are asking about something similar to <strong>{projectContext.name}</strong>:
-            a founder-built reference implementation, not client work. Mention what you would
-            want done differently in the form below.
+            a founder-built reference implementation, not client work. Mention what your team needs built differently in the brief below.
           </p>
         )}
       </PageHero>
@@ -1089,29 +1372,29 @@ export function StartPage() {
           <div>
             <SectionHeading
               eyebrow="WHAT HAPPENS NEXT"
-              title="A useful first message is enough."
-              children="Khalid Murtala reviews every inquiry personally and replies if the project looks like a good fit. No pitch deck required. If it is not the right fit, he will say so clearly."
+              title="A clear first message is enough."
+              children="Khalid Murtala reviews every inquiry personally and replies if the project looks like a good fit. No pitch deck required. If it is not the right fit, you will be told directly."
             />
             <div className="boundary-list">
-              <div className="boundary-item">Describe the problem or product in plain English.</div>
-              <div className="boundary-item">Select the type of engagement that best fits.</div>
-              <div className="boundary-item">Share what a successful first version would look like.</div>
+              <div className="boundary-item">Describe the problem or operational bottleneck in plain English.</div>
+              <div className="boundary-item">Select the route or engagement tier that best matches your timeline.</div>
+              <div className="boundary-item">Receive a direct, candid response within two business days.</div>
             </div>
             <div className="fit-check-panel">
               <strong>Prefer to ask one question first?</strong>
-              <p>Email directly if you want to check fit before completing the form.</p>
-              <a className="inline-link" href={`mailto:${CONTACT_EMAIL}`}>
+              <p>Email directly if you want to check technical feasibility or availability before completing the form.</p>
+              <a className="inline-link" href={`mailto:${CONTACT_EMAIL}`} data-track="direct-email-inquiry">
                 {CONTACT_EMAIL} <ArrowUpRight size={14} />
               </a>
             </div>
             <div className="fit-check-panel">
               <strong>When it's not a fit</strong>
-              <p>To save us both time, please don't enquire if the work needs any of these:</p>
+              <p>To respect your time, please don't enquire if your project requires:</p>
               <div className="boundary-list" style={{ marginTop: 12 }}>
-                <div className="boundary-item">Formal smart-contract audits or security certification.</div>
-                <div className="boundary-item">Guaranteed users, revenue, or product-market fit.</div>
-                <div className="boundary-item">Open-ended or undefined scope.</div>
-                <div className="boundary-item">Token economics or investment advice.</div>
+                <div className="boundary-item">Formal smart-contract audits or mathematical penetration testing.</div>
+                <div className="boundary-item">Guaranteed users, token liquidity, or product-market fit.</div>
+                <div className="boundary-item">Unbounded, open-ended development without defined milestones.</div>
+                <div className="boundary-item">Token economics speculation or financial investment advice.</div>
               </div>
             </div>
           </div>
@@ -1121,8 +1404,8 @@ export function StartPage() {
               <div className="form-success" role="status" aria-live="polite">
                 <div className="success-icon" aria-hidden="true"><Check size={22} strokeWidth={2.5} /></div>
                 <div className="success-copy">
-                  <strong>Your message is in.</strong>
-                  <p>Khalid will review the details and reply if the project looks like a good fit.</p>
+                  <strong>Inquiry received.</strong>
+                  <p>Khalid reviews every inquiry personally. If the project looks like a fit, you will receive a reply within two business days with the recommended next step. If it is not a fit, you will be told directly.</p>
                   <span>Thank you for reaching out.</span>
                 </div>
               </div>
@@ -1130,27 +1413,22 @@ export function StartPage() {
               <form onSubmit={submit} noValidate>
                 <div className="form-grid">
                   <Field label="Full name" name="name" value={form.name} onChange={update} error={errors.name} required />
-                  <Field label="Email address" name="email" type="email" value={form.email} onChange={update} error={errors.email} required />
+                  <Field label="Email or preferred contact method" name="email" type="email" value={form.email} onChange={update} error={errors.email} required hint="Email address, Telegram handle, or Discord username" />
                   <Field label="Company or project name" name="company" value={form.company} onChange={update} />
-                  <Field label="Project URL (if you have one)" name="projectUrl" value={form.projectUrl} onChange={update} />
-                  <Field label="Describe the problem or product" name="description" as="textarea" value={form.description} onChange={update} error={errors.description} required className="full" hint="What problem are you solving? What does a useful first version need to do? Minimum 30 characters." />
-                  <Field label="Type of engagement" name="situation" as="select" value={form.situation} onChange={update} className="full">
+                  <Field label="Project or protocol website / repo URL" name="projectUrl" value={form.projectUrl} onChange={update} hint="Optional: link to existing dApp, GitHub, or documentation" />
+                  <Field label="What does the team do?" name="teamContext" as="textarea" value={form.teamContext} onChange={update} className="full" hint="Brief summary of your protocol, DAO, dApp, or community." />
+                  <Field label="What problem are you trying to solve?" name="description" as="textarea" value={form.description} onChange={update} error={errors.description} required className="full" hint="Describe the bottleneck, manual process, or capability you need built. Minimum 30 characters." />
+                  <Field label="Current workflow or tools" name="workflow" as="textarea" value={form.workflow} onChange={update} className="full" hint="Optional: Discord bots, Safe multisig, spreadsheets, RPC APIs, internal dashboards, etc." />
+                  <Field label="Preferred route" name="situation" as="select" value={form.situation} onChange={update} className="full">
                     <option value="not-sure">Not sure yet, help me figure it out</option>
                     <option value="discovery">Product and Technical Discovery (from $750)</option>
                     <option value="integration-sprint">AI Agent or Web3 Integration Sprint (from $2,500)</option>
                     <option value="product-build">Focused dApp or Web3 Product Build (from $6,000)</option>
                     <option value="embedded">Embedded Product Engineering (from $2,000/month)</option>
-                    <option value="product-discovery">Product Discovery Sprint (service page)</option>
-                    <option value="web3-mvp-development">AI-Native Web3 Product Build (service page)</option>
-                    <option value="ai-agent-solana-engineering">AI Agent & Solana Engineering (service page)</option>
+                    <option value="spellbook">Spellbook or custom agent request</option>
+                    <option value="fit-call">Book a fit call discussion</option>
                   </Field>
-                  <Field label="Where are you in the process?" name="stage" as="select" value={form.stage} onChange={update}>
-                    <option value="idea">I have an idea or problem</option>
-                    <option value="prototype">I have a rough prototype</option>
-                    <option value="spec">I have a specification or detailed concept</option>
-                    <option value="early-product">I have an early product that needs work</option>
-                  </Field>
-                  <Field label="Ideal timeline" name="timeline" as="select" value={form.timeline} onChange={update}>
+                  <Field label="Desired timeline" name="timeline" as="select" value={form.timeline} onChange={update}>
                     <option value="">Not sure</option>
                     <option value="asap">As soon as possible</option>
                     <option value="1-month">Within 1 month</option>
@@ -1160,11 +1438,11 @@ export function StartPage() {
                   <Field label="Rough budget range" name="budget" as="select" value={form.budget} onChange={update}>
                     <option value="">Prefer not to say yet</option>
                     <option value="under-2k">Under $2,000</option>
-                    <option value="2k-10k">$2,000  -  $10,000</option>
-                    <option value="10k-25k">$10,000  -  $25,000</option>
+                    <option value="2k-10k">$2,000 - $10,000</option>
+                    <option value="10k-25k">$10,000 - $25,000</option>
                     <option value="25k-plus">$25,000+</option>
                   </Field>
-                  <Field label="What is the most important milestone or what's stuck?" name="success" as="textarea" value={form.success} onChange={update} className="full" hint="Optional: the roadmap milestone you need to hit, or where you are currently stuck." />
+                  <Field label="What does a successful first version look like?" name="success" as="textarea" value={form.success} onChange={update} className="full" hint="Optional: key acceptance criteria, delivered milestones, or what would make this a win." />
                   <div className="field full">
                     <label>
                       <input
@@ -1188,13 +1466,14 @@ export function StartPage() {
                       disabled={submitA11y.disabled}
                       aria-busy={submitA11y.busy}
                       aria-live="polite"
+                      data-track="inquiry-submit"
                     >
                       {formState === "submitting" ? (
                         <><Loader2 size={15} className="submit-spinner" /> Sending…</>
                       ) : "Start the conversation"}
                     </button>
                     <p className="form-note" style={{ marginTop: 12 }}>
-                      Typically reviewed within two business days. No automated responses.
+                      Typically reviewed within two business days. No automated replies.
                     </p>
                   </div>
                 </div>
@@ -1316,8 +1595,8 @@ export function ProfilePage() {
               </p>
               <h3>Availability</h3>
               <ul>
-                <li>Project-based client work: open, starting with a fit conversation.</li>
-                <li>AI/Web3 engineering roles: open to credible inbound opportunities.</li>
+                <li>Fixed-scope sprints &amp; custom builds: accepting new client engagements, starting with a short fit conversation.</li>
+                <li>Direct founder execution: you work straight with Khalid from scoping through 30-day post-launch coverage.</li>
                 <li>Reviews every inquiry personally, typically within two business days.</li>
               </ul>
             </div>
@@ -1866,7 +2145,7 @@ export function FoundingDeploymentsPage() {
           <div className="trust-section-card">
             <h3>Founding Deployment Pricing</h3>
             <p style={{ color: "var( - muted)", marginBottom: 16 }}>
-              Discounted pricing tiers for the 5 founding slots:
+              One-off fixed pricing for the 5 founding slots (50% upfront to start, 50% on verified handover; zero monthly fee from us, client covers own API/hosting keys):
             </p>
             <ul>
               <li><strong>Community Phishing & Raid Shield:</strong> $1,200 (Standard: $1,800)</li>

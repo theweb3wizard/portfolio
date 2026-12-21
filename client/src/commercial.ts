@@ -12,99 +12,109 @@ export type Engagement = {
   priceLabel: string;
   duration: string;
   deliverables: string[];
+  exclusions?: string[];
   cta: string;
   /** Value preselected in the /start inquiry form. */
   inquiryType: string;
 };
 
 export const PRICE_DISCLAIMER =
-  "Starting prices are indicative. Final scope, timeline, integrations, and price are confirmed after a fit conversation.";
+  "Indicative starting price. 50% upfront to start, 50% on verified handover. Final scope, timeline, integrations, and price are confirmed after a 15-minute fit call.";
 
 export const engagements: Engagement[] = [
   {
     id: "discovery",
     index: "01",
-    name: "Product and Technical Discovery",
-    tagline: "Clarify what to build first before committing to a build.",
+    name: "Treasury & Payout Ops Diagnostic",
+    tagline: "Map your wallets, Safe signers, and reconciliation leaks before building.",
     forWho:
-      "For founders with a problem, idea, or rough concept who need to clarify what to build first.",
+      "For finance or ops leads who need a clean wallet registry, risk map, and automation plan in 3–5 days.",
     priceLabel: "Starting from $750",
-    duration: "Typical duration: 3–7 days",
+    duration: "Typical duration: 3–5 days",
     deliverables: [
-      "Problem clarification",
-      "User and workflow definition",
-      "Technical feasibility",
-      "MVP scope",
-      "Architecture direction",
-      "Risk and limitation review",
-      "Build roadmap",
+      "Full wallet-to-entity registry (Safes, EOAs, initiative wallets)",
+      "60-day payout & duplicate-payment leak check",
+      "Safe signer threshold & post-Defender gap review",
+      "Accountant CSV / subledger mapping plan (Xero, QBO, Bitwave, Cryptio)",
+      "Fixed-scope implementation roadmap (100% credited if you book a sprint)",
     ],
-    cta: "Start with Discovery",
+    exclusions: [
+      "Formal smart-contract audits",
+      "CPA tax filings or GAAP/IFRS financial sign-off",
+      "Holding private keys or acting as a multisig signer",
+    ],
+    cta: "Book a Diagnostic",
     inquiryType: "discovery",
   },
   {
     id: "integration-sprint",
     index: "02",
-    name: "AI Agent or Web3 Integration Sprint",
-    tagline: "One defined capability, implemented and handed over.",
+    name: "7-Day Stablecoin Payout & Pre-Accounting Sprint",
+    tagline: "Eliminate spreadsheet payout errors and hand your CPA a clean close pack.",
     forWho:
-      "For teams that know the capability they need and want a focused implementation.",
-    priceLabel: "Starting from $2,500",
-    duration: "Typical duration: 1–2 weeks",
+      "For Web3 teams & DAOs paying global contributors in USDC/USDT who want error-free Safe batches and clean reconciliation.",
+    priceLabel: "Starting from $2,000",
+    duration: "Typical duration: 7–10 days (50% upfront / 50% on handover)",
     deliverables: [
-      "One defined AI agent or workflow",
-      "API, wallet, blockchain, or platform integration",
-      "Basic interface",
-      "Core behaviour testing",
-      "Documentation",
-      "Handover",
+      "Standardized contributor invoice intake & duplicate/address-change checks",
+      "Non-custodial Safe Transaction Builder JSON batch generator (zero key custody)",
+      "Read-only Safe & outflow alerts to Telegram/Slack (post-Defender ready)",
+      "Accountant-ready labelled CSV export (Xero, QuickBooks, Bitwave, Cryptio)",
+      "Dry-run payout test, private repo handover & 30-day bug-fix coverage",
     ],
-    cta: "Discuss an Integration",
+    exclusions: [
+      "Formal smart-contract security audits",
+      "Holding master private keys or signing Safe transactions",
+      "Signed GAAP/IFRS statements or tax filings (handed to your CPA)",
+    ],
+    cta: "Start a 7-Day Sprint",
     inquiryType: "integration-sprint",
   },
   {
     id: "product-build",
     index: "03",
-    name: "Focused dApp or Web3 Product Build",
-    tagline: "A focused working product, shipped with documentation.",
+    name: "Custom Treasury & AI Ops Build",
+    tagline: "Multi-chain payout console, custom API/ERP wiring, and full workflow automation.",
     forWho:
-      "For founders with a validated problem, prototype, specification, or clear product direction.",
-    priceLabel: "Starting from $6,000",
-    duration: "Typical duration: 3–8 weeks depending on scope",
+      "For funded protocols and startups needing custom multi-entity controls, internal ops dashboards, or AI × Web3 tooling.",
+    priceLabel: "Starting from $5,000",
+    duration: "Typical duration: 3–6 weeks (milestone-based)",
     deliverables: [
-      "Focused product scope",
-      "Frontend",
-      "Backend",
-      "AI or Web3 integration where relevant",
-      "Wallet or API integration where relevant",
-      "Deployment support",
-      "Documentation",
-      "Known limitations",
-      "Handover",
+      "Custom internal ops dashboard or multi-user approval console",
+      "Multi-chain EVM / Solana wallet sync and token-flow reporting",
+      "AI-assisted anomaly triage with deterministic guardrails",
+      "Deployment onto your own infra & private GitHub handover",
+      "Full documentation, known limitations & 30-day coverage",
     ],
-    cta: "Discuss a Product Build",
+    exclusions: [
+      "Formal smart-contract security audits or certifications",
+      "Tokenomics or financial investment advice",
+      "Custodying client funds or keys",
+    ],
+    cta: "Scope a Custom Build",
     inquiryType: "product-build",
   },
   {
     id: "embedded",
     index: "04",
-    name: "Embedded Product Engineering",
-    tagline: "Founder-level capacity inside your team.",
+    name: "Done-For-You Monthly Ops & Close Retainer",
+    tagline: "We run your payout prep, Safe alerts, and month-end pre-accounting pack for you.",
     forWho:
-      "For a team that needs additional founder-level product engineering capacity.",
-    priceLabel: "Starting from $2,000/month",
-    duration: "Monthly or milestone-based",
+      "For lean Web3 teams that want the clean monthly outcome without hiring an $80k+ full-time ops person.",
+    priceLabel: "Starting from $750/month",
+    duration: "Monthly async retainer (business-hours SLA)",
     deliverables: [
-      "Feature development",
-      "AI integrations",
-      "Web3 integrations",
-      "Bug fixing",
-      "Product prototyping",
-      "Code review",
-      "Documentation",
-      "Technical collaboration",
+      "Weekly/bi-weekly payout verification & Safe batch JSON prep",
+      "Continuous read-only Safe & anomaly monitoring maintenance",
+      "Month-end pre-accounting tie-out & labelled CPA export pack",
+      "Ongoing RPC, API, and workflow updates",
     ],
-    cta: "Work With Khalid",
+    exclusions: [
+      "Unbounded 24/7 on-call emergency response",
+      "Signing multisig transactions or holding custody",
+      "Licensed CPA tax filing or audit sign-off",
+    ],
+    cta: "Discuss Monthly Ops",
     inquiryType: "embedded",
   },
 ];

@@ -65,7 +65,7 @@ const faqItems = [
   },
   {
     question: "How does pricing work?",
-    answer: "There are four starting points: Product and Technical Discovery from $750, AI Agent or Web3 Integration Sprint from $2,500, Focused dApp or Web3 Product Build from $6,000, and Embedded Product Engineering from $2,000/month. Indicative starting price. Final scope, timeline, integrations, and price are confirmed after a fit conversation."
+    answer: "Four clear options: Treasury & Payout Ops Diagnostic from $750 (3–5 days, credited toward a sprint), 7-Day Stablecoin Payout & Pre-Accounting Sprint from $2,000 (50% upfront / 50% on handover), Custom Treasury & AI Ops Build from $5,000, and Done-For-You Monthly Ops Retainer from $750/month. Zero private-key custody; final scope is confirmed after a 15-minute fit call."
   },
   {
     question: "What happens after I submit an enquiry?",
@@ -140,36 +140,36 @@ export function EngagementsSection() {
 export function ProblemLedSection() {
   const problems = [
     {
-      title: "Protect Web3 communities",
+      title: "Stop spreadsheet stablecoin payout errors",
       description:
-        "Detect phishing raids, suspicious links, compromised moderator activity, and dangerous community behaviour across Discord and Telegram.",
-      cta: "Explore community agents",
-      href: "/ai-agents",
-      eyebrow: "COMMUNITY INTEGRITY",
+        "Replace Slack/Google Sheet invoice chasing with verified contributor intake, duplicate/address-change checks, Safe batch JSON prep, and accountant-ready CSVs.",
+      cta: "Book a 7-day sprint",
+      href: "/start?type=integration-sprint",
+      eyebrow: "PAYOUT CONTROLS & PRE-ACCOUNTING",
     },
     {
-      title: "Automate repetitive Web3 operations",
+      title: "Replace retired Defender & blind Safe checks",
       description:
-        "Reduce manual work around contributor payments, DAO operations, support workflows, reporting, and approval processes.",
-      cta: "Explore operations agents",
+        "Get read-only Safe multisig monitoring, signer/threshold change alerts, and Telegram/Slack incident routing without giving up custody or touching private keys.",
+      cta: "Explore Safe ops & Spellbook",
       href: "/services/ai-agent-solana-engineering",
-      eyebrow: "OPERATIONS & AUTOMATION",
+      eyebrow: "MULTISIG & TREASURY OPS",
     },
     {
-      title: "Understand on-chain activity",
+      title: "Track wallets and approval risks cleanly",
       description:
-        "Turn wallet, treasury, transaction, and protocol data into useful alerts, investigation workflows, and plain-English decisions.",
+        "Turn raw multi-chain wallet activity into labelled registries, unlimited-approval risk flags, and plain-English close packs for your external CPA.",
       cta: "Explore intelligence tools",
       href: "/work",
-      eyebrow: "ON-CHAIN INTELLIGENCE",
+      eyebrow: "ON-CHAIN RECONCILIATION",
     },
     {
-      title: "Ship focused product capabilities",
+      title: "Ship focused AI × Web3 ops workflows",
       description:
-        "Build one important AI, wallet, API, Solana, or EVM capability without committing to an unnecessarily large product.",
-      cta: "Explore product engineering",
+        "Wire custom internal dashboards, HTTP 402 agent billing, or Solana/EVM automation around your existing stack without hiring a $100k+ full-time team.",
+      cta: "Explore custom builds",
       href: "/services/web3-mvp-development",
-      eyebrow: "PRODUCT ENGINEERING",
+      eyebrow: "CUSTOM OPS ENGINEERING",
     },
   ];
 
@@ -397,16 +397,16 @@ export function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
-            <span className="eyebrow">AI-NATIVE WEB3 PRODUCT STUDIO</span>
-            <h1>Turn Your Web3 Problem Into a Working Product.</h1>
+            <span className="eyebrow">NON-CUSTODIAL WEB3 TREASURY &amp; OPS</span>
+            <h1>Stop Running Stablecoin Payouts Out of Spreadsheets.</h1>
             <p className="hero-identity">
-              Khalid Murtala, founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs.
+              Khalid Murtala, founder of The Web3 Wizard Labs. Done-for-you payout controls, Safe ops, and pre-accounting reconciliation.
             </p>
             <p className="hero-copy">
-              The Web3 Wizard Labs is a founder-led AI-native Web3 product studio helping founders and teams build secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs.
+              We help funded Web3 startups, protocols, and DAOs eliminate manual Safe batch errors, track multi-wallet payouts, and hand their CPA clean, labelled close packs in 7 days — without ever touching private keys.
             </p>
             <div className="hero-actions">
-              <ButtonLink href="/start">Start a conversation</ButtonLink>
+              <ButtonLink href="/start?type=integration-sprint">Book a 7-Day Sprint</ButtonLink>
               <a
                 href="https://spellbook.theweb3wizard.xyz"
                 target="_blank"
@@ -424,10 +424,10 @@ export function Home() {
             </div>
             <p className="availability-badge">
               <span className="availability-dot" aria-hidden="true" />
-              Currently accepting project inquiries · Based in Kano, Nigeria (UTC+1)
+              Accepting 7-day sprints (50% upfront / 50% on handover) · UTC+1
             </p>
             <p className="hero-note">
-              Founder-led delivery. Clearly scoped work. Human-verified implementation. Full documentation and handover.
+              Zero private-key custody. Works with your existing Safe, Request Finance, Xero, QBO, Bitwave, or Cryptio.
             </p>
 
             {/* Qualification Strip */}
@@ -435,18 +435,18 @@ export function Home() {
               <div className="fit-card">
                 <h4><CheckCircle2 size={16} /> Best for teams that need:</h4>
                 <ul>
-                  <li>Protection against community phishing raids and compromised mods</li>
-                  <li>Safe multisig payout batching without manual spreadsheet errors</li>
-                  <li>Real-time wallet and treasury monitoring with zero private key custody</li>
-                  <li>A focused AI agent or on-chain workflow shipped to a fixed scope</li>
+                  <li>Error-free Safe multisig payout batches with duplicate and address-change checks</li>
+                  <li>Clean, labelled CSV close packs ready for your external CPA (Xero, QBO, Bitwave, Cryptio)</li>
+                  <li>Read-only Safe &amp; post-Defender transaction alerts to Telegram or Slack</li>
+                  <li>A 7-day operational fix without hiring a $100k+ full-time finance ops lead</li>
                 </ul>
               </div>
               <div className="not-fit-card">
                 <h4><XCircle size={16} /> Not a fit if you need:</h4>
                 <ul>
+                  <li>Signed GAAP/IFRS financial statements or licensed CPA tax filings</li>
                   <li>Formal smart-contract security audits or mathematical certifications</li>
-                  <li>Unbounded autonomous bots holding master treasury private keys</li>
-                  <li>Speculative token marketing or open-ended development without defined milestones</li>
+                  <li>A vendor that holds your private keys or acts as a multisig signer</li>
                 </ul>
               </div>
             </div>

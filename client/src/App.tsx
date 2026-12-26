@@ -24,7 +24,7 @@ import {
 import { useEffect } from "react";
 import { CLIENT_ROUTE_META, SITE_URL, ogImageFor } from "@shared/routeMeta";
 const OG_IMAGE_ALT =
-  "The Web3 Wizard: AI-Native Web3 Product Studio. Turn your Web3 problem into a working product.";
+  "The Web3 Wizard Labs: founder-led Web3 engineering.";
 
 /**
  * MetaManager keeps <head> metadata in sync during client-side navigation.

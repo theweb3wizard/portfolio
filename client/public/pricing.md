@@ -1,18 +1,18 @@
 # Pricing: The Web3 Wizard Labs
-> Non-custodial Web3 treasury, stablecoin payout controls, and pre-accounting operations by Khalid Murtala. Prices in USD. 50% upfront to start, 50% on verified handover. Zero private-key custody. Contact theweb3wizard00@gmail.com or https://www.theweb3wizard.xyz/start.
+> Non-custodial Web3 financial operations engineering by Khalid Murtala: payment reconciliation, workflow repair, treasury monitoring and transaction data cleanup. Prices in USD. Implementation sprints: 50% upfront, 50% on verified handover; custom builds milestone-based. Zero private-key custody. Contact theweb3wizard00@gmail.com or https://www.theweb3wizard.xyz/start.
 
 ## 1. Treasury & Payout Ops Diagnostic
-- **Price:** Starting from $750 (100% credited toward a 7-Day Sprint)
+- **Price:** Starting from $750 (100% credited toward the related implementation sprint)
 - **Duration:** 3–5 days
 - **For:** Finance or ops leads who need a full wallet registry, duplicate-payment check, and automation plan
 - **Includes:** Wallet-to-entity registry, 60-day payout leak audit, Safe signer/post-Defender gap review, CPA export mapping plan
 - **Enquire:** https://www.theweb3wizard.xyz/start?type=discovery
 
-## 2. 7-Day Stablecoin Payout & Pre-Accounting Sprint
+## 2. Payment & Treasury Implementation Sprint
 - **Price:** Starting from $2,000 (50% upfront / 50% on handover)
 - **Duration:** 7–10 days
-- **For:** Funded Web3 teams & DAOs paying global contributors in USDC/USDT who want error-free Safe batches and clean reconciliation
-- **Includes:** Contributor intake & duplicate/address-change checks, unsigned Safe Transaction Builder JSON generator, read-only Safe/Telegram alerts, accountant-ready CSV export (Xero, QBO, Bitwave, Cryptio), private repo handover & 30-day bug-fix coverage
+- **For:** Web3 payment businesses, protocols and DAOs needing a scoped payment, reconciliation, treasury or transaction data fix
+- **Includes:** Scoped implementation with agreed tests for relevant failure paths, traceable reporting or exports as appropriate, source and documentation handover, and 30-day defined-scope bug-fix coverage
 - **Enquire:** https://www.theweb3wizard.xyz/start?type=integration-sprint
 
 ## 3. Custom Treasury & AI Ops Build

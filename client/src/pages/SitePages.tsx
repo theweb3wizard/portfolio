@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link, useLocation, useRoute } from "wouter";
+import { Link, useRoute, useSearch } from "wouter";
 import { ArrowUpRight, Check, CheckCircle2, ChevronRight, ExternalLink, FileText, Github, Loader2, Lock, Printer, ShieldCheck, XCircle } from "lucide-react";
 import { ButtonLink, Faq, PageFrame, PageHero, ProjectCard, SectionHeading } from "@/components/SiteShell";
 import { SERVICE_DEPTH } from "@/content/serviceDepth";
@@ -15,7 +15,7 @@ import {
   PRICE_DISCLAIMER,
   engagements,
   getBookingHref,
-  normalizeInquiryType,
+  getInquiryContext,
   primarySkills,
   socialLinks,
   supportingCapabilities,
@@ -29,15 +29,15 @@ import { getInquiryFormState, getInquirySubmitA11y, shouldBlockInquirySubmit } f
 const faqItems = [
   {
     question: "What does The Web3 Wizard do?",
-    answer: "The Web3 Wizard Labs is a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams. The studio is operated by Khalid Murtala."
+    answer: "The Web3 Wizard Labs is Khalid Murtala's founder-led Web3 financial operations engineering studio. It helps crypto teams reconcile stablecoin payments, repair payment workflows, monitor treasury activity and clean transaction data. AI agents, dApps and custom integrations remain available for scoped builds."
   },
   {
     question: "Who is it for?",
-    answer: "Early-stage Web3 founders and small teams with a validated problem, prototype, product idea, or roadmap milestone, and who need AI agents, AI × Web3 product engineering, or a focused decentralised application built."
+    answer: "Web3 payment businesses, fintech teams, protocols, DAOs and finance or operations teams with a specific payment, reconciliation, treasury or transaction-data problem. Teams needing a focused AI agent or dApp can also discuss a custom build."
   },
   {
     question: "What types of projects do you accept?",
-    answer: "Focused scopes: AI agents and agentic workflows, Solana and EVM application features, wallet intelligence and on-chain data tools, Telegram and Discord tools, Web3 automation, and focused product MVPs. If a project needs an open-ended build or an entire company built, it is not a fit."
+    answer: "Stablecoin payment reconciliation, payment workflow and webhook repair, read-only treasury monitoring and approval workflows, and crypto transaction data cleanup. Custom AI agents, dApps and integrations can be scoped where they solve a defined problem."
   },
   {
     question: "Do you build AI agents?",
@@ -65,7 +65,7 @@ const faqItems = [
   },
   {
     question: "How does pricing work?",
-    answer: "Four clear options: Treasury & Payout Ops Diagnostic from $750 (3–5 days, credited toward a sprint), 7-Day Stablecoin Payout & Pre-Accounting Sprint from $2,000 (50% upfront / 50% on handover), Custom Treasury & AI Ops Build from $5,000, and Done-For-You Monthly Ops Retainer from $750/month. Zero private-key custody; final scope is confirmed after a 15-minute fit call."
+    answer: "A diagnostic starts from $750 (3–5 days), an implementation sprint from $2,000 (typically 7–10 days), a custom build from $5,000 (typically 3–6 weeks), and a defined-scope monthly retainer from $750/month. The diagnostic is credited toward the related sprint. Scope, price, timeline and acceptance criteria are agreed before work begins."
   },
   {
     question: "What happens after I submit an enquiry?",
@@ -139,47 +139,43 @@ export function EngagementsSection() {
 
 export function ProblemLedSection() {
   const problems = [
-    {
-      title: "Stop spreadsheet stablecoin payout errors",
-      description:
-        "Replace Slack/Google Sheet invoice chasing with verified contributor intake, duplicate/address-change checks, Safe batch JSON prep, and accountant-ready CSVs.",
-      cta: "Book a 7-day sprint",
-      href: "/start?type=integration-sprint",
-      eyebrow: "PAYOUT CONTROLS & PRE-ACCOUNTING",
-    },
-    {
-      title: "Replace retired Defender & blind Safe checks",
-      description:
-        "Get read-only Safe multisig monitoring, signer/threshold change alerts, and Telegram/Slack incident routing without giving up custody or touching private keys.",
-      cta: "Explore Safe ops & Spellbook",
-      href: "/services/ai-agent-solana-engineering",
-      eyebrow: "MULTISIG & TREASURY OPS",
-    },
-    {
-      title: "Track wallets and approval risks cleanly",
-      description:
-        "Turn raw multi-chain wallet activity into labelled registries, unlimited-approval risk flags, and plain-English close packs for your external CPA.",
-      cta: "Explore intelligence tools",
-      href: "/work",
-      eyebrow: "ON-CHAIN RECONCILIATION",
-    },
-    {
-      title: "Ship focused AI × Web3 ops workflows",
-      description:
-        "Wire custom internal dashboards, HTTP 402 agent billing, or Solana/EVM automation around your existing stack without hiring a $100k+ full-time team.",
-      cta: "Explore custom builds",
-      href: "/services/web3-mvp-development",
-      eyebrow: "CUSTOM OPS ENGINEERING",
-    },
-  ];
+  {
+    "title": "Stablecoin payment reconciliation",
+    "description": "Match on-chain payments to invoices, flag missing, duplicate or mismatched records, and deliver a traceable reconciliation report for your finance team.",
+    "cta": "Discuss payment reconciliation",
+    "href": "/start?type=integration-sprint",
+    "eyebrow": "RECONCILIATION"
+  },
+  {
+    "title": "Payment workflow and webhook repair",
+    "description": "Investigate delayed or missing payment events, broken integrations, duplicate webhooks and unclear payment status. Fix the specific failure and verify the recovery path.",
+    "cta": "Discuss payment workflow repair",
+    "href": "/start?type=integration-sprint",
+    "eyebrow": "PAYMENT RELIABILITY"
+  },
+  {
+    "title": "Treasury monitoring and approvals",
+    "description": "Set up read-only wallet and Safe activity monitoring, signer-change alerts or human approval workflows. Your own signers retain control of every transaction.",
+    "cta": "Discuss treasury monitoring",
+    "href": "/start?type=integration-sprint",
+    "eyebrow": "TREASURY CONTROLS"
+  },
+  {
+    "title": "Crypto transaction data cleanup",
+    "description": "Normalize wallet and transaction exports, identify unresolved records and prepare traceable CSV or JSON datasets for your internal finance team or external accountant.",
+    "cta": "Discuss transaction data",
+    "href": "/start?type=integration-sprint",
+    "eyebrow": "TRANSACTION DATA"
+  }
+];
 
   return (
     <section className="section" id="problems-solved">
       <div className="container">
         <SectionHeading
-          eyebrow="WHAT TEAMS HIRE THE WEB3 WIZARD TO SOLVE"
-          title="What teams hire The Web3 Wizard to solve"
-          children="Founder-led execution across four essential Web3 bottlenecks. Direct engineering without agency layers."
+          eyebrow="WHAT I CAN HELP YOU FIX"
+          title="Four ways to make your on-chain financial operations clearer."
+          children="Start with the problem your team needs solved. Scope, price and acceptance criteria are agreed before delivery."
         />
         <div className="routing-grid">
           {problems.map((p) => (
@@ -376,14 +372,38 @@ function FinalCtaSection() {
     <section className="cta-section">
       <div className="container">
         <span className="eyebrow">NEXT STEP</span>
-        <h2>Have a Web3 problem that needs to become a product?</h2>
+        <h2>Have a payment, treasury or data problem that needs a practical fix?</h2>
         <p>
-          Tell us what you are trying to build, where you are stuck, and what
-          a working first version needs to do.
+          Tell me where the workflow breaks, what tools you use and what a useful fix would look like.
         </p>
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-          <ButtonLink href="/start">Start a conversation</ButtonLink>
-          <BookFitCallButton />
+          <ButtonLink href="/start?intent=fit-call">Discuss your workflow</ButtonLink>
+          <ButtonLink href="/services" variant="secondary">See services and pricing</ButtonLink>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function RelevantProofSection() {
+  const proof = [
+    { title: "Bursar", detail: "Tempo testnet prototype for invoice and payment receipt verification.", href: "https://github.com/theweb3wizard/Bursar" },
+    { title: "Safe & Treasury Sentinel", detail: "Open-source prototype for read-only Safe activity and configuration alerts.", href: "https://github.com/theweb3wizard/safe-treasury-sentinel" },
+    { title: "CommunityOS", detail: "Founder-built prototype for operations workflows with human approval and escalation.", href: "https://github.com/theweb3wizard/Community-OS" },
+  ];
+  return (
+    <section className="section" id="relevant-proof">
+      <div className="container">
+        <SectionHeading eyebrow="TECHNICAL PROOF" title="See how I approach the work." children="These are founder-built prototypes, not client case studies or claimed production customer results." />
+        <div className="routing-grid">
+          {proof.map((item) => (
+            <div className="problem-card" key={item.title}>
+              <span className="eyebrow">FOUNDER-BUILT PROTOTYPE</span>
+              <h3>{item.title}</h3>
+              <p>{item.detail}</p>
+              <a href={item.href} className="inline-link" target="_blank" rel="noreferrer">Inspect the source <ArrowUpRight size={14} /></a>
+            </div>
+          ))}
         </div>
       </div>
     </section>
@@ -397,16 +417,16 @@ export function Home() {
       <section className="hero">
         <div className="container hero-grid">
           <div>
-            <span className="eyebrow">NON-CUSTODIAL WEB3 TREASURY &amp; OPS</span>
-            <h1>Stop Running Stablecoin Payouts Out of Spreadsheets.</h1>
+            <span className="eyebrow">NON-CUSTODIAL WEB3 FINANCIAL OPERATIONS</span>
+            <h1>Fix failed crypto payments. Keep your on-chain finances in order.</h1>
             <p className="hero-identity">
-              Khalid Murtala, founder of The Web3 Wizard Labs. Done-for-you payout controls, Safe ops, and pre-accounting reconciliation.
+              Khalid Murtala, founder of The Web3 Wizard Labs. Web3 payment, treasury and data engineering.
             </p>
             <p className="hero-copy">
-              We help funded Web3 startups, protocols, and DAOs eliminate manual Safe batch errors, track multi-wallet payouts, and hand their CPA clean, labelled close packs in 7 days — without ever touching private keys.
+              I help Web3 businesses reconcile stablecoin payments, repair payment integrations, monitor treasury activity and prepare clean transaction records for their finance teams. No private-key custody.
             </p>
             <div className="hero-actions">
-              <ButtonLink href="/start?type=integration-sprint">Book a 7-Day Sprint</ButtonLink>
+              <ButtonLink href="/start?intent=fit-call">Discuss your workflow</ButtonLink>
               <a
                 href="https://spellbook.theweb3wizard.xyz"
                 target="_blank"
@@ -424,10 +444,10 @@ export function Home() {
             </div>
             <p className="availability-badge">
               <span className="availability-dot" aria-hidden="true" />
-              Accepting 7-day sprints (50% upfront / 50% on handover) · UTC+1
+              Fixed-scope sprints from $2,000 · typically 7–10 days · UTC+1
             </p>
             <p className="hero-note">
-              Zero private-key custody. Works with your existing Safe, Request Finance, Xero, QBO, Bitwave, or Cryptio.
+              No private-key custody. Integrations with your existing tools are agreed during scoping.
             </p>
 
             {/* Qualification Strip */}
@@ -435,10 +455,10 @@ export function Home() {
               <div className="fit-card">
                 <h4><CheckCircle2 size={16} /> Best for teams that need:</h4>
                 <ul>
-                  <li>Error-free Safe multisig payout batches with duplicate and address-change checks</li>
-                  <li>Clean, labelled CSV close packs ready for your external CPA (Xero, QBO, Bitwave, Cryptio)</li>
-                  <li>Read-only Safe &amp; post-Defender transaction alerts to Telegram or Slack</li>
-                  <li>A 7-day operational fix without hiring a $100k+ full-time finance ops lead</li>
+                  <li>Payment matching with clear duplicate, missing-payment and discrepancy checks</li>
+                  <li>Clean wallet and transaction records for your finance team or accountant</li>
+                  <li>Read-only treasury alerts, human approvals and tested webhook recovery</li>
+                  <li>A focused implementation with measurable acceptance criteria</li>
                 </ul>
               </div>
               <div className="not-fit-card">
@@ -459,6 +479,8 @@ export function Home() {
 
       {/* Problem-Led Section immediately below hero */}
       <ProblemLedSection />
+      <RelevantProofSection />
+      <EngagementsSection />
 
       {/* Relationship with Spellbook */}
       <SpellbookSection />
@@ -487,9 +509,6 @@ export function Home() {
 
       {/* Zero-Client Transparency / Founding Deployments */}
       <FoundingDeploymentsSection />
-
-      {/* Service Offer Structure */}
-      <EngagementsSection />
 
       {/* Process */}
       <section className="section">
@@ -571,11 +590,15 @@ export function ServicesPage() {
     <PageFrame>
       <PageHero
         eyebrow="SERVICES"
-        title="Choose the engagement that fits your situation."
-        description="Three focused services built around how early-stage Web3 founders actually work. Start with the path that best matches where you are now."
+        title="Crypto payment, treasury and reconciliation services."
+        description="I help Web3 businesses fix a specific payment or finance workflow. Custom AI agents, dApps and integrations are also available for defined problems."
       />
+      <ProblemLedSection />
+      <RelevantProofSection />
+      <EngagementsSection />
       <div className="page-content">
         <div className="container">
+          <SectionHeading eyebrow="ADDITIONAL CAPABILITIES" title="Other custom engineering services" children="Choose a focused product or AI engineering engagement if your problem needs a different solution." />
           <div className="service-grid">
             {cards.map((service) => (
               <Link className="service-card" key={service.slug} href={`/services/${service.slug}`}>
@@ -585,18 +608,6 @@ export function ServicesPage() {
                 <span className="inline-link">Explore this service <ArrowUpRight size={14} /></span>
               </Link>
             ))}
-          </div>
-          <div className="pricing-strip">
-            <span className="eyebrow">INDICATIVE STARTING PRICES</span>
-            <div className="pricing-strip-row">
-              {engagements.map((engagement) => (
-                <Link key={engagement.id} href={`/start?type=${engagement.inquiryType}`}>
-                  <strong>{engagement.priceLabel}</strong>
-                  <span>{engagement.name}</span>
-                </Link>
-              ))}
-            </div>
-            <p>{PRICE_DISCLAIMER}</p>
           </div>
           <div className="split-callout" style={{ marginTop: 80 }}>
             <div>
@@ -960,7 +971,7 @@ export function AboutPage() {
       <PageHero
         eyebrow="ABOUT THE FOUNDER & STUDIO"
         title="About Khalid Murtala | The Web3 Wizard Labs"
-        description="Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams."
+        description="Khalid Murtala is the founder and AI/Web3 engineer behind The Web3 Wizard Labs. He focuses on crypto payment workflows, reconciliation, non-custodial treasury operations and transaction data, with custom AI agents, dApps and integrations as additional engineering capabilities."
       />
       <div className="page-content">
         <div className="container about-grid">
@@ -1007,7 +1018,7 @@ export function AboutPage() {
           <div>
             <h2>Founder biography &amp; technical focus</h2>
             <p className="about-copy">
-              Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams.
+              Khalid Murtala is the founder and AI/Web3 engineer behind The Web3 Wizard Labs. He focuses on crypto payment workflows, reconciliation, non-custodial treasury operations and transaction data, with custom AI agents, dApps and integrations as additional engineering capabilities.
             </p>
             <p className="about-copy">
               His engineering work focuses on turning complex on-chain mechanisms and AI capabilities into coherent, bounded, human-usable products. This includes autonomous Telegram and Discord operational agents, Solana event monitors and token-flow filters, EVM wallet intelligence heuristics, and Safe multisig batching pipelines.
@@ -1089,7 +1100,7 @@ export function KhalidMurtalaPage() {
       <PageHero
         eyebrow="FOUNDER & AI/WEB3 PRODUCT ENGINEER"
         title="Khalid Murtala · The Web3 Wizard"
-        description="Khalid Murtala is the founder and AI/Web3 Product Engineer behind The Web3 Wizard Labs, a founder-led AI-native Web3 product studio building secure AI agents, Web3 automation, Solana and EVM applications, dApps, and focused MVPs for Web3 teams."
+        description="Khalid Murtala is the founder and AI/Web3 engineer behind The Web3 Wizard Labs. He focuses on crypto payment workflows, reconciliation, non-custodial treasury operations and transaction data, with custom AI agents, dApps and integrations as additional engineering capabilities."
       >
         <div className="hero-actions">
           <ButtonLink href="/start">Start a conversation</ButtonLink>
@@ -1303,18 +1314,14 @@ export function InsightDetailPage() {
 // ─── Start / Contact Page ─────────────────────────────────────────────────────
 
 export function StartPage() {
-  const [location] = useLocation();
-  const params = new URLSearchParams(location.split("?")[1] || "");
-  const initialType = normalizeInquiryType(params.get("type"));
-  const projectParam = params.get("project") || "";
-  const isFitCall = params.get("intent") === "fit-call";
+  const { initialType, projectParam, isFitCall } = getInquiryContext(useSearch());
   const projectContext = projects.find((item) => item.slug === projectParam);
   const booking = getBookingHref();
   const mutation = trpc.inquiries.create.useMutation();
   const [sent, setSent] = useState(false);
   const [form, setForm] = useState({
-    name: "", email: "", company: "", projectUrl: "", teamContext: "",
-    description: "", workflow: "",
+    name: "", email: "", company: "", projectUrl: "",
+    description: "",
     situation: isFitCall ? "fit-call" : initialType, stage: "idea", timeline: "", budget: "",
     success: "", consent: false, website: "",
   });
@@ -1328,7 +1335,7 @@ export function StartPage() {
     if (shouldBlockInquirySubmit(formState)) return;
     const next: Record<string, string> = {};
     if (form.name.trim().length < 2) next.name = "Please add your name.";
-    if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Please add a valid email or contact handle.";
+    if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Please add a valid email address.";
     if (form.description.trim().length < 30) next.description = "Please share at least 30 characters about the problem you are solving.";
     if (!form.consent) next.consent = "Consent is required so we can reply.";
     setErrors(next);
@@ -1344,8 +1351,8 @@ export function StartPage() {
     <PageFrame>
       <PageHero
         eyebrow="START A CONVERSATION"
-        title={isFitCall ? "Book a fit call. Start with a message." : "Turn your Web3 problem into a working product."}
-        description="You do not need an exhaustive brief. Tell us what you are trying to build, what problem your team is solving, and what a useful first version needs to accomplish."
+        title={isFitCall ? "Arrange a short fit call." : "Tell me what needs fixing."}
+        description="A short description is enough to start. I will review your request and suggest the next step if the problem fits."
       >
         {isFitCall && !booking.external && (
           <p className="fit-call-note">
@@ -1377,7 +1384,7 @@ export function StartPage() {
             />
             <div className="boundary-list">
               <div className="boundary-item">Describe the problem or operational bottleneck in plain English.</div>
-              <div className="boundary-item">Select the route or engagement tier that best matches your timeline.</div>
+              <div className="boundary-item">Choose an engagement if you already know what you need, or leave it as not sure.</div>
               <div className="boundary-item">Receive a direct, candid response within two business days.</div>
             </div>
             <div className="fit-check-panel">
@@ -1413,21 +1420,23 @@ export function StartPage() {
               <form onSubmit={submit} noValidate>
                 <div className="form-grid">
                   <Field label="Full name" name="name" value={form.name} onChange={update} error={errors.name} required />
-                  <Field label="Email or preferred contact method" name="email" type="email" value={form.email} onChange={update} error={errors.email} required hint="Email address, Telegram handle, or Discord username" />
-                  <Field label="Company or project name" name="company" value={form.company} onChange={update} />
-                  <Field label="Project or protocol website / repo URL" name="projectUrl" value={form.projectUrl} onChange={update} hint="Optional: link to existing dApp, GitHub, or documentation" />
-                  <Field label="What does the team do?" name="teamContext" as="textarea" value={form.teamContext} onChange={update} className="full" hint="Brief summary of your protocol, DAO, dApp, or community." />
-                  <Field label="What problem are you trying to solve?" name="description" as="textarea" value={form.description} onChange={update} error={errors.description} required className="full" hint="Describe the bottleneck, manual process, or capability you need built. Minimum 30 characters." />
-                  <Field label="Current workflow or tools" name="workflow" as="textarea" value={form.workflow} onChange={update} className="full" hint="Optional: Discord bots, Safe multisig, spreadsheets, RPC APIs, internal dashboards, etc." />
+                  <Field label="Email address" name="email" type="email" value={form.email} onChange={update} error={errors.email} required />
+                  <Field label="What problem are you trying to solve?" name="description" as="textarea" value={form.description} onChange={update} error={errors.description} required className="full" hint="Tell me what is broken or taking too much time (at least 30 characters). Do not include private keys, seed phrases or sensitive customer data." />
                   <Field label="Preferred route" name="situation" as="select" value={form.situation} onChange={update} className="full">
                     <option value="not-sure">Not sure yet, help me figure it out</option>
-                    <option value="discovery">Product and Technical Discovery (from $750)</option>
-                    <option value="integration-sprint">AI Agent or Web3 Integration Sprint (from $2,500)</option>
-                    <option value="product-build">Focused dApp or Web3 Product Build (from $6,000)</option>
-                    <option value="embedded">Embedded Product Engineering (from $2,000/month)</option>
+                    {engagements.map((engagement) => (
+                      <option key={engagement.id} value={engagement.inquiryType}>
+                        {engagement.name} ({engagement.priceLabel.toLowerCase()})
+                      </option>
+                    ))}
                     <option value="spellbook">Spellbook or custom agent request</option>
                     <option value="fit-call">Book a fit call discussion</option>
                   </Field>
+                  <details className="field full">
+                    <summary>Optional project details</summary>
+                    <div className="form-grid" style={{ marginTop: 12 }}>
+                  <Field label="Company or project name" name="company" value={form.company} onChange={update} />
+                  <Field label="Project or protocol website / repo URL" name="projectUrl" value={form.projectUrl} onChange={update} hint="Optional: public project link" />
                   <Field label="Desired timeline" name="timeline" as="select" value={form.timeline} onChange={update}>
                     <option value="">Not sure</option>
                     <option value="asap">As soon as possible</option>
@@ -1443,6 +1452,8 @@ export function StartPage() {
                     <option value="25k-plus">$25,000+</option>
                   </Field>
                   <Field label="What does a successful first version look like?" name="success" as="textarea" value={form.success} onChange={update} className="full" hint="Optional: key acceptance criteria, delivered milestones, or what would make this a win." />
+                    </div>
+                  </details>
                   <div className="field full">
                     <label>
                       <input
@@ -1524,8 +1535,8 @@ export function ProfilePage() {
       <div className="profile-printable">
         <PageHero
           eyebrow="PROFILE: KHALID MURTALA"
-          title="Khalid Murtala, AI × Web3 Product Engineer"
-          description="I build AI agents, Web3 applications, wallet intelligence tools, automation systems, and focused product MVPs. My work combines TypeScript, React, Next.js, Node.js, LLM APIs, blockchain data, Solana, EVM integrations, and human-controlled agent workflows."
+          title="Khalid Murtala, Web3 Payment &amp; Treasury Engineer"
+          description="I help Web3 businesses reconcile stablecoin payments, repair payment integrations, monitor treasury activity and prepare clean transaction records for finance teams. AI agents, dApps and custom integrations are capabilities I use when the workflow needs them."
         >
           <div className="hero-actions">
             <ButtonLink href="/start">Start a Conversation</ButtonLink>
@@ -1542,10 +1553,7 @@ export function ProfilePage() {
             <div>
               <h2>Professional summary</h2>
               <p>
-                Founder of The Web3 Wizard / The Web3 Wizard Labs, a founder-led AI-native Web3
-                product studio. I turn real problems and roadmap milestones into focused working
-                products: AI agents, Solana applications, dApps, automation tools, and Web3 MVPs.
-                AI accelerates the work; I remain accountable for what ships.
+                Founder of The Web3 Wizard Labs. I focus on practical payment and financial operations engineering for Web3 teams. I also build AI agents, dApps, automation tools and focused products when they solve a defined business problem. AI accelerates the work; I remain accountable for what ships.
               </p>
               <h3>What I build</h3>
               <ul>
@@ -1816,7 +1824,7 @@ export function AiAgentsPage() {
               <SectionHeading
                 eyebrow="ENGAGEMENT"
                 title="One agent. Defined scope. Documented behaviour."
-                children="Agent work ships as an Integration Sprint: starting from $2,500, typically 1 - 2 weeks, with behaviour testing, documentation, and handover."
+                children="Focused agent or integration work can be scoped from $2,000, typically 7–10 days, with behaviour testing, documentation, and handover."
               />
             </div>
             <div className="callout-panel">

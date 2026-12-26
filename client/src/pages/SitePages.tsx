@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, CheckCircle2, ChevronRight, ExternalLink, FileText
 import { ButtonLink, Faq, PageFrame, PageHero, ProjectCard, SectionHeading } from "@/components/SiteShell";
 import { SERVICE_DEPTH } from "@/content/serviceDepth";
 import { SERVICE_FAQS } from "@shared/serviceFaqs";
+import { inquiryMessageFits } from "@shared/inquiryMessage";
 import { INSIGHT_BODIES } from "@/content/insights";
 import { projectNarrative } from "@/content/projectNarratives";
 import HeroConsole from "@/components/HeroConsole";
@@ -1337,6 +1338,11 @@ export function StartPage() {
     if (form.name.trim().length < 2) next.name = "Please add your name.";
     if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Please add a valid email address.";
     if (form.description.trim().length < 30) next.description = "Please share at least 30 characters about the problem you are solving.";
+    if (form.description.trim().length > 2000) next.description = "Please keep the problem description under 2,000 characters.";
+    if (form.success.trim().length > 2000) next.form = "Please keep the optional success criteria under 2,000 characters.";
+    if (!inquiryMessageFits(form)) {
+      next.form = `This inquiry is too long to deliver. Please shorten the message or optional details, or email ${CONTACT_EMAIL}. Your text has not been sent.`;
+    }
     if (!form.consent) next.consent = "Consent is required so we can reply.";
     setErrors(next);
     if (Object.keys(next).length) return;

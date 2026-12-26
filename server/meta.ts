@@ -322,7 +322,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/services": {
     title: "Crypto Payment & Treasury Services | The Web3 Wizard",
     description:
-      "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records. Scoped engineering and transparent deliverables.",
+      "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records.",
     schemas: [
       PERSON_SCHEMA,
       breadcrumb([

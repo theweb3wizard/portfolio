@@ -47,7 +47,7 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
   },
   "/services": {
     title: "Crypto Payment & Treasury Services | The Web3 Wizard",
-    description: "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records. Scoped engineering and transparent deliverables.",
+    description: "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records.",
   },
   "/services/product-discovery": {
     title: "Product Discovery Sprint | The Web3 Wizard",

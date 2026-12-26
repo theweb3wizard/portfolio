@@ -90,7 +90,7 @@ const productDiscovery = (
 
     <h2>What decides the cost and the length</h2>
     <p>
-      Discovery starts from $750 and typically runs three to seven days. Three things move
+      Discovery starts from $750 and typically runs three to five days. Three things move
       the number:
     </p>
     <ul>
@@ -250,7 +250,7 @@ const web3MvpDevelopment = (
 
     <h2>Cost and timeline, stated plainly</h2>
     <p>
-      Focused product builds start from $6,000 and typically run three to eight weeks. A
+      Focused custom builds start from $5,000 and typically run three to six weeks. A
       narrow product with one workflow and one integration sits at the short end. Multiple
       chains, complex wallet flows, several user roles, or a substantial AI component sit at
       the long end.
@@ -409,7 +409,7 @@ const aiAgentSolanaEngineering = (
 
     <h2>How the engagement runs</h2>
     <p>
-      A defined capability, typically one to two weeks, starting from $2,500.
+      A defined capability, typically 7–10 days, starting from $2,000.
     </p>
     <ol>
       <li>

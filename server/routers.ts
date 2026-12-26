@@ -1,6 +1,9 @@
 import { publicProcedure, router } from "./_core/trpc.js";
 import { z } from "zod";
 import { ENV } from "./_core/env.js";
+import { buildTelegramMessage, inquiryMessageFits } from "../shared/inquiryMessage.js";
+
+export { buildTelegramMessage } from "../shared/inquiryMessage.js";
 
 export const inquiryInputSchema = z.object({
   name: z.string().trim().min(2).max(100),
@@ -15,38 +18,24 @@ export const inquiryInputSchema = z.object({
   success: z.string().trim().max(2000).optional().default(""),
   consent: z.boolean().refine((value) => value === true, "Consent is required."),
   website: z.string().max(200).optional().default(""),
+}).superRefine((input, ctx) => {
+  if (!inquiryMessageFits(input)) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["description"],
+      message: "This inquiry is too long to deliver. Please shorten the optional details or description.",
+    });
+  }
 });
-
-export function buildTelegramMessage(input: z.infer<typeof inquiryInputSchema>): string {
-  const line = (emoji: string, label: string, value: string) =>
-    `${emoji} *${label}:* ${value || "n/a"}`;
-
-  return [
-    "🔔 *New Inquiry: The Web3 Wizard Labs*",
-    "",
-    line("👤", "Name", input.name),
-    line("📧", "Email", input.email),
-    line("🏢", "Company", input.company),
-    line("🔗", "URL", input.projectUrl || ""),
-    "",
-    line("📌", "Situation", input.situation),
-    line("📍", "Stage", input.stage),
-    line("⏱", "Timeline", input.timeline),
-    line("💰", "Budget", input.budget),
-    "",
-    "📝 *What they want to build:*",
-    input.description,
-    "",
-    "✅ *What success looks like:*",
-    input.success || "n/a",
-  ].join("\n");
-}
 
 export async function sendTelegramNotification(input: z.infer<typeof inquiryInputSchema>) {
   if (!ENV.telegramBotToken || !ENV.telegramChatId) {
     throw new Error("Telegram notification configuration is incomplete");
   }
 
+  if (!inquiryMessageFits(input)) {
+    throw new Error("Inquiry is too long for Telegram delivery");
+  }
   const response = await fetch(
     `https://api.telegram.org/bot${ENV.telegramBotToken}/sendMessage`,
     {
@@ -55,16 +44,23 @@ export async function sendTelegramNotification(input: z.infer<typeof inquiryInpu
       body: JSON.stringify({
         chat_id: ENV.telegramChatId,
         text: buildTelegramMessage(input),
-        parse_mode: "Markdown",
       }),
     }
   );
 
   if (!response.ok) {
-    const detail = await response.text();
-    throw new Error(`Telegram notification failed (${response.status}): ${detail}`);
+    throw new Error(`Telegram notification failed (${response.status})`);
   }
 
+  let result: unknown;
+  try {
+    result = await response.json();
+  } catch {
+    throw new Error("Telegram did not confirm delivery");
+  }
+  if (!result || typeof result !== "object" || !("ok" in result) || result.ok !== true) {
+    throw new Error("Telegram did not confirm delivery");
+  }
   return true;
 }
 

@@ -46,7 +46,7 @@ export const SERVICE_FAQS: Record<ServiceKey, ServiceFaq[]> = {
     {
       question: "How long does it take and what does it cost?",
       answer:
-        "Typically three to seven days, starting from $750. The exact figure depends on how much is already known and how many people need to be involved in the conversations. Scope and price are agreed in writing before any work starts.",
+        "Typically three to five days, starting from $750. The exact figure depends on how much is already known and how many people need to be involved in the conversations. Scope and price are agreed in writing before any work starts.",
     },
     {
       question: "Do you need access to my codebase or production systems?",
@@ -64,7 +64,7 @@ export const SERVICE_FAQS: Record<ServiceKey, ServiceFaq[]> = {
     {
       question: "What does a Web3 MVP cost?",
       answer:
-        "Focused product builds start from $6,000. The number moves with scope rather than ambition: how many integrations are included, how much of the user journey is in the first version, and how much has to happen on-chain. A written scope and fixed price come before any building.",
+        "Focused custom builds start from $5,000. The number moves with scope rather than ambition: how many integrations are included, how much of the user journey is in the first version, and how much has to happen on-chain. A written scope and fixed price come before any building.",
     },
     {
       question: "Do you write and audit smart contracts?",

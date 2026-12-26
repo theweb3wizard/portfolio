@@ -12,7 +12,7 @@
 export const SITE_URL = "https://www.theweb3wizard.xyz";
 export const OG_IMAGE = `${SITE_URL}/og-image.png`;
 export const OG_IMAGE_ALT =
-  "The Web3 Wizard: AI-Native Web3 Product Studio. Turn your Web3 problem into a working product.";
+  "The Web3 Wizard Labs: founder-led Web3 engineering.";
 
 const AUTHOR_NAME = "Khalid Murtala";
 const PERSONA = "The Web3 Wizard";
@@ -21,7 +21,7 @@ const ORG_NAME = "The Web3 Wizard Labs";
 // (ORG_NAME) is reserved for schema.org / legal / publisher fields.
 const SITE_NAME = PERSONA;
 const STUDIO_DESCRIPTION =
-  "The Web3 Wizard is a founder-led AI-native Web3 product studio. We help early-stage Web3 founders and small teams turn real problems and roadmap milestones into focused working products, specialising in AI agents, Solana applications, dApps, automation tools, and Web3 MVPs.";
+  "The Web3 Wizard Labs is Khalid Murtala's founder-led engineering studio. It helps Web3 businesses with stablecoin payment reconciliation, payment workflow repair, read-only treasury monitoring and transaction data cleanup, and also builds scoped AI agents, dApps and custom integrations.";
 
 // ─── Entity schemas ────────────────────────────────────────────────────────────
 
@@ -32,7 +32,7 @@ const PERSON_SCHEMA = {
   name: AUTHOR_NAME,
   alternateName: PERSONA,
   url: SITE_URL,
-  jobTitle: `Founder of ${PERSONA} / ${ORG_NAME}`,
+  jobTitle: `Web3 Payment & Treasury Engineer; founder of ${ORG_NAME}`,
   sameAs: [
     "https://github.com/theweb3wizard",
     "https://www.linkedin.com/in/theweb3wizard00",
@@ -62,6 +62,10 @@ const ORGANIZATION_SCHEMA = {
     alternateName: PERSONA,
   },
   knowsAbout: [
+    "Stablecoin payment reconciliation",
+    "Crypto payment integration repair",
+    "Non-custodial treasury monitoring",
+    "Crypto transaction data engineering",
     "AI agents",
     "Solana application development",
     "Web3 product development",
@@ -101,96 +105,96 @@ const WEBSITE_SCHEMA = {
 const FAQ_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
+  "mainEntity": [
     {
       "@type": "Question",
-      name: "What does The Web3 Wizard do?",
-      acceptedAnswer: {
+      "name": "What does The Web3 Wizard do?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "The Web3 Wizard (The Web3 Wizard Labs) is a founder-led AI-native Web3 product studio. We help early-stage founders and small teams turn problems and product ideas into focused working products: AI agents, Solana applications, dApps, automation tools, and Web3 MVPs.",
-      },
+        "text": "The Web3 Wizard Labs is Khalid Murtala's founder-led Web3 financial operations engineering studio. It helps crypto teams reconcile stablecoin payments, repair payment workflows, monitor treasury activity and clean transaction data. AI agents, dApps and custom integrations remain available for scoped builds."
+      }
     },
     {
       "@type": "Question",
-      name: "Who is it for?",
-      acceptedAnswer: {
+      "name": "Who is it for?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Early-stage Web3 founders and small teams with a validated problem, prototype, product idea, or roadmap milestone, and who need AI agents, AI × Web3 product engineering, or a focused decentralised application built.",
-      },
+        "text": "Web3 payment businesses, fintech teams, protocols, DAOs and finance or operations teams with a specific payment, reconciliation, treasury or transaction-data problem. Teams needing a focused AI agent or dApp can also discuss a custom build."
+      }
     },
     {
       "@type": "Question",
-      name: "What types of projects do you accept?",
-      acceptedAnswer: {
+      "name": "What types of projects do you accept?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Focused scopes: AI agents and agentic workflows, Solana and EVM application features, wallet intelligence and on-chain data tools, Telegram and Discord tools, Web3 automation, and focused product MVPs. Open-ended builds are not a fit.",
-      },
+        "text": "Stablecoin payment reconciliation, payment workflow and webhook repair, read-only treasury monitoring and approval workflows, and crypto transaction data cleanup. Custom AI agents, dApps and integrations can be scoped where they solve a defined problem."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you build AI agents?",
-      acceptedAnswer: {
+      "name": "Do you build AI agents?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Yes. AI agent development is a core capability. We have built AI agents for Telegram, Web3 workflows, and autonomous data pipelines. Every agent is built to a clear scope with defined behaviour and documented limitations.",
-      },
+        "text": "Yes. AI agent development is a core capability. We have built AI agents for Telegram, Web3 workflows, and autonomous data pipelines. Every agent is built to a clear scope with defined behaviour, zero private-key custody, and documented limitations."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you build Solana and EVM applications?",
-      acceptedAnswer: {
+      "name": "Do you build Solana and EVM applications?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Yes. Solana and EVM application development are primary technical focuses. The studio has built Solana monitoring tools, EVM wallet intelligence products, and application layers that integrate with both ecosystems.",
-      },
+        "text": "Yes. Solana and EVM application development are primary technical focuses. The studio has built Solana monitoring tools, EVM wallet intelligence products, and application layers that integrate with both ecosystems."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you have client testimonials?",
-      acceptedAnswer: {
+      "name": "Are the portfolio projects client work?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Not yet. The Web3 Wizard Labs is currently opening its first client engagements. The work shown on this site is founder-built personal work, clearly labelled as such. The first engagement is designed to be narrow and transparent so both sides can evaluate the fit responsibly.",
-      },
+        "text": "No. The portfolio shows founder-built reference implementations and experiments built directly by Khalid Murtala. Every project is clearly labelled so you can distinguish personal work from future client engagements."
+      }
     },
     {
       "@type": "Question",
-      name: "Are the portfolio projects client work?",
-      acceptedAnswer: {
+      "name": "Do you have client testimonials?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "No. The portfolio shows founder-built personal projects and experiments. Every project is clearly labelled so you can distinguish personal work from future client engagements.",
-      },
+        "text": "Not yet. The public portfolio consists of products and experiments built directly by Khalid Murtala, clearly labelled as founder-built reference implementations. The Web3 Wizard Labs is now accepting a limited number of tightly scoped deployments for Web3 teams with a specific AI, automation, or on-chain operations problem. Each engagement is scoped clearly, measured against defined acceptance criteria, and documented transparently."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you perform smart-contract audits?",
-      acceptedAnswer: {
+      "name": "Do you perform smart-contract audits?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "No. The studio does not provide formal smart-contract audits, penetration tests, or security certification. Application-layer reviews and product-layer smart-contract integrations can be discussed for specific engagements.",
-      },
+        "text": "No. The studio does not provide formal smart-contract audits, penetration tests, or security certification. Application-layer reviews and product-layer smart-contract integrations can be discussed for specific engagements."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you use AI to build the products?",
-      acceptedAnswer: {
+      "name": "Do you use AI to build the products?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Yes. AI helps with research, planning, design, coding, testing, and review. Khalid Murtala directs the work, challenges the output, understands important decisions, tests key behaviour, and remains accountable for what is delivered.",
-      },
+        "text": "Yes. AI helps with research, planning, design, coding, testing, and review. Khalid Murtala directs the work, challenges the output, understands important decisions, tests key behaviour, and remains accountable for what is delivered."
+      }
     },
     {
       "@type": "Question",
-      name: "How does pricing work?",
-      acceptedAnswer: {
+      "name": "How does pricing work?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "There are four starting points: Product and Technical Discovery from $750, AI Agent or Web3 Integration Sprint from $2,500, Focused dApp or Web3 Product Build from $6,000, and Embedded Product Engineering from $2,000/month. Starting prices are indicative. Final scope, timeline, integrations, and price are confirmed after a fit conversation.",
-      },
+        "text": "A diagnostic starts from $750 (3–5 days), an implementation sprint from $2,000 (typically 7–10 days), a custom build from $5,000 (typically 3–6 weeks), and a defined-scope monthly retainer from $750/month. The diagnostic is credited toward the related sprint. Scope, price, timeline and acceptance criteria are agreed before work begins."
+      }
     },
     {
       "@type": "Question",
-      name: "What happens after I submit an enquiry?",
-      acceptedAnswer: {
+      "name": "What happens after I submit an enquiry?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Khalid Murtala reviews every inquiry personally, typically within two business days, and replies if the project looks like a good fit. If it is not the right fit, he says so clearly. Inquiry data is not stored in a database; it is delivered via Telegram notification.",
-      },
-    },
-  ],
+        "text": "Khalid Murtala reviews every inquiry personally, typically within two business days, and replies if the project looks like a good fit. If it is not the right fit, he says so clearly. Inquiry data is not stored in a database; it is delivered via Telegram notification."
+      }
+    }
+  ]
 };
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
@@ -308,17 +312,17 @@ type RouteMeta = {
 export const ROUTE_META: Record<string, RouteMeta> = {
   // ── Home ──────────────────────────────────────────────────────────────────
   "/": {
-    title: "The Web3 Wizard | AI-Native Web3 Product Studio",
+    title: "Web3 Payment & Treasury Engineering | The Web3 Wizard",
     description:
-      "Founder-led AI-native Web3 studio. We turn real problems into working products: AI agents, Solana apps, dApps, automation, and focused Web3 MVPs.",
+      "Founder-led Web3 financial operations: stablecoin reconciliation, payment integration repair, non-custodial treasury monitoring and transaction data cleanup.",
     schemas: [WEBSITE_SCHEMA, ORGANIZATION_SCHEMA, PERSON_SCHEMA, FAQ_SCHEMA],
   },
 
   // ── Services ──────────────────────────────────────────────────────────────
   "/services": {
-    title: "Web3 Product Services | The Web3 Wizard",
+    title: "Crypto Payment & Treasury Services | The Web3 Wizard",
     description:
-      "Choose your engagement: Product Discovery Sprint, Web3 MVP build, or AI Agent & Solana engineering. Focused services for Web3 founders.",
+      "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records.",
     schemas: [
       PERSON_SCHEMA,
       breadcrumb([
@@ -562,7 +566,7 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   "/about": {
     title: "About | Khalid Murtala | The Web3 Wizard",
     description:
-      "Khalid Murtala, founder of The Web3 Wizard Labs, a founder-led AI-native Web3 studio building AI agents, Solana apps, and focused MVPs.",
+      "Khalid Murtala, founder of The Web3 Wizard Labs. Crypto payment and treasury engineering, plus custom AI agents, dApps and integrations.",
     schemas: [
       PERSON_SCHEMA,
       ORGANIZATION_SCHEMA,
@@ -595,9 +599,9 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
 
   "/hire-khalid": {
-    title: "Hire Khalid Murtala | AI × Web3 Engineer | The Web3 Wizard",
+    title: "Hire Khalid Murtala | Web3 Payments | The Web3 Wizard",
     description:
-      "Work with Khalid Murtala on AI agents, Web3 product engineering, and focused dApp builds. Project-based availability plus contact details.",
+      "Hire Khalid Murtala for payment reconciliation, payment workflow repair, treasury monitoring, transaction data and scoped AI or dApp builds.",
     schemas: [
       PERSON_SCHEMA,
       breadcrumb([
@@ -1324,9 +1328,9 @@ export const ROUTE_META: Record<string, RouteMeta> = {
 };
 
 const DEFAULT_META: RouteMeta = {
-  title: "The Web3 Wizard | AI-Native Web3 Product Studio",
+  title: "Web3 Payment & Treasury Engineering | The Web3 Wizard",
   description:
-    "Founder-led AI-native Web3 product studio. AI agents, Solana applications, dApps, automation, and focused Web3 MVPs.",
+    "Founder-led Web3 financial operations: stablecoin reconciliation, payment integration repair, non-custodial treasury monitoring and transaction data cleanup.",
   schemas: [PERSON_SCHEMA],
 };
 

@@ -42,12 +42,12 @@ export function ogImageFor(pathname: string): string {
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
   "/": {
-    title: "The Web3 Wizard | AI-Native Web3 Product Studio",
-    description: "Founder-led AI-native Web3 studio. We turn real problems into working products: AI agents, Solana apps, dApps, automation, and focused Web3 MVPs.",
+    title: "Web3 Payment & Treasury Engineering | The Web3 Wizard",
+    description: "Founder-led Web3 financial operations: stablecoin reconciliation, payment integration repair, non-custodial treasury monitoring and transaction data cleanup.",
   },
   "/services": {
-    title: "Web3 Product Services | The Web3 Wizard",
-    description: "Choose your engagement: Product Discovery Sprint, Web3 MVP build, or AI Agent & Solana engineering. Focused services for Web3 founders.",
+    title: "Crypto Payment & Treasury Services | The Web3 Wizard",
+    description: "Fix crypto payment failures, reconcile invoices, monitor treasury activity and prepare traceable transaction records.",
   },
   "/services/product-discovery": {
     title: "Product Discovery Sprint | The Web3 Wizard",
@@ -101,32 +101,15 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     title: "Trust & Security Architecture · The Web3 Wizard",
     description:
       "How The Web3 Wizard handles permissions, private keys, and failure modes. Zero key custody, scoped bot permissions, and founder-led engineering.",
-    canonical: `${SITE_URL}/trust`,
-    ogType: "website",
-    keywords: [
-      "Web3 AI security",
-      "zero private key custody",
-      "Web3 permissions",
-      "Safe multisig automation security",
-      "Khalid Murtala trust model",
-    ],
   },
   "/founding-deployments": {
     title: "Founding Deployment Programme (5 Slots) · The Web3 Wizard",
     description:
       "Apply for one of five founding deployment slots for Web3 operational automation, community phishing shields, and Safe multisig batching.",
-    canonical: `${SITE_URL}/founding-deployments`,
-    ogType: "website",
-    keywords: [
-      "Web3 founding deployments",
-      "Web3 AI pilot program",
-      "fixed price Web3 automation",
-      "The Web3 Wizard founding cohort",
-    ],
   },
   "/about": {
     title: "About | Khalid Murtala | The Web3 Wizard",
-    description: "Khalid Murtala, founder of The Web3 Wizard Labs, a founder-led AI-native Web3 studio building AI agents, Solana apps, and focused MVPs.",
+    description: "Khalid Murtala, founder of The Web3 Wizard Labs. Crypto payment and treasury engineering, plus custom AI agents, dApps and integrations.",
   },
   "/profile": {
     title: "Khalid Murtala | AI × Web3 Engineer | The Web3 Wizard",
@@ -134,8 +117,8 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     canonicalPath: "/hire-khalid",
   },
   "/hire-khalid": {
-    title: "Hire Khalid Murtala | AI × Web3 Engineer | The Web3 Wizard",
-    description: "Work with Khalid Murtala on AI agents, Web3 product engineering, and focused dApp builds. Project-based availability plus contact details.",
+    title: "Hire Khalid Murtala | Web3 Payments | The Web3 Wizard",
+    description: "Hire Khalid Murtala for payment reconciliation, payment workflow repair, treasury monitoring, transaction data and scoped AI or dApp builds.",
   },
   "/ai-agents": {
     title: "AI Agent Development for Web3 | The Web3 Wizard",

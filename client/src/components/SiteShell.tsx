@@ -171,7 +171,7 @@ export function SiteFooter() {
       <div className="container footer-grid">
         <div className="footer-brand">
           <BrandMark />
-          <p>AI-native Web3 product studio. Turn your problem into a product.</p>
+          <p>Web3 payment and treasury engineering. Custom AI agents, dApps and integrations.</p>
           <p className="footer-disclosure">
             The work shown here is founder-built personal work by Khalid Murtala unless explicitly stated otherwise.
           </p>

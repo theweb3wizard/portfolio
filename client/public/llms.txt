@@ -1,22 +1,30 @@
 # The Web3 Wizard Labs
 
-> Founder-led AI-native Web3 product studio by Khalid Murtala. We turn real Web3 problems and roadmap milestones into focused, working products: AI agents, Solana applications, dApps, automation tools, and Web3 MVPs.
+> Founder-led Web3 financial operations engineering by Khalid Murtala: stablecoin payment reconciliation, payment workflow repair, non-custodial treasury monitoring and transaction data cleanup. Custom AI agents, dApps and integrations remain available for scoped problems.
 
 ## About
 The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid Murtala directs every engagement, from architecture to handover, with AI-native execution and human accountability. We build the smallest useful product, with visible deliverables and documented limitations.
 
-## Services
+## Core services
+- [Financial operations services](https://www.theweb3wizard.xyz/services): payment reconciliation, payment workflow repair, treasury monitoring and approvals, and transaction data cleanup. No custody, tax filing or formal audits.
+
+## Additional engineering capabilities
 - [Product Discovery Sprint](https://www.theweb3wizard.xyz/services/product-discovery): Turn a Web3 problem or idea into a build-ready product direction. Define the user, scope the MVP, and decide what to build first.
 - [Web3 MVP Development](https://www.theweb3wizard.xyz/services/web3-mvp-development): Build a focused, working Web3 product. AI agents, Solana applications, dApps, automation tools, and Web3 MVPs built by a founder-led AI-native studio.
 - [AI Agent & Solana Engineering](https://www.theweb3wizard.xyz/services/ai-agent-solana-engineering): Specialist capability for AI agents, autonomous workflows, Telegram/Discord tools, Solana integrations, on-chain data pipelines, and AI-powered product features.
 - [AI Agents](https://www.theweb3wizard.xyz/ai-agents): Practical AI agents for Web3 workflows: support, wallet intelligence, community operations, treasury monitoring, controlled on-chain actions.
 
-## Ways to Work Together (50% upfront / 50% on handover)
+## Ways to Work Together (implementation sprints: 50% upfront / 50% on handover)
 - [Treasury & Payout Ops Diagnostic: from $750](https://www.theweb3wizard.xyz/start?type=discovery): 3–5 days. Wallet registry, 60-day leak check, and automation roadmap (credited toward a sprint).
-- [7-Day Stablecoin Payout & Pre-Accounting Sprint: from $2,000](https://www.theweb3wizard.xyz/start?type=integration-sprint): 7–10 days. Contributor intake checks, unsigned Safe JSON batching, read-only Safe alerts, and accountant-ready CSVs.
+- [Payment & Treasury Implementation Sprint: from $2,000](https://www.theweb3wizard.xyz/start?type=integration-sprint): Typically 7–10 days. One agreed payment, treasury or transaction data workflow with relevant tests, traceable outputs and handover.
 - [Custom Treasury & AI Ops Build: from $5,000](https://www.theweb3wizard.xyz/start?type=product-build): 3–6 weeks. Custom internal ops consoles, multi-chain sync, and AI × Web3 tooling.
 - [Done-For-You Monthly Ops & Close Retainer: from $750/month](https://www.theweb3wizard.xyz/start?type=embedded): Ongoing payout prep, Safe alert maintenance, and month-end CPA close packs.
 - Starting prices are indicative. Zero private-key custody; not a CPA or formal smart-contract auditor. Full details in [pricing.md](https://www.theweb3wizard.xyz/pricing.md).
+
+## Relevant technical proof (founder-built prototypes, not client case studies)
+- [Bursar](https://github.com/theweb3wizard/Bursar): Tempo testnet invoice and payment receipt verification.
+- [Safe & Treasury Sentinel](https://github.com/theweb3wizard/safe-treasury-sentinel): read-only Safe activity and configuration alert prototype.
+- [CommunityOS](https://github.com/theweb3wizard/Community-OS): operations prototype with approvals and escalation.
 
 ## Work: Founder-Built Projects
 - [Valor: AI Agent for Telegram](https://www.theweb3wizard.xyz/work/valor): Autonomous conversational agent for Web3 communities. Live at https://valor-tgbot.vercel.app | GitHub https://github.com/theweb3wizard/Valor
@@ -65,7 +73,7 @@ The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid M
 - All portfolio work is founder-built personal work, clearly labeled, not client case studies.
 - No smart-contract audits, no guarantees of adoption, product-market fit, or financial outcomes.
 - Pricing is in pricing.md, parseable without JavaScript.
-- Last updated: 2026-10-24
+- Last updated: 2026-12-26
 
 ### Operations, DAOs & AI Engineering Library
 - [How to Automate a Web3 Telegram Community Without Letting an AI Agent Ban Real Members](https://www.theweb3wizard.xyz/insights/web3-telegram-community-automation): Automate Web3 Telegram moderation with deterministic rules, bounded bot rights, audit trails, and human escalation to protect real members.

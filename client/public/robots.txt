@@ -5,29 +5,42 @@ Disallow: /start
 # AI crawlers: explicitly permitted for GEO/AEO indexing
 User-agent: GPTBot
 Allow: /
+Disallow: /start
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /start
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /start
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /start
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /start
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /start
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /start
 
 User-agent: Googlebot
 Allow: /
+Disallow: /start
 
 User-agent: Bingbot
 Allow: /
+Disallow: /start
 
 User-agent: Applebot
 Allow: /
+Disallow: /start
 
 Sitemap: https://www.theweb3wizard.xyz/sitemap.xml

@@ -19,7 +19,7 @@ export type Engagement = {
 };
 
 export const PRICE_DISCLAIMER =
-  "Indicative starting price. 50% upfront to start, 50% on verified handover. Final scope, timeline, integrations, and price are confirmed after a 15-minute fit call.";
+  "Indicative starting prices. Implementation sprints: 50% upfront, 50% on verified handover. Custom builds are milestone-based; monthly services are scoped separately. Confirm scope, price and timeline before starting.";
 
 export const engagements: Engagement[] = [
   {
@@ -34,7 +34,7 @@ export const engagements: Engagement[] = [
     deliverables: [
       "Full wallet-to-entity registry (Safes, EOAs, initiative wallets)",
       "60-day payout & duplicate-payment leak check",
-      "Safe signer threshold & post-Defender gap review",
+      "Safe signer and treasury monitoring gap review",
       "Accountant CSV / subledger mapping plan (Xero, QBO, Bitwave, Cryptio)",
       "Fixed-scope implementation roadmap (100% credited if you book a sprint)",
     ],
@@ -49,25 +49,25 @@ export const engagements: Engagement[] = [
   {
     id: "integration-sprint",
     index: "02",
-    name: "7-Day Stablecoin Payout & Pre-Accounting Sprint",
-    tagline: "Eliminate spreadsheet payout errors and hand your CPA a clean close pack.",
+    name: "Payment & Treasury Implementation Sprint",
+    tagline: "Fix one agreed payment or treasury workflow and hand over traceable records and documented tests.",
     forWho:
-      "For Web3 teams & DAOs paying global contributors in USDC/USDT who want error-free Safe batches and clean reconciliation.",
+      "For Web3 payment businesses, protocols and DAOs needing scoped payment reconciliation, webhook repair, Safe monitoring or transaction data cleanup.",
     priceLabel: "Starting from $2,000",
     duration: "Typical duration: 7–10 days (50% upfront / 50% on handover)",
     deliverables: [
-      "Standardized contributor invoice intake & duplicate/address-change checks",
-      "Non-custodial Safe Transaction Builder JSON batch generator (zero key custody)",
-      "Read-only Safe & outflow alerts to Telegram/Slack (post-Defender ready)",
-      "Accountant-ready labelled CSV export (Xero, QuickBooks, Bitwave, Cryptio)",
-      "Dry-run payout test, private repo handover & 30-day bug-fix coverage",
+      "Agreed workflow and acceptance criteria (payment, reconciliation, treasury or transaction data)",
+      "Scoped implementation and relevant integration, with no private-key custody",
+      "Verification of relevant failure paths, duplicate events, discrepancies or approval boundaries",
+      "Traceable reporting or data exports where relevant to the written scope",
+      "Tests using agreed samples, source and documentation handover, and 30-day defined-scope bug-fix coverage",
     ],
     exclusions: [
       "Formal smart-contract security audits",
       "Holding master private keys or signing Safe transactions",
       "Signed GAAP/IFRS statements or tax filings (handed to your CPA)",
     ],
-    cta: "Start a 7-Day Sprint",
+    cta: "Discuss an Implementation Sprint",
     inquiryType: "integration-sprint",
   },
   {
@@ -100,7 +100,7 @@ export const engagements: Engagement[] = [
     name: "Done-For-You Monthly Ops & Close Retainer",
     tagline: "We run your payout prep, Safe alerts, and month-end pre-accounting pack for you.",
     forWho:
-      "For lean Web3 teams that want the clean monthly outcome without hiring an $80k+ full-time ops person.",
+      "For lean Web3 teams with a recurring, clearly scoped payment, treasury or data workflow.",
     priceLabel: "Starting from $750/month",
     duration: "Monthly async retainer (business-hours SLA)",
     deliverables: [
@@ -131,6 +131,16 @@ export function normalizeInquiryType(raw: string | null): string {
   if (LEGACY_TYPE_MAP[raw]) return LEGACY_TYPE_MAP[raw];
   if (engagements.some((e) => e.inquiryType === raw)) return raw;
   return "not-sure";
+}
+
+/** Parse the actual search string (wouter's location hook is pathname-only). */
+export function getInquiryContext(search: string) {
+  const params = new URLSearchParams(search);
+  return {
+    initialType: normalizeInquiryType(params.get("type")),
+    projectParam: params.get("project") || "",
+    isFitCall: params.get("intent") === "fit-call",
+  };
 }
 
 // ─── Booking ──────────────────────────────────────────────────────────────────

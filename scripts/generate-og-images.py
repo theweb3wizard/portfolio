@@ -50,14 +50,17 @@ SANS_BLACK = [
     "C:/Windows/Fonts/seguibl.ttf",   # Segoe UI Black — closest to Inter 800
     "C:/Windows/Fonts/segoeuib.ttf",
     "C:/Windows/Fonts/arialbd.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
 ]
 SANS_REGULAR = [
     "C:/Windows/Fonts/segoeui.ttf",
     "C:/Windows/Fonts/arial.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
 ]
 MONO = [
     "C:/Windows/Fonts/consola.ttf",
     "C:/Windows/Fonts/cour.ttf",
+    "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
 ]
 
 _font_cache: dict[tuple[int, int], ImageFont.FreeTypeFont] = {}
@@ -349,6 +352,16 @@ PAGES: dict[str, dict[str, object]] = {
         "eyebrow": "COSTS & SCOPING",
         "headline": ["What custom Web3", "software actually costs."],
         "subline": "Contract complexity · Fixed sprints · Briefing frameworks",
+    },
+    "/insights/usdc-payment-confirmed-invoice-unpaid": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ["USDC confirmed.","Invoice still unpaid?"],
+        "subline": "Match the transfer to the bill, not just the amount.",
+    },
+    "/insights/prepare-crypto-transaction-records-accountant": {
+        "eyebrow": "TRANSACTION RECORDS",
+        "headline": ["Missing crypto records?","Give your accountant evidence."],
+        "subline": "Wallet inventory · Traceable exports · Unresolved exceptions.",
     },
 }
 

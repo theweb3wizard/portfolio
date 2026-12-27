@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/usdc-payment-confirmed-invoice-unpaid",
+  "/insights/prepare-crypto-transaction-records-accountant",
   "/insights/what-i-learned-shipping-seven-web3-mvps-solo",
   "/insights/scope-a-web3-product-before-spending-money",
   "/insights/why-a-web3-prototype-can-fail",
@@ -88,6 +90,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/usdc-payment-confirmed-invoice-unpaid": {
+    h1: "USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It",
+    intro: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Practical technical guidance with illustrative scenarios, source references and clear boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/prepare-crypto-transaction-records-accountant": {
+    h1: "How to Prepare Missing Crypto Transaction Records for Your Accountant",
+    intro: "An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Practical technical guidance with illustrative scenarios, source references and clear boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/": {
     h1: "Turn Your Web3 Problem Into a Working Product.",
     intro: "The Web3 Wizard is a founder-led AI-native product studio helping early-stage Web3 founders and small teams turn real problems and roadmap milestones into focused, working products: AI agents, Solana applications, dApps, automation tools, and Web3 MVPs. AI helps us move faster. Khalid Murtala directs the work, challenges the output, tests the important parts, and remains accountable for what gets delivered.",

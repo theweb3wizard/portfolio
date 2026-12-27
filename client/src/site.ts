@@ -292,6 +292,26 @@ export const projects: Project[] = [
 
 export const insights: Insight[] = [
   {
+    title: "USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It",
+    slug: "usdc-payment-confirmed-invoice-unpaid",
+    description: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",
+    category: "Stablecoin payments",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-27",
+    draft: false,
+  },
+  {
+    title: "How to Prepare Missing Crypto Transaction Records for Your Accountant",
+    slug: "prepare-crypto-transaction-records-accountant",
+    description: "An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.",
+    category: "Transaction data cleanup",
+    readingTime: "5 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-27",
+    draft: false,
+  },
+  {
     title: "What I Learned Shipping Seven Web3 MVPs Solo",
     slug: "what-i-learned-shipping-seven-web3-mvps-solo",
     description: "Seven founder-built Web3 products, one lesson each. What actually broke, what I would do differently, and why the code was rarely the reason.",

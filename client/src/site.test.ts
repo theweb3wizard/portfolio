@@ -33,10 +33,11 @@ describe("founder-built portfolio safeguards", () => {
 describe("insights data integrity", () => {
   it("every insight has a slug, datePublished, and a relatedService", () => {
     expect(insights.length).toBeGreaterThan(0);
+    const validRelatedServices = ["/services", ...Object.values(services).map(service => `/services/${service.slug}`)];
     for (const insight of insights) {
       expect(insight.slug).toBeTruthy();
       expect(insight.datePublished).toMatch(/^\d{4}-\d{2}-\d{2}$/);
-      expect(insight.relatedService.startsWith("/services/")).toBe(true);
+      expect(validRelatedServices).toContain(insight.relatedService);
     }
   });
 

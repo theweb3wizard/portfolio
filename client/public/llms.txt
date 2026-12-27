@@ -73,7 +73,7 @@ The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid M
 - All portfolio work is founder-built personal work, clearly labeled, not client case studies.
 - No smart-contract audits, no guarantees of adoption, product-market fit, or financial outcomes.
 - Pricing is in pricing.md, parseable without JavaScript.
-- Last updated: 2026-12-26
+- Last updated: 2026-12-27
 
 ### Operations, DAOs & AI Engineering Library
 - [How to Automate a Web3 Telegram Community Without Letting an AI Agent Ban Real Members](https://www.theweb3wizard.xyz/insights/web3-telegram-community-automation): Automate Web3 Telegram moderation with deterministic rules, bounded bot rights, audit trails, and human escalation to protect real members.
@@ -94,3 +94,7 @@ The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid M
 - [Web3 Community Support Agents: Connecting FAQs, On-Chain Data and Moderator Escalation](https://www.theweb3wizard.xyz/insights/web3-community-support-agent-onchain-context): Connect your Web3 support agent to live RPC data so it can look up real transaction statuses and wallet balances instead of giving generic answers.
 - [How to Connect a Solana Program to a Custom Protocol Dashboard and Telegram Alerts](https://www.theweb3wizard.xyz/insights/connect-solana-program-dashboard-telegram-alerts): Connect your Solana program to a custom web dashboard and real-time Telegram alerts using WebSockets, Anchor IDL parsing, and event pipelines.
 - [Custom Web3 Development Costs: What Changes the Scope and How to Brief a Product Builder](https://www.theweb3wizard.xyz/insights/custom-web3-development-costs-scope): Clear breakdown of custom Web3 development costs, what expands project scope, and how to write an engineering brief that avoids costly rework.
+
+### Financial Operations Library
+- [USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It](https://www.theweb3wizard.xyz/insights/usdc-payment-confirmed-invoice-unpaid): Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.
+- [How to Prepare Missing Crypto Transaction Records for Your Accountant](https://www.theweb3wizard.xyz/insights/prepare-crypto-transaction-records-accountant): An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.

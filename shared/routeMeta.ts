@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/usdc-payment-confirmed-invoice-unpaid": {
+    title: "USDC Paid but Invoice Unpaid? | The Web3 Wizard",
+    description: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",
+  },
+  "/insights/prepare-crypto-transaction-records-accountant": {
+    title: "Crypto Records for Your Accountant | The Web3 Wizard",
+    description: "An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.",
+  },
   "/": {
     title: "Web3 Payment & Treasury Engineering | The Web3 Wizard",
     description: "Founder-led Web3 financial operations: stablecoin reconciliation, payment integration repair, non-custodial treasury monitoring and transaction data cleanup.",

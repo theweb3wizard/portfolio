@@ -310,6 +310,32 @@ type RouteMeta = {
 };
 
 export const ROUTE_META: Record<string, RouteMeta> = {
+  "/insights/usdc-payment-confirmed-invoice-unpaid": {
+    title: "USDC Paid but Invoice Unpaid? | The Web3 Wizard",
+    description: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It", "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.", "usdc-payment-confirmed-invoice-unpaid", "2026-12-27"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It", url: `${SITE_URL}/insights/usdc-payment-confirmed-invoice-unpaid` },
+      ]),
+    ],
+  },
+  "/insights/prepare-crypto-transaction-records-accountant": {
+    title: "Crypto Records for Your Accountant | The Web3 Wizard",
+    description: "An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("How to Prepare Missing Crypto Transaction Records for Your Accountant", "An evidence checklist for missing crypto transaction records: organize wallet and exchange exports, match transfers, and document gaps for your accountant.", "prepare-crypto-transaction-records-accountant", "2026-12-27"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "How to Prepare Missing Crypto Transaction Records for Your Accountant", url: `${SITE_URL}/insights/prepare-crypto-transaction-records-accountant` },
+      ]),
+    ],
+  },
   // ── Home ──────────────────────────────────────────────────────────────────
   "/": {
     title: "Web3 Payment & Treasury Engineering | The Web3 Wizard",

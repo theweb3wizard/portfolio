@@ -62,7 +62,11 @@ import {
   CustomWeb3DevelopmentCostsScope,
 } from "./web3-product-strategy";
 
+import { UsdcPaymentConfirmedInvoiceUnpaid, PrepareCryptoTransactionRecordsAccountant } from "./financial-operations";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "usdc-payment-confirmed-invoice-unpaid": UsdcPaymentConfirmedInvoiceUnpaid,
+  "prepare-crypto-transaction-records-accountant": PrepareCryptoTransactionRecordsAccountant,
   // ── Hub articles ────────────────────────────────────────────────────────────
   "scope-a-web3-product-before-spending-money": ScopeAWeb3ProductBeforeSpendingMoney,
   "why-a-web3-prototype-can-fail": WhyAWeb3PrototypeCanFail,

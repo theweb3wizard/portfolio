@@ -128,7 +128,7 @@
   <!-- Insights -->
   <url>
     <loc>https://www.theweb3wizard.xyz/insights</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -325,6 +325,18 @@
   <url>
     <loc>https://www.theweb3wizard.xyz/insights/prepare-crypto-transaction-records-accountant</loc>
     <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-partial-overpayment-refunds</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-month-end-reconciliation</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

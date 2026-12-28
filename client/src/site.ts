@@ -292,6 +292,26 @@ export const projects: Project[] = [
 
 export const insights: Insight[] = [
   {
+    title: "How to Handle Partial Stablecoin Payments, Overpayments and Refunds",
+    slug: "stablecoin-partial-overpayment-refunds",
+    description: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",
+    category: "Stablecoin payments",
+    readingTime: "3 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-28",
+    draft: false,
+  },
+  {
+    title: "Stablecoin Month-End Reconciliation: An Exception Checklist",
+    slug: "stablecoin-month-end-reconciliation",
+    description: "Build a traceable close packet with wallet balance bridges, linked receipts, settlement fees, cut-off checks and unresolved exceptions.",
+    category: "Transaction reconciliation",
+    readingTime: "3 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-28",
+    draft: false,
+  },
+  {
     title: "USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It",
     slug: "usdc-payment-confirmed-invoice-unpaid",
     description: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",

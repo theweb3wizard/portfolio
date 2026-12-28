@@ -64,7 +64,13 @@ import {
 
 import { UsdcPaymentConfirmedInvoiceUnpaid, PrepareCryptoTransactionRecordsAccountant } from "./financial-operations";
 
+import { StablecoinPartialOverpayment } from "./payment-exceptions";
+
+import { StablecoinMonthEndExceptions } from "./payment-exceptions";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "stablecoin-month-end-reconciliation": StablecoinMonthEndExceptions,
+  "stablecoin-partial-overpayment-refunds": StablecoinPartialOverpayment,
   "usdc-payment-confirmed-invoice-unpaid": UsdcPaymentConfirmedInvoiceUnpaid,
   "prepare-crypto-transaction-records-accountant": PrepareCryptoTransactionRecordsAccountant,
   // ── Hub articles ────────────────────────────────────────────────────────────

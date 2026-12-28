@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/stablecoin-partial-overpayment-refunds": {
+    title: "Partial Stablecoin Payments & Refunds | The Web3 Wizard",
+    description: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",
+  },
+  "/insights/stablecoin-month-end-reconciliation": {
+    title: "Stablecoin Month-End Reconciliation | The Web3 Wizard",
+    description: "Build a traceable close packet with wallet balance bridges, linked receipts, settlement fees, cut-off checks and unresolved exceptions.",
+  },
   "/insights/usdc-payment-confirmed-invoice-unpaid": {
     title: "USDC Paid but Invoice Unpaid? | The Web3 Wizard",
     description: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",

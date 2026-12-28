@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/stablecoin-partial-overpayment-refunds",
+  "/insights/stablecoin-month-end-reconciliation",
   "/insights/usdc-payment-confirmed-invoice-unpaid",
   "/insights/prepare-crypto-transaction-records-accountant",
   "/insights/what-i-learned-shipping-seven-web3-mvps-solo",
@@ -90,6 +92,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/stablecoin-partial-overpayment-refunds": {
+    h1: "How to Handle Partial Stablecoin Payments, Overpayments and Refunds",
+    intro: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Practical technical guidance with illustrative scenarios, source references and clear boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/stablecoin-month-end-reconciliation": {
+    h1: "Stablecoin Month-End Reconciliation: An Exception Checklist",
+    intro: "Build a traceable close packet with wallet balance bridges, linked receipts, settlement fees, cut-off checks and unresolved exceptions.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Practical technical guidance with illustrative scenarios, source references and clear boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/insights/usdc-payment-confirmed-invoice-unpaid": {
     h1: "USDC Payment Confirmed but Invoice Still Unpaid? How to Reconcile It",
     intro: "Find why a confirmed USDC payment was not credited, match on-chain evidence to the invoice, and handle partial, wrong-chain and duplicate payments.",

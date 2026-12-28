@@ -353,6 +353,16 @@ PAGES: dict[str, dict[str, object]] = {
         "headline": ["What custom Web3", "software actually costs."],
         "subline": "Contract complexity · Fixed sprints · Briefing frameworks",
     },
+    "/insights/stablecoin-partial-overpayment-refunds": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['Partial payments.', 'Excess funds.'],
+        "subline": "Track invoice balances and approved refunds.",
+    },
+    "/insights/stablecoin-month-end-reconciliation": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['Month-end close.', 'Explain every difference.'],
+        "subline": "Wallet balances · source records · exceptions.",
+    },
     "/insights/usdc-payment-confirmed-invoice-unpaid": {
         "eyebrow": "PAYMENT OPERATIONS",
         "headline": ["USDC confirmed.","Invoice still unpaid?"],

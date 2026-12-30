@@ -292,6 +292,26 @@ export const projects: Project[] = [
 
 export const insights: Insight[] = [
   {
+    title: "Stablecoin Settlement Reconciliation: From Payment Provider to Bank Deposit",
+    slug: "stablecoin-settlement-bank-reconciliation",
+    description: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",
+    category: "Transaction reconciliation",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-30",
+    draft: false,
+  },
+  {
+    title: "Should You Repair or Replace a Broken Stablecoin Payment Integration?",
+    slug: "repair-stablecoin-payment-integration",
+    description: "Diagnose a broken stablecoin payment workflow before replacing the provider. A repair decision framework, worked example and acceptance tests.",
+    category: "Stablecoin payments",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2026-12-30",
+    draft: false,
+  },
+  {
     title: "How to Handle Partial Stablecoin Payments, Overpayments and Refunds",
     slug: "stablecoin-partial-overpayment-refunds",
     description: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",

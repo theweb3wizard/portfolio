@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/stablecoin-settlement-bank-reconciliation",
+  "/insights/repair-stablecoin-payment-integration",
   "/insights/stablecoin-partial-overpayment-refunds",
   "/insights/stablecoin-month-end-reconciliation",
   "/insights/usdc-payment-confirmed-invoice-unpaid",
@@ -92,6 +94,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/stablecoin-settlement-bank-reconciliation": {
+    h1: "Stablecoin Settlement Reconciliation: From Payment Provider to Bank Deposit",
+    intro: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/repair-stablecoin-payment-integration": {
+    h1: "Should You Repair or Replace a Broken Stablecoin Payment Integration?",
+    intro: "Diagnose a broken stablecoin payment workflow before replacing the provider. A repair decision framework, worked example and acceptance tests.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/insights/stablecoin-partial-overpayment-refunds": {
     h1: "How to Handle Partial Stablecoin Payments, Overpayments and Refunds",
     intro: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",

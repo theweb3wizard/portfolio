@@ -310,6 +310,32 @@ type RouteMeta = {
 };
 
 export const ROUTE_META: Record<string, RouteMeta> = {
+  "/insights/stablecoin-settlement-bank-reconciliation": {
+    title: "Stablecoin Bank Payout Reconciliation | The Web3 Wizard",
+    description: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Settlement Reconciliation: From Payment Provider to Bank Deposit", "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.", "stablecoin-settlement-bank-reconciliation", "2026-12-30"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Settlement Reconciliation: From Payment Provider to Bank Deposit", url: `${SITE_URL}/insights/stablecoin-settlement-bank-reconciliation` },
+      ]),
+    ],
+  },
+  "/insights/repair-stablecoin-payment-integration": {
+    title: "Repair a Stablecoin Payment Integration | The Web3 Wizard",
+    description: "Diagnose a broken stablecoin payment workflow before replacing the provider. A repair decision framework, worked example and acceptance tests.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Should You Repair or Replace a Broken Stablecoin Payment Integration?", "Diagnose a broken stablecoin payment workflow before replacing the provider. A repair decision framework, worked example and acceptance tests.", "repair-stablecoin-payment-integration", "2026-12-30"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Should You Repair or Replace a Broken Stablecoin Payment Integration?", url: `${SITE_URL}/insights/repair-stablecoin-payment-integration` },
+      ]),
+    ],
+  },
   "/insights/stablecoin-partial-overpayment-refunds": {
     title: "Partial Stablecoin Payments & Refunds | The Web3 Wizard",
     description: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",

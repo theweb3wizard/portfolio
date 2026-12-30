@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/stablecoin-settlement-bank-reconciliation": {
+    title: "Stablecoin Bank Payout Reconciliation | The Web3 Wizard",
+    description: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",
+  },
+  "/insights/repair-stablecoin-payment-integration": {
+    title: "Repair a Stablecoin Payment Integration | The Web3 Wizard",
+    description: "Diagnose a broken stablecoin payment workflow before replacing the provider. A repair decision framework, worked example and acceptance tests.",
+  },
   "/insights/stablecoin-partial-overpayment-refunds": {
     title: "Partial Stablecoin Payments & Refunds | The Web3 Wizard",
     description: "Record partial payments, excess funds and approved refunds without double-crediting invoices. A practical USDC example and integration checklist.",

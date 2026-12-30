@@ -68,7 +68,11 @@ import { StablecoinPartialOverpayment } from "./payment-exceptions";
 
 import { StablecoinMonthEndExceptions } from "./payment-exceptions";
 
+import { StablecoinSettlementBankReconciliation, RepairStablecoinPaymentIntegration } from "./settlement-and-repair";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "stablecoin-settlement-bank-reconciliation": StablecoinSettlementBankReconciliation,
+  "repair-stablecoin-payment-integration": RepairStablecoinPaymentIntegration,
   "stablecoin-month-end-reconciliation": StablecoinMonthEndExceptions,
   "stablecoin-partial-overpayment-refunds": StablecoinPartialOverpayment,
   "usdc-payment-confirmed-invoice-unpaid": UsdcPaymentConfirmedInvoiceUnpaid,

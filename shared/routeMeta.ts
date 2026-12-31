@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/stablecoin-batch-payout-reconciliation": {
+    title: "Stablecoin Batch Payout Reconciliation | The Web3 Wizard",
+    description: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",
+  },
+  "/insights/stablecoin-deposit-memo-reconciliation": {
+    title: "Missing Memo Stablecoin Reconciliation | The Web3 Wizard",
+    description: "Trace shared-address stablecoin deposits, identify missing memos or tags and review unallocated funds without assigning them to the wrong customer.",
+  },
   "/insights/stablecoin-settlement-bank-reconciliation": {
     title: "Stablecoin Bank Payout Reconciliation | The Web3 Wizard",
     description: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",

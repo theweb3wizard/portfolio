@@ -128,7 +128,7 @@
   <!-- Insights -->
   <url>
     <loc>https://www.theweb3wizard.xyz/insights</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -349,6 +349,18 @@
   <url>
     <loc>https://www.theweb3wizard.xyz/insights/repair-stablecoin-payment-integration</loc>
     <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-batch-payout-reconciliation</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-deposit-memo-reconciliation</loc>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

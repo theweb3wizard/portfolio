@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/stablecoin-batch-payout-reconciliation",
+  "/insights/stablecoin-deposit-memo-reconciliation",
   "/insights/stablecoin-settlement-bank-reconciliation",
   "/insights/repair-stablecoin-payment-integration",
   "/insights/stablecoin-partial-overpayment-refunds",
@@ -94,6 +96,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/stablecoin-batch-payout-reconciliation": {
+    h1: "Stablecoin Batch Payout Reconciliation: One Transaction, Multiple Transfers",
+    intro: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/stablecoin-deposit-memo-reconciliation": {
+    h1: "How to Reconcile Stablecoin Deposits with Missing or Wrong Memos",
+    intro: "Trace shared-address stablecoin deposits, identify missing memos or tags and review unallocated funds without assigning them to the wrong customer.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/insights/stablecoin-settlement-bank-reconciliation": {
     h1: "Stablecoin Settlement Reconciliation: From Payment Provider to Bank Deposit",
     intro: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",

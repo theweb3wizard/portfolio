@@ -81,6 +81,16 @@ def load_font(candidates: list[str], size: int) -> ImageFont.FreeTypeFont:
 # ─── Page content ─────────────────────────────────────────────────────────────
 
 PAGES: dict[str, dict[str, object]] = {
+    "/insights/stablecoin-batch-payout-reconciliation": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['One transaction.', 'Multiple payout records.'],
+        "subline": "Match each ERC-20 transfer to the approved payout.",
+    },
+    "/insights/stablecoin-deposit-memo-reconciliation": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['Deposit received.', 'Customer still unidentified.'],
+        "subline": "Preserve the evidence when a memo or tag is missing.",
+    },
     "/": {
         "eyebrow": "FOUNDER-LED WEB3 PRODUCT STUDIO",
         "headline": ["Clearer Web3 products,", "built by one founder."],

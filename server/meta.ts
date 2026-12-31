@@ -310,6 +310,32 @@ type RouteMeta = {
 };
 
 export const ROUTE_META: Record<string, RouteMeta> = {
+  "/insights/stablecoin-batch-payout-reconciliation": {
+    title: "Stablecoin Batch Payout Reconciliation | The Web3 Wizard",
+    description: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Batch Payout Reconciliation: One Transaction, Multiple Transfers", "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.", "stablecoin-batch-payout-reconciliation", "2026-12-31"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Batch Payout Reconciliation: One Transaction, Multiple Transfers", url: `${SITE_URL}/insights/stablecoin-batch-payout-reconciliation` },
+      ]),
+    ],
+  },
+  "/insights/stablecoin-deposit-memo-reconciliation": {
+    title: "Missing Memo Stablecoin Reconciliation | The Web3 Wizard",
+    description: "Trace shared-address stablecoin deposits, identify missing memos or tags and review unallocated funds without assigning them to the wrong customer.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("How to Reconcile Stablecoin Deposits with Missing or Wrong Memos", "Trace shared-address stablecoin deposits, identify missing memos or tags and review unallocated funds without assigning them to the wrong customer.", "stablecoin-deposit-memo-reconciliation", "2026-12-31"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "How to Reconcile Stablecoin Deposits with Missing or Wrong Memos", url: `${SITE_URL}/insights/stablecoin-deposit-memo-reconciliation` },
+      ]),
+    ],
+  },
   "/insights/stablecoin-settlement-bank-reconciliation": {
     title: "Stablecoin Bank Payout Reconciliation | The Web3 Wizard",
     description: "Trace stablecoin receipts, conversion fees, holds and net bank deposits with a worked settlement example and exception checklist.",

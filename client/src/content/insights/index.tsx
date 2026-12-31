@@ -70,7 +70,11 @@ import { StablecoinMonthEndExceptions } from "./payment-exceptions";
 
 import { StablecoinSettlementBankReconciliation, RepairStablecoinPaymentIntegration } from "./settlement-and-repair";
 
+import { StablecoinBatchPayoutReconciliation, StablecoinDepositMemoReconciliation } from "./payout-and-deposit-matching";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "stablecoin-batch-payout-reconciliation": StablecoinBatchPayoutReconciliation,
+  "stablecoin-deposit-memo-reconciliation": StablecoinDepositMemoReconciliation,
   "stablecoin-settlement-bank-reconciliation": StablecoinSettlementBankReconciliation,
   "repair-stablecoin-payment-integration": RepairStablecoinPaymentIntegration,
   "stablecoin-month-end-reconciliation": StablecoinMonthEndExceptions,

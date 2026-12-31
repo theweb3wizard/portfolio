@@ -564,15 +564,15 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
 
   "/work/write3": {
-    title: "Write3 | Compliance-Safe Web3 Content | The Web3 Wizard",
+    title: "Write3 | Free Web3 Release Draft Desk | The Web3 Wizard",
     description:
-      "Write3 learns a founder's voice from their own writing, generates platform-native Web3 content, and flags risky claims before anything is published.",
+      "Free local templates turn your supplied facts and limits into editable X and Discord drafts. No login or live AI; review before publishing.",
     schemas: [
       PERSON_SCHEMA,
       softwareSchema(
         "Write3",
-        "Compliance-safe AI voice clone for Web3 content. Generates platform-native drafts and flags language that attracts regulatory scrutiny.",
-        "https://write3-ai.vercel.app",
+        "Free local template-based release draft editor for X and Discord. No login required. Human review required; not a compliance checker.",
+        "https://write3-ai.vercel.app/preview",
         "https://github.com/theweb3wizard/Write3",
       ),
       breadcrumb([

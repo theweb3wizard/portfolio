@@ -138,8 +138,8 @@ PAGES: dict[str, dict[str, object]] = {
     },
     "/work/write3": {
         "eyebrow": "PROJECT \u00b7 WRITE3",
-        "headline": ["Compliance-safe content", "in your own voice."],
-        "subline": "Voice cloning \u00b7 Risk flags \u00b7 Platform-native drafts",
+        "headline": ["Web3 release drafts", "grounded in your facts."],
+        "subline": "Free local preview \u00b7 X and Discord \u00b7 Human review",
     },
     "/work/agenthub": {
         "eyebrow": "PROJECT \u00b7 AGENTHUB",

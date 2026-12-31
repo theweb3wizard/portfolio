@@ -236,7 +236,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
   "/work": {
     h1: "Real projects. Real evidence. Clearly labelled.",
     intro: "A portfolio of founder-built Web3 projects by Khalid Murtala: AI agents, Solana tools, EVM wallet intelligence, and Web3 automation. These are personal projects, not client case studies, clearly labelled with status, stack, decisions, limitations, and lessons. Each demonstrates a real capability with live demos and repositories where available.",
-    extra: "Projects include Spellbook (Web3 AI agent marketplace), Valor (autonomous USDC community rewards on Base), WalletLens (EVM wallet intelligence across five chains), Write3 (compliance-safe Web3 content), AgentHub (secure MCP gateway for AI coding assistants), OrderFlow (Injective behavioural trading journal), SolPulse (Solana whale tracker), and Community Signal (community action experiment, still building). Every project links to its live deployment, and to a public repository where the code is open.",
+    extra: "Projects include Spellbook (Web3 AI agent marketplace), Valor (autonomous USDC community rewards on Base), WalletLens (EVM wallet intelligence across five chains), Write3 (free Web3 release draft desk), AgentHub (secure MCP gateway for AI coding assistants), OrderFlow (Injective behavioural trading journal), SolPulse (Solana whale tracker), and Community Signal (community action experiment, still building). Every project links to its live deployment, and to a public repository where the code is open.",
     links: [
       { href: "/work/valor", label: "Valor" },
       { href: "/work/walletlens", label: "WalletLens" },
@@ -284,14 +284,14 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
     ],
   },
   "/work/write3": {
-    h1: "Write3 — Compliance-Safe Web3 Content in Your Own Voice",
-    intro: "Write3 learns a founder's voice from three to five samples of their own writing, then generates platform-native content for Twitter, Discord, Reddit, Telegram, Farcaster, blogs, and newsletters. Every draft passes through a compliance filter that flags language associated with SEC and FCA scrutiny, including phrases like guaranteed returns, passive income, and price prediction, before anything is published.",
-    extra: "Stack: Next.js, TypeScript, Supabase, OpenRouter, Tailwind CSS. The guardrail sits inside the generation path rather than beside it, so no draft is written without being screened. Limitations: the filter is not legal advice and catches phrasing rather than structure, output is a draft for human review, and the tool does not post to platforms directly. Live demo at write3-ai.vercel.app and repository at github.com/theweb3wizard/Write3. Related service: Web3 MVP Development.",
+    h1: "Write3: Free Web3 Release Draft Desk",
+    intro: "Write3 turns supplied project facts, observed evidence, limitations and a public source into editable X and Discord drafts. The free, accountless preview uses local browser templates, not live AI generation.",
+    extra: "Review the wording and facts before copying or downloading. The desk does not transmit or save draft content, and keyword warnings are not legal or factual review. It is not a compliance checker. The separate AI workspace, new registration, external publishing and paid checkout are paused. Free preview at write3-ai.vercel.app/preview and repository at github.com/theweb3wizard/Write3. Related service: Web3 MVP Development.",
     links: [
       { href: "/work", label: "All Work" },
       { href: "/work/agenthub", label: "Next: AgentHub" },
       { href: "/services/web3-mvp-development", label: "Web3 MVP Development" },
-      { href: "https://write3-ai.vercel.app", label: "Live Demo" },
+      { href: "https://write3-ai.vercel.app/preview", label: "Free Release Draft Desk" },
     ],
   },
   "/work/agenthub": {

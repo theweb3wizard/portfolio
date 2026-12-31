@@ -110,8 +110,8 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     description: "WalletLens: AI-powered EVM wallet intelligence for Ethereum, Polygon, BNB, Arbitrum and Base. Paste an address for a risk score and a plain-English read.",
   },
   "/work/write3": {
-    title: "Write3 | Compliance-Safe Web3 Content | The Web3 Wizard",
-    description: "Write3 learns a founder's voice from their own writing, generates platform-native Web3 content, and flags risky claims before anything is published.",
+    title: "Write3 | Free Web3 Release Draft Desk | The Web3 Wizard",
+    description: "Free local templates turn your supplied facts and limits into editable X and Discord drafts. No login or live AI; review before publishing.",
   },
   "/work/orderflow": {
     title: "OrderFlow | AI Trading Journal | The Web3 Wizard",

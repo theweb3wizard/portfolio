@@ -275,70 +275,43 @@ const WRITE3: Narrative = {
     <>
       <h2>Why this exists</h2>
       <p>
-        Two problems in one tool.
+        A project update should explain what happened, the evidence behind it and
+        what it does not prove. Those details can disappear when a technical result
+        becomes a short social post. Write3's public Release Draft Desk keeps them
+        together before anyone publishes.
       </p>
-      <p>
-        The first is voice. Generic AI writing tools flatten everyone into the same
-        register, and Web3 is a small industry where sounding identical to everybody else
-        is a real cost. A founder's posts read like everyone's posts, because they were
-        written by the same model under the same instructions.
-      </p>
-      <p>
-        The second is worse. Web3 marketing copy drifts into securities language almost by
-        default. Phrases like guaranteed returns, passive income, and price prediction are
-        not slang in this context. They are the specific words regulators look for. Most
-        writing tools will produce them cheerfully, because nothing in the model's
-        objective is to protect the person publishing.
-      </p>
-
       <h2>How it works</h2>
       <p>
-        A user pastes three to five samples of their own writing. The tool learns tone,
-        vocabulary, and sentence patterns from those samples rather than from a style
-        preset. From there it produces platform-native drafts: threads, announcements,
-        posts, blog drafts, and newsletters, with the formatting each platform expects.
+        Enter a project name, what changed, the observed result, a limitation
+        and a public HTTPS source. The desk turns those supplied facts into
+        editable Discord announcement copy or X thread notes using templates
+        in your browser. No login or live AI generation is required.
       </p>
       <p>
-        Every draft passes through a compliance filter before it is shown. The filter flags
-        risky language and the user sees what was flagged and why. Nothing publishes
-        itself. The output is a draft for a human to review, which is the correct boundary
-        for anything in a regulated industry.
+        The initial example uses the public Bursar Recovery test case. It
+        identifies the test environment and does not claim a real customer
+        payment. You can replace it with your own public facts, edit the wording,
+        review the result and copy or download the draft.
       </p>
-
-      <h2>The decision that shaped the product</h2>
+      <h2>The decision that shaped the public preview</h2>
       <p>
-        Putting the guardrail inside the generation path rather than beside it.
+        Keep the limitations beside the claim, and make review explicit.
+        The preview does not transmit or save draft content. Its simple
+        keyword warnings are prompts to review the wording, not a determination
+        that the draft is accurate or compliant.
       </p>
-      <p>
-        It would have been easier to build the writing tool and offer compliance checking
-        as an add-on. That gets a demo built sooner, and it produces a tool whose default
-        mode is the dangerous one. When a safety check is a separate step, it gets skipped,
-        and it gets skipped most often by the users who need it most.
-      </p>
-      <p>
-        Building the filter into the path means every draft is screened whether or not the
-        user asked for it. The cost is that the tool refuses to write some things people
-        want. That refusal is the feature.
-      </p>
-
       <h2>What it does not do</h2>
       <p>
-        The filter covers language patterns associated with SEC and FCA scrutiny. It is not
-        legal advice and it does not replace a lawyer. It catches phrasing, not structure. A
-        carefully worded sentence can still be part of a non-compliant offering, and no
-        phrase list can see the whole picture.
+        It is not a compliance checker, fact checker or legal adviser.
+        The separate AI workspace, voice training, new registration, external
+        publishing and paid checkout are paused. The free draft desk is the
+        public experience available now.
       </p>
-      <p>
-        The tool generates drafts. It does not post to platforms, and it expects human
-        review before anything goes out. It is a founder-built project rather than a funded
-        product with a support team.
-      </p>
-
       <h2>What to take from this</h2>
       <p>
-        If you are pointing AI at anything in a regulated industry, decide what it must
-        refuse before you decide what it should produce. A tool that writes faster and also
-        writes things you cannot legally publish is not a time saving.
+        Start with a useful, narrow workflow. When drafting from technical
+        results, give the person reviewing the text the evidence and its
+        limits before asking them to publish.
       </p>
     </>
   ),

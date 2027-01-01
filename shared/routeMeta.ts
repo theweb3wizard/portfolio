@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/stablecoin-bridge-reconciliation": {
+    title: "Stablecoin Bridge Reconciliation | The Web3 Wizard",
+    description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",
+  },
+  "/insights/stablecoin-subscription-cancel-renewal": {
+    title: "Stablecoin Subscription Cancellation | The Web3 Wizard",
+    description: "Stop new subscription renewals after cancellation, reconcile late payments and preserve the paid access period. Four worked billing acceptance cases.",
+  },
   "/insights/stablecoin-batch-payout-reconciliation": {
     title: "Stablecoin Batch Payout Reconciliation | The Web3 Wizard",
     description: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",

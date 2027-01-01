@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/stablecoin-bridge-reconciliation",
+  "/insights/stablecoin-subscription-cancel-renewal",
   "/insights/stablecoin-batch-payout-reconciliation",
   "/insights/stablecoin-deposit-memo-reconciliation",
   "/insights/stablecoin-settlement-bank-reconciliation",
@@ -96,6 +98,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/stablecoin-bridge-reconciliation": {
+    h1: "Stablecoin Bridge Reconciliation: When USDC Is Still in Transit",
+    intro: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/stablecoin-subscription-cancel-renewal": {
+    h1: "Stablecoin Subscription Cancellation: What If a Renewal Still Charges?",
+    intro: "Stop new subscription renewals after cancellation, reconcile late payments and preserve the paid access period. Four worked billing acceptance cases.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/insights/stablecoin-batch-payout-reconciliation": {
     h1: "Stablecoin Batch Payout Reconciliation: One Transaction, Multiple Transfers",
     intro: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",

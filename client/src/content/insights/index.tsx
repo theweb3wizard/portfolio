@@ -72,7 +72,11 @@ import { StablecoinSettlementBankReconciliation, RepairStablecoinPaymentIntegrat
 
 import { StablecoinBatchPayoutReconciliation, StablecoinDepositMemoReconciliation } from "./payout-and-deposit-matching";
 
+import { StablecoinBridgeReconciliation, StablecoinSubscriptionCancelRenewal } from "./bridge-and-renewal";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "stablecoin-bridge-reconciliation": StablecoinBridgeReconciliation,
+  "stablecoin-subscription-cancel-renewal": StablecoinSubscriptionCancelRenewal,
   "stablecoin-batch-payout-reconciliation": StablecoinBatchPayoutReconciliation,
   "stablecoin-deposit-memo-reconciliation": StablecoinDepositMemoReconciliation,
   "stablecoin-settlement-bank-reconciliation": StablecoinSettlementBankReconciliation,

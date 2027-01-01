@@ -310,6 +310,32 @@ type RouteMeta = {
 };
 
 export const ROUTE_META: Record<string, RouteMeta> = {
+  "/insights/stablecoin-bridge-reconciliation": {
+    title: "Stablecoin Bridge Reconciliation | The Web3 Wizard",
+    description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Bridge Reconciliation: When USDC Is Still in Transit", "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.", "stablecoin-bridge-reconciliation", "2027-01-01"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Bridge Reconciliation: When USDC Is Still in Transit", url: `${SITE_URL}/insights/stablecoin-bridge-reconciliation` },
+      ]),
+    ],
+  },
+  "/insights/stablecoin-subscription-cancel-renewal": {
+    title: "Stablecoin Subscription Cancellation | The Web3 Wizard",
+    description: "Stop new subscription renewals after cancellation, reconcile late payments and preserve the paid access period. Four worked billing acceptance cases.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Subscription Cancellation: What If a Renewal Still Charges?", "Stop new subscription renewals after cancellation, reconcile late payments and preserve the paid access period. Four worked billing acceptance cases.", "stablecoin-subscription-cancel-renewal", "2027-01-01"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Subscription Cancellation: What If a Renewal Still Charges?", url: `${SITE_URL}/insights/stablecoin-subscription-cancel-renewal` },
+      ]),
+    ],
+  },
   "/insights/stablecoin-batch-payout-reconciliation": {
     title: "Stablecoin Batch Payout Reconciliation | The Web3 Wizard",
     description: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",

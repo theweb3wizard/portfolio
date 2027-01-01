@@ -292,6 +292,26 @@ export const projects: Project[] = [
 
 export const insights: Insight[] = [
   {
+    title: "Stablecoin Bridge Reconciliation: When USDC Is Still in Transit",
+    slug: "stablecoin-bridge-reconciliation",
+    description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",
+    category: "Transaction reconciliation",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2027-01-01",
+    draft: false,
+  },
+  {
+    title: "Stablecoin Subscription Cancellation: What If a Renewal Still Charges?",
+    slug: "stablecoin-subscription-cancel-renewal",
+    description: "Stop new subscription renewals after cancellation, reconcile late payments and preserve the paid access period. Four worked billing acceptance cases.",
+    category: "Stablecoin payments",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2027-01-01",
+    draft: false,
+  },
+  {
     title: "Stablecoin Batch Payout Reconciliation: One Transaction, Multiple Transfers",
     slug: "stablecoin-batch-payout-reconciliation",
     description: "Match each stablecoin payout to its token transfer event, not just one transaction hash. A worked batch mismatch and review checklist.",

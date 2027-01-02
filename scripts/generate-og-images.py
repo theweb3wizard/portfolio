@@ -81,6 +81,16 @@ def load_font(candidates: list[str], size: int) -> ImageFont.FreeTypeFont:
 # ─── Page content ─────────────────────────────────────────────────────────────
 
 PAGES: dict[str, dict[str, object]] = {
+    "/insights/stablecoin-payout-returned-after-completion": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['Payout completed.', 'The bank sent it back.'],
+        "subline": "Link the original payout, return, provider credit and wallet refund.",
+    },
+    "/insights/stablecoin-expired-checkout-late-payment": {
+        "eyebrow": "PAYMENT OPERATIONS",
+        "headline": ['Invoice expired.', 'Payment still arrived.'],
+        "subline": "Keep old checkout receipts visible and fulfil an order only once.",
+    },
     "/insights/stablecoin-bridge-reconciliation": {
         "eyebrow": "PAYMENT OPERATIONS",
         "headline": ['USDC left one chain.', 'Where did it arrive?'],

@@ -292,6 +292,26 @@ export const projects: Project[] = [
 
 export const insights: Insight[] = [
   {
+    title: "Stablecoin Payout Returned After Completion? How to Reconcile the Return",
+    slug: "stablecoin-payout-returned-after-completion",
+    description: "Reconcile a bank return after a stablecoin-funded payout, trace re-credits and wallet refunds, and prevent a second payout before review.",
+    category: "Transaction reconciliation",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2027-01-02",
+    draft: false,
+  },
+  {
+    title: "Stablecoin Invoice Paid After Expiration: Handling Late and Replacement Payments",
+    slug: "stablecoin-expired-checkout-late-payment",
+    description: "Handle late stablecoin receipts on expired checkout invoices, match replacement invoices to one order, and prevent duplicate fulfilment.",
+    category: "Stablecoin payments",
+    readingTime: "4 min read",
+    relatedService: "/services",
+    datePublished: "2027-01-02",
+    draft: false,
+  },
+  {
     title: "Stablecoin Bridge Reconciliation: When USDC Is Still in Transit",
     slug: "stablecoin-bridge-reconciliation",
     description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",

@@ -74,7 +74,11 @@ import { StablecoinBatchPayoutReconciliation, StablecoinDepositMemoReconciliatio
 
 import { StablecoinBridgeReconciliation, StablecoinSubscriptionCancelRenewal } from "./bridge-and-renewal";
 
+import { StablecoinPayoutReturnedAfterCompletion, StablecoinExpiredCheckoutLatePayment } from "./returns-and-expired-checkout";
+
 export const INSIGHT_BODIES: Record<string, ComponentType> = {
+  "stablecoin-payout-returned-after-completion": StablecoinPayoutReturnedAfterCompletion,
+  "stablecoin-expired-checkout-late-payment": StablecoinExpiredCheckoutLatePayment,
   "stablecoin-bridge-reconciliation": StablecoinBridgeReconciliation,
   "stablecoin-subscription-cancel-renewal": StablecoinSubscriptionCancelRenewal,
   "stablecoin-batch-payout-reconciliation": StablecoinBatchPayoutReconciliation,

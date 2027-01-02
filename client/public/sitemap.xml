@@ -128,7 +128,7 @@
   <!-- Insights -->
   <url>
     <loc>https://www.theweb3wizard.xyz/insights</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -373,6 +373,18 @@
   <url>
     <loc>https://www.theweb3wizard.xyz/insights/stablecoin-subscription-cancel-renewal</loc>
     <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-payout-returned-after-completion</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.theweb3wizard.xyz/insights/stablecoin-expired-checkout-late-payment</loc>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

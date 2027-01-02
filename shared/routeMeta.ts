@@ -41,6 +41,14 @@ export function ogImageFor(pathname: string): string {
 }
 
 export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
+  "/insights/stablecoin-payout-returned-after-completion": {
+    title: "Returned Stablecoin Payout Reconciliation | The Web3 Wizard",
+    description: "Reconcile a bank return after a stablecoin-funded payout, trace re-credits and wallet refunds, and prevent a second payout before review.",
+  },
+  "/insights/stablecoin-expired-checkout-late-payment": {
+    title: "Stablecoin Invoice Paid After Expiration | The Web3 Wizard",
+    description: "Handle late stablecoin receipts on expired checkout invoices, match replacement invoices to one order, and prevent duplicate fulfilment.",
+  },
   "/insights/stablecoin-bridge-reconciliation": {
     title: "Stablecoin Bridge Reconciliation | The Web3 Wizard",
     description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",

@@ -47,6 +47,8 @@ export const SSG_ROUTES = [
   "/hire-khalid",
   "/ai-agents",
   "/insights",
+  "/insights/stablecoin-payout-returned-after-completion",
+  "/insights/stablecoin-expired-checkout-late-payment",
   "/insights/stablecoin-bridge-reconciliation",
   "/insights/stablecoin-subscription-cancel-renewal",
   "/insights/stablecoin-batch-payout-reconciliation",
@@ -98,6 +100,26 @@ export const SSG_ROUTES = [
 // Static body content per route — provides crawlable H1, copy, and internal links
 // so non-JS crawlers (audit tools) see headings, outgoing links, and word count.
 const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; links: { href: string; label: string }[] }> = {
+  "/insights/stablecoin-payout-returned-after-completion": {
+    h1: "Stablecoin Payout Returned After Completion? How to Reconcile the Return",
+    intro: "Reconcile a bank return after a stablecoin-funded payout, trace re-credits and wallet refunds, and prevent a second payout before review.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
+  "/insights/stablecoin-expired-checkout-late-payment": {
+    h1: "Stablecoin Invoice Paid After Expiration: Handling Late and Replacement Payments",
+    intro: "Handle late stablecoin receipts on expired checkout invoices, match replacement invoices to one order, and prevent duplicate fulfilment.",
+    extra: "Written by Khalid Murtala for The Web3 Wizard Labs. Original illustrative example, primary source references and practical implementation boundaries.",
+    links: [
+      { href: "/insights", label: "All Insights" },
+      { href: "/services", label: "Financial Operations Services" },
+      { href: "/hire-khalid", label: "Work with Khalid" },
+    ],
+  },
   "/insights/stablecoin-bridge-reconciliation": {
     h1: "Stablecoin Bridge Reconciliation: When USDC Is Still in Transit",
     intro: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",

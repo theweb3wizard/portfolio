@@ -76,12 +76,12 @@ export function WhatIsAnAiAgentInWeb3() {
         task.
       </p>
       <p>
-        Two of my projects are working examples.{" "}
+        Two of my projects illustrate the distinction.{" "}
         <Link href="/work/valor" className="inline-link">
           Valor
         </Link>{" "}
-        runs inside Telegram and is constrained by an explicit system boundary rather than allowed to
-        improvise.{" "}
+        began as a Telegram agent experiment and is now a human-reviewed reward closeout desk with no
+        live agent or payment execution.{" "}
         <Link href="/work/agenthub" className="inline-link">
           AgentHub
         </Link>{" "}
@@ -126,10 +126,9 @@ export function WhatIsAnAiAgentInWeb3() {
         the moment a provider rate limits you and the retries begin.
       </p>
       <p>
-        The design move that matters most is putting cheap logic in front of the expensive step. Valor
-        discards the majority of messages using filters written in plain code, before a single model
-        call happens. That is not an optimisation added afterwards. It is the reason the economics work
-        at all.
+        The design move that matters most is putting cheap logic in front of the expensive step. The
+        original Valor Telegram experiment used deterministic filters before model calls. That design
+        is historical; the rebuilt Valor does not call a model.
       </p>
 
       <p>
@@ -236,10 +235,10 @@ export function WhatIsAWeb3Mvp() {
 
       <h2>A worked example of cutting scope</h2>
       <p>
-        Valor started as a general community assistant and became one bounded action: score a message,
-        pay the contributor. The general version had more features and no defensible failure boundary.
-        The narrow version can be described in a single sentence, which means its failure modes can be
-        listed in a single paragraph, which means they can actually be tested.
+        Valor started as a general community assistant, then experimented with scoring messages and
+        tipping contributors. The January 2027 rebuild narrowed the scope again: review evidence,
+        approve reward proposals and reconcile a supplied payout report. The earlier automatic payments
+        are retired. The current scope has explicit, testable boundaries.
       </p>
       <p>
         Spellbook went the other way. It is a marketplace with checkout, provisioning, and handover, and

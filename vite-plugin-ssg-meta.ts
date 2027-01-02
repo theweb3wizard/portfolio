@@ -250,7 +250,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
     extra: "Good fit when you need a specific AI agent, Solana integration, or automated workflow, or an existing product needs a new AI or Solana capability. Deliverables include AI agent with documented behaviour, Solana integration, automation workflow, and technical documentation. Outside scope: formal penetration testing, self-modifying autonomous agents, or undefined scopes.",
     links: [
       { href: "/services", label: "All Services" },
-      { href: "/work/valor", label: "See Valor AI Agent" },
+      { href: "/work/valor", label: "See Valor reward review desk" },
       { href: "/work/solpulse", label: "See SolPulse" },
       { href: "/start?type=ai-agent-solana-engineering", label: "Discuss Capability" },
     ],
@@ -258,7 +258,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
   "/work": {
     h1: "Real projects. Real evidence. Clearly labelled.",
     intro: "A portfolio of founder-built Web3 projects by Khalid Murtala: AI agents, Solana tools, EVM wallet intelligence, and Web3 automation. These are personal projects, not client case studies, clearly labelled with status, stack, decisions, limitations, and lessons. Each demonstrates a real capability with live demos and repositories where available.",
-    extra: "Projects include Spellbook (Web3 AI agent marketplace), Valor (autonomous USDC community rewards on Base), WalletLens (EVM wallet intelligence across five chains), Write3 (free Web3 release draft desk), AgentHub (secure MCP gateway for AI coding assistants), OrderFlow (Injective behavioural trading journal), SolPulse (Solana whale tracker), and Community Signal (community action experiment, still building). Every project links to its live deployment, and to a public repository where the code is open.",
+    extra: "Projects include Spellbook (Web3 AI agent marketplace), Valor (human-reviewed community reward closeout and payout report reconciliation), WalletLens (EVM wallet intelligence across five chains), Write3 (free Web3 release draft desk), AgentHub (secure MCP gateway for AI coding assistants), OrderFlow (Injective behavioural trading journal), SolPulse (Solana whale tracker), and Community Signal (community action experiment, still building). Every project links to its live deployment, and to a public repository where the code is open.",
     links: [
       { href: "/work/valor", label: "Valor" },
       { href: "/work/walletlens", label: "WalletLens" },
@@ -282,14 +282,15 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
     ],
   },
   "/work/valor": {
-    h1: "Valor — Autonomous USDC Rewards for Telegram",
-    intro: "Valor is a founder-built agent that reads every message in a Telegram community, scores the contribution with AI, and pays the best ones automatically in USDC on Base. No commands, no voting, no moderator reading a spreadsheet. A cheap filter drops most messages before any model call, and the webhook returns in under fifty milliseconds so Telegram never retries a payment.",
-    extra: "Stack: Next.js, TypeScript, Neon, Drizzle ORM, viem, Base, Upstash QStash, Gemini, Telegram Bot API. Every community has its own treasury wallet, derived deterministically, so budgets are isolated per community, though the server holds the master key that signs every transfer. Limitations: founder-built personal project, scoring covers written contributions only, tips are capped and idempotent but on-chain transfers cannot be reversed, and no financial advice is provided. Live demo at valor-tgbot.vercel.app with the repository at github.com/theweb3wizard/Valor. Related service: AI Agent & Solana Engineering.",
+    h1: "Valor: Community Reward Closeout and Reconciliation",
+    intro: "Valor is a founder-built browser-local desk for community and ambassador programme operators. Import sanitised contribution records, review evidence, approve rewards within a USD-denominated budget and per-contributor cap, freeze decisions and export a replayable manifest. Compare an existing payout report line by line to flag missing, duplicate or mismatched records.",
+    extra: "Stack: Next.js, React, TypeScript, browser-local state. The current version does not move funds, connect wallets, ingest live Telegram messages, call an AI model or verify settlement. USD-cent reports only; up to 200 records, fictional sample data, no client deployment claimed. Manifest replay checks internal consistency, not authenticity; export before leaving the tab. Earlier Telegram scoring and stablecoin tipping were a historical hackathon experiment now retired. Live demo at valor-tgbot.vercel.app and source at github.com/theweb3wizard/Valor.",
     links: [
       { href: "/work", label: "All Work" },
       { href: "/work/walletlens", label: "Next: WalletLens" },
       { href: "/services/ai-agent-solana-engineering", label: "AI Agent & Solana Engineering" },
       { href: "https://valor-tgbot.vercel.app", label: "Live Demo" },
+      { href: "https://valor-tgbot.vercel.app/lab", label: "Try the reward review desk" },
       { href: "https://github.com/theweb3wizard/Valor", label: "GitHub Repo" },
     ],
   },
@@ -397,7 +398,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
   "/profile": {
     h1: "Khalid Murtala — AI × Web3 Product Engineer",
     intro: "Profile of Khalid Murtala, founder of The Web3 Wizard Labs. Builds AI agents, Web3 applications, wallet intelligence tools, automation systems, and focused product MVPs with TypeScript, React, Next.js, Node.js, LLM APIs, Solana, and EVM integrations. Open to project-based client work and AI/Web3 engineering roles.",
-    extra: "Selected founder-built projects include Valor (autonomous USDC community rewards on Base), WalletLens (EVM wallet intelligence across five chains), AgentHub (a policy-controlled MCP gateway for AI coding assistants), OrderFlow (a behavioural trading journal on Injective), and SolPulse (a Solana whale tracker), each with live demos and public repositories where the code is open. Contact via the start page, email, GitHub, X, LinkedIn, or Telegram. Print or save the profile page as PDF for applications.",
+    extra: "Selected founder-built projects include Valor (human-reviewed community reward closeout and payout report reconciliation), WalletLens (EVM wallet intelligence across five chains), AgentHub (a policy-controlled MCP gateway for AI coding assistants), OrderFlow (a behavioural trading journal on Injective), and SolPulse (a Solana whale tracker), each with live demos and public repositories where the code is open. Contact via the start page, email, GitHub, X, LinkedIn, or Telegram. Print or save the profile page as PDF for applications.",
     links: [
       { href: "/work", label: "View Work" },
       { href: "/services", label: "View Services" },
@@ -419,7 +420,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
   "/ai-agents": {
     h1: "Practical AI agents for real Web3 workflows.",
     intro: "Khalid Murtala builds practical AI agents for Web3: documentation and support, wallet intelligence, transaction investigation, community operations, treasury monitoring, developer support, research, and controlled on-chain workflows. Defined capabilities, explicit boundaries, audit trails, and human approval where it matters.",
-    extra: "Explore Spellbook, a dedicated Web3 AI agent marketplace with USDT or USDC checkout, custom commissions, and managed hosting, where buyers supply scoped, revocable tokens and never a private key. Reference implementations include Valor (autonomous USDC community rewards on Base), AgentHub (a policy-controlled MCP gateway for AI coding assistants), SolPulse (a Solana whale tracker), and WalletLens (EVM wallet intelligence), all founder-built and clearly labelled. Agent work ships as an integration sprint from $2,500. Starting prices are indicative and confirmed after a fit conversation.",
+    extra: "Explore Spellbook, a dedicated Web3 AI agent marketplace with USDT or USDC checkout, custom commissions, and managed hosting, where buyers supply scoped, revocable tokens and never a private key. Reference implementations include Valor (human-reviewed community reward closeout and payout report reconciliation), AgentHub (a policy-controlled MCP gateway for AI coding assistants), SolPulse (a Solana whale tracker), and WalletLens (EVM wallet intelligence), all founder-built and clearly labelled. Agent work ships as an integration sprint from $2,500. Starting prices are indicative and confirmed after a fit conversation.",
     links: [
       { href: "https://spellbook.theweb3wizard.xyz", label: "Spellbook Marketplace" },
       { href: "https://spellbook.theweb3wizard.xyz/agents", label: "Browse the Agent Catalogue" },
@@ -533,7 +534,7 @@ const STATIC_BODY: Record<string, { h1: string; intro: string; extra: string; li
   "/insights/what-is-an-ai-agent-in-web3": {
     h1: "What Is an AI Agent in Web3?",
     intro: "A plain definition of an AI agent in Web3, how it differs from a bot or a smart contract, and why the refusal list matters more than the list of capabilities.",
-    extra: "An agent reads an input, reasons about it, and takes a bounded action without a human in the loop. A bot matches triggers against responses. A smart contract executes deterministic code on-chain. An agent decides, which is why the useful specification is not what it can do but what it will not do, who can stop it, and what happens when it is wrong. Working examples include Valor, which scores and pays community contributions, and SolPulse, which tracks Solana whale wallets. Related service: AI Agent & Solana Engineering.",
+    extra: "An agent reads an input, reasons about it, and takes a bounded action without a human in the loop. A bot matches triggers against responses. A smart contract executes deterministic code on-chain. An agent decides, which is why the useful specification is not what it can do but what it will not do, who can stop it, and what happens when it is wrong. Valor's original Telegram rewards agent is a historical experiment; the current Valor is a human-reviewed reward closeout desk. SolPulse tracks Solana whale wallets. Related service: AI Agent & Solana Engineering.",
     links: [
       { href: "/insights", label: "All Insights" },
       { href: "/services/ai-agent-solana-engineering", label: "AI Agent & Solana Engineering" },

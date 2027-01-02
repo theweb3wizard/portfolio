@@ -27,7 +27,7 @@ The Web3 Wizard (The Web3 Wizard Labs) is a solo studio, not an agency. Khalid M
 - [CommunityOS](https://github.com/theweb3wizard/Community-OS): operations prototype with approvals and escalation.
 
 ## Work: Founder-Built Projects
-- [Valor: AI Agent for Telegram](https://www.theweb3wizard.xyz/work/valor): Autonomous conversational agent for Web3 communities. Live at https://valor-tgbot.vercel.app | GitHub https://github.com/theweb3wizard/Valor
+- [Valor: Community Reward Reconciliation](https://www.theweb3wizard.xyz/work/valor): Browser-local contribution evidence review, human-approved reward proposals and USD-cent payout report reconciliation. No payment execution or settlement verification. Live at https://valor-tgbot.vercel.app | GitHub https://github.com/theweb3wizard/Valor
 - [WalletLens: EVM Wallet Intelligence](https://www.theweb3wizard.xyz/work/walletlens): Query Ethereum, Polygon, BNB, Arbitrum, Base wallets in plain English. Live at https://walletlens-hq.vercel.app
 - [Write3: Free Web3 Release Draft Desk](https://www.theweb3wizard.xyz/work/write3): Browser-local templates turn supplied facts and limitations into editable X and Discord drafts. No login; human review required. Not a compliance checker. AI workspace and checkout paused. Free preview at https://write3-ai.vercel.app/preview
 - [AgentHub: Secure AI Agent Access Layer](https://www.theweb3wizard.xyz/work/agenthub): Policy-controlled access to DBs/APIs/infra with audit trails. Live at https://agenthub-lyart.vercel.app

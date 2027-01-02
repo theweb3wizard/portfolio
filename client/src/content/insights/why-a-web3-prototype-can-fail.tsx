@@ -104,8 +104,9 @@ export default function WhyAWeb3PrototypeCanFail() {
         <Link href="/work/valor" className="inline-link">
           Valor
         </Link>{" "}
-        as an AI agent running inside Telegram. The lesson that stuck was not about prompting. It
-        was that the most important design decision in an agent is what it explicitly refuses to do.
+        as an AI agent experiment running inside Telegram. The lesson that stuck was not about prompting.
+        It was that the most important design decision in an agent is what it explicitly refuses to do.
+        The current Valor is a separate human-reviewed closeout desk; the original payment flow is retired.
       </p>
       <p>
         An agent with no refusal list is confident about everything. That is not a feature. It means

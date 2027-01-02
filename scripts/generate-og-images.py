@@ -138,8 +138,8 @@ PAGES: dict[str, dict[str, object]] = {
     },
     "/work/valor": {
         "eyebrow": "PROJECT \u00b7 VALOR",
-        "headline": ["Autonomous USDC rewards", "for Telegram."],
-        "subline": "Message scoring \u00b7 Base payments \u00b7 Isolated treasury",
+        "headline": ["Community reward", "closeout and reconciliation."],
+        "subline": "Evidence review \u00b7 Human approval \u00b7 Payout report matching",
     },
     "/work/walletlens": {
         "eyebrow": "PROJECT \u00b7 WALLETLENS",

@@ -355,12 +355,12 @@ const aiAgentSolanaEngineering = (
       with no access is useless, and an agent with unrestricted access is a liability.
     </p>
     <p>
-      A working example of a bounded agent in production is{" "}
+      A founder-built example of deliberately narrowing a workflow is{" "}
       <Link href="/work/valor" className="inline-link">
         Valor
       </Link>
-      , which runs inside Telegram and is constrained by an explicit system boundary rather
-      than left to improvise.
+      , originally a Telegram agent experiment and now a browser-local reward review and reconciliation
+      desk with human approval and no payment execution.
     </p>
 
     <h2>Where agents genuinely earn their place</h2>

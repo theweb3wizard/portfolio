@@ -84,8 +84,9 @@ export default function WhatILearnedShippingSevenWeb3MvpsSolo() {
         <Link href="/work/valor" className="inline-link">
           Valor
         </Link>{" "}
-        is an AI agent that runs inside Telegram. The design decision that mattered most was not what
-        it could answer. It was what it would decline to attempt.
+        began as a Telegram AI agent experiment. The design decision that mattered most was not what
+        it could answer. It was what it would decline to attempt. The current January 2027 rebuild
+        is a human-reviewed reward closeout desk, not an autonomous agent.
       </p>
       <p>
         An agent with no refusal list is confident about everything, which means a user cannot tell

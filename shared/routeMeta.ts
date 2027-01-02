@@ -110,8 +110,8 @@ export const CLIENT_ROUTE_META: Record<string, ClientRouteMeta> = {
     description: "Spellbook is a Web3 AI agent marketplace with USDT or USDC checkout, custom build commissions, and milestone-tracked handover.",
   },
   "/work/valor": {
-    title: "Valor: AI Community Rewards | The Web3 Wizard",
-    description: "Valor is a founder-built agent that scores every Telegram message and pays top contributors in USDC on Base. No commands, no voting, no manual review.",
+    title: "Valor: Community Reward Reconciliation | The Web3 Wizard",
+    description: "Valor is a browser-local community reward closeout desk. Review evidence, approve within budget and reconcile payout reports without moving funds.",
   },
   "/work/walletlens": {
     title: "WalletLens | EVM Wallet Intelligence | The Web3 Wizard",

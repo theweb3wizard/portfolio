@@ -1692,7 +1692,7 @@ const agentUseCases = [
     who: "Community-led projects on Telegram and Discord.",
     does: "Reasons over conversation context, answers within defined boundaries, and can trigger defined on-chain actions such as tipping contributors.",
     doesNot: "It does not self-modify, invent permissions, or act outside its approved capability set.",
-    clientAngle: "As a client project: a community agent with capabilities and refusal rules you define. Reference: Valor.",
+    clientAngle: "As a client project: a community agent with capabilities and refusal rules you define. Valor is a separate reward closeout reference.",
   },
   {
     title: "Treasury monitoring agents",

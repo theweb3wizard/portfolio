@@ -154,7 +154,7 @@ export function HireWeb3AiAgentDeveloper() {
         guardrails.
       </p>
       <p>
-        Check my public agent builds like{" "}
+        Check my public reference implementations, including the human-reviewed reward desk{" "}
         <Link href="/work/valor" className="inline-link">
           Valor
         </Link>{" "}

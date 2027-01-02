@@ -310,6 +310,32 @@ type RouteMeta = {
 };
 
 export const ROUTE_META: Record<string, RouteMeta> = {
+  "/insights/stablecoin-payout-returned-after-completion": {
+    title: "Returned Stablecoin Payout Reconciliation | The Web3 Wizard",
+    description: "Reconcile a bank return after a stablecoin-funded payout, trace re-credits and wallet refunds, and prevent a second payout before review.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Payout Returned After Completion? How to Reconcile the Return", "Reconcile a bank return after a stablecoin-funded payout, trace re-credits and wallet refunds, and prevent a second payout before review.", "stablecoin-payout-returned-after-completion", "2027-01-02"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Payout Returned After Completion? How to Reconcile the Return", url: `${SITE_URL}/insights/stablecoin-payout-returned-after-completion` },
+      ]),
+    ],
+  },
+  "/insights/stablecoin-expired-checkout-late-payment": {
+    title: "Stablecoin Invoice Paid After Expiration | The Web3 Wizard",
+    description: "Handle late stablecoin receipts on expired checkout invoices, match replacement invoices to one order, and prevent duplicate fulfilment.",
+    schemas: [
+      PERSON_SCHEMA,
+      articleSchema("Stablecoin Invoice Paid After Expiration: Handling Late and Replacement Payments", "Handle late stablecoin receipts on expired checkout invoices, match replacement invoices to one order, and prevent duplicate fulfilment.", "stablecoin-expired-checkout-late-payment", "2027-01-02"),
+      breadcrumb([
+        { name: "Home", url: SITE_URL },
+        { name: "Insights", url: `${SITE_URL}/insights` },
+        { name: "Stablecoin Invoice Paid After Expiration: Handling Late and Replacement Payments", url: `${SITE_URL}/insights/stablecoin-expired-checkout-late-payment` },
+      ]),
+    ],
+  },
   "/insights/stablecoin-bridge-reconciliation": {
     title: "Stablecoin Bridge Reconciliation | The Web3 Wizard",
     description: "Match cross-chain USDC debits to destination receipts, track funds in transit at close, and review bridge exceptions with a worked treasury example.",

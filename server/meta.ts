@@ -550,14 +550,14 @@ export const ROUTE_META: Record<string, RouteMeta> = {
   },
 
   "/work/valor": {
-    title: "Valor: AI Community Rewards | The Web3 Wizard",
+    title: "Valor: Community Reward Reconciliation | The Web3 Wizard",
     description:
-      "Valor is a founder-built agent that scores every Telegram message and pays top contributors in USDC on Base. No commands, no voting, no manual review.",
+      "Valor is a browser-local community reward closeout desk. Review evidence, approve within budget and reconcile payout reports without moving funds.",
     schemas: [
       PERSON_SCHEMA,
       softwareSchema(
         "Valor",
-        "Autonomous community rewards agent. Scores Telegram contributions with AI and pays top contributors in USDC on Base.",
+        "Human-reviewed community reward closeout and payout report reconciliation. Browser-local; no payment execution or settlement verification.",
         "https://valor-tgbot.vercel.app",
         "https://github.com/theweb3wizard/Valor",
       ),

@@ -107,90 +107,61 @@ const VALOR: Narrative = {
     <>
       <h2>Why this exists</h2>
       <p>
-        The people who make a community worth joining are usually the ones paid least for
-        it. A contributor writes a genuinely useful answer. A moderator reads it, thinks
-        that was good, and keeps scrolling. Nothing happens. The reward, if there is one,
-        depends on whether a busy person happened to notice.
+        A community operator can have a list of contributions, a separate approved reward
+        sheet and a payout report that all look plausible. At the end of the month, they
+        still have to answer one question: did the report account for every approved
+        contribution correctly?
       </p>
       <p>
-        Every manual reward programme fails the same way. It needs a moderator to read
-        every message and a spreadsheet to track payouts, and both of those stop
-        happening the week the community gets busy. So rewards either never start, or
-        they run for a fortnight and quietly stop.
+        Imagine two approved rewards: 15 dollars for contributor A and 7.50 dollars for
+        contributor B. The payout report totals 22.50 dollars, but the first row names
+        contributor C. Checking the total alone would miss the discrepancy. Valor compares
+        individual records instead. This example is fictional.
+      </p>
+      <h2>How the current version works</h2>
+      <p>
+        The reward closeout desk opens directly in the browser. Import sanitised contribution
+        records, set a cycle ID, a budget and a contributor cap, and review the evidence using
+        operator-supplied ratings. A human approves or rejects each record with a reason.
       </p>
       <p>
-        Valor is an attempt to make the reward side of a community run without a human in
-        the loop.
-      </p>
-
-      <h2>How it works</h2>
-      <p>
-        A community connects its own Telegram bot, funds a treasury with USDC on Base, and
-        then stops thinking about it.
+        Closing the review freezes the decisions. Export a manifest that can be replayed to
+        check internal consistency. A separate payout report can then be compared against the
+        approved list, exposing duplicate references, missing rows, wrong contributors,
+        amounts, currency, cycle or unconfirmed status.
       </p>
       <p>
-        Every message in the group passes through a two-stage filter written in plain
-        TypeScript. The filters are cheap and they are not clever. They are looking for
-        the obvious cases where a model call would be wasted. Roughly nine messages in ten
-        are dropped here, before any AI is involved. The survivors go to Gemini, which
-        returns a structured score rather than prose, validated against a schema. When
-        the score crosses the threshold, the agent transfers USDC to the contributor from
-        that community's own treasury. Contributors claim through a signed link.
+        <a href="https://valor-tgbot.vercel.app/lab" className="inline-link">Try the fictional review cycle</a>
+        {" "}or read the{" "}
+        <a href="https://valor-tgbot.vercel.app/method" className="inline-link">method and limits</a>
+        {" "}before importing any data.
       </p>
+      <h2>Why the product changed</h2>
       <p>
-        Two details in that pipeline are doing most of the work.
+        The original hackathon prototype explored Telegram contribution scoring and automatic
+        stablecoin tips. The experiment exposed the consequences of connecting automated
+        judgement directly to funds. In January 2027 Valor was rebuilt as a human-reviewed
+        closeout tool. The earlier payment and Telegram flows are retired; their history remains
+        in the source repository, not in the current product.
       </p>
-      <p>
-        The first is that the webhook returns in under fifty milliseconds and the AI and
-        on-chain work happen in a signed background job. Telegram retries a webhook that
-        does not answer quickly, and a retry on a pipeline that pays money means paying
-        twice for the same message. Separating the acknowledgement from the work is not an
-        optimisation, it is a correctness requirement.
-      </p>
-      <p>
-        The second is idempotency. Every step assumes it will run more than once. A
-        duplicate delivery has to cost nothing and send nothing.
-      </p>
-
-      <h2>The decision that shaped the product</h2>
-      <p>
-        The gate in front of the model.
-      </p>
-      <p>
-        It would be simpler to send every message to Gemini, and the scoring would be
-        marginally better. It would also mean paying for a model call on greetings, on
-        stickers, and on every message in a group of four thousand people. An agent that
-        reads every message in a community has a cost curve that scales with chatter,
-        which is the one thing communities produce without limit.
-      </p>
-      <p>
-        So the design pushed the cheap work earlier and the intelligence later. Cost
-        control became the binding constraint, and the model only sees what survives it.
-      </p>
-
       <h2>What it does not do</h2>
       <p>
-        It scores written contributions. It cannot judge anything that happens outside the
-        text of a message, and it will misread sarcasm, in-jokes, and languages it handles
-        less well. A wrong score moves real money. Tips are capped and the pipeline is
-        idempotent, but an on-chain transfer cannot be reversed, and no amount of care
-        changes that.
+        Valor does not send funds, connect wallets, ingest live Telegram messages, call an AI
+        model or verify actual settlement. Its USD-cent report comparisons rely on supplied
+        records, not token quantities or account balances. The desk runs in the current browser
+        tab and does not preserve unexported work when the tab reloads. Manifest replay checks
+        consistency, not the authenticity of the evidence. The live demo is a founder-built
+        reference implementation, not a verified client deployment.
       </p>
-      <p>
-        There is no investment advice, no trading signals, and no token recommendations.
-        Each community's treasury is its own address, derived deterministically from a
-        master key the server holds, so one community's budget can never touch another's.
-        That isolation is real. Custody is the part that is not: whoever holds the master
-        key can sign a transfer out of any treasury, and in this build that is the server.
-        Valor is scoped as a portfolio project rather than a production treasury.
-      </p>
-
       <h2>What to take from this</h2>
       <p>
-        Any agent that spends money needs three things before it needs a better model: a
-        cheap filter in front of the expensive step, idempotency everywhere, and a hard cap
-        on what a single automated decision can spend. Get those wrong and the model's
-        accuracy stops mattering, because the failure mode is financial.
+        Approval, reporting and settlement are different operations. A careful closeout process
+        makes the first two reviewable without pretending that a matching report proves payment.
+        The public{" "}
+        <a href="https://github.com/theweb3wizard/Valor/blob/main/docs/MARKET.md" className="inline-link">market research</a>
+        {" "}and{" "}
+        <a href="https://github.com/theweb3wizard/Valor/blob/main/docs/ARCHITECTURE.md" className="inline-link">architecture notes</a>
+        {" "}explain the choices and remaining limits.
       </p>
     </>
   ),

@@ -87,13 +87,13 @@ export function Web3TelegramCommunityAutomation() {
 
       <h2>The Web3 Wizard architectural recommendation</h2>
       <p>
-        In my own Telegram systems like{" "}
+        In the original Telegram experiment{" "}
         <Link href="/work/valor" className="inline-link">
           Valor
         </Link>
-        , we decouple message intake, threat classification, and transaction execution into isolated
-        services. Use deterministic rules for hard security boundaries, and use AI exclusively for
-        semantic comprehension, summarization, and retrieval.
+        , the design explored separating message intake, classification and execution. That version
+        is retired; current Valor is a human-reviewed reward closeout desk. For Telegram automation,
+        use deterministic rules for security boundaries and AI for language interpretation.
       </p>
       <p>
         If your protocol or community is drowning in spam or dealing with fragile bot setups, you can either
